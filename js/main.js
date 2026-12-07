@@ -43,6 +43,10 @@
 
   /* ---------- parallax + sticky steps + word reveal (one rAF loop) ---------- */
   const parallaxEls = [...document.querySelectorAll('[data-parallax]')];
+  // big section words that slide sideways as their section scrolls past
+  const driftEls = [...document.querySelectorAll('[data-parallax-x]')].map((el) => ({
+    el, speed: parseFloat(el.dataset.parallaxX) || 0.15, base: getComputedStyle(el).position === 'absolute' ? 'translateX(-50%) ' : '',
+  }));
   const process = document.getElementById('process');
   const steps = [...document.querySelectorAll('.step')];
   const offsets = [0, 190, 380];
@@ -77,9 +81,18 @@
     parallaxEls.forEach((el) => {
       const speed = parseFloat(el.dataset.parallax);
       if (y < vh * 1.5) {
-        const base = el.classList.contains('hero__watermark') ? 'translateX(-50%) ' : '';
+        const base = el.classList.contains('hero__watermark') && getComputedStyle(el).position === 'absolute' ? 'translateX(-50%) ' : '';
         el.style.transform = `${base}translate3d(0, ${y * speed}px, 0)`;
       }
+    });
+
+    // horizontal drift: +speed*vw when the section enters, -speed*vw when it leaves
+    const vw = window.innerWidth;
+    driftEls.forEach(({ el, speed, base }) => {
+      const r = el.parentElement.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) return;
+      const p = clamp((vh - r.top) / (vh + r.height));
+      el.style.transform = `${base}translate3d(${((0.5 - p) * 2 * speed * vw).toFixed(1)}px, 0, 0)`;
     });
 
     // word reveal: progress as element moves from 85% to 35% of viewport
@@ -179,7 +192,7 @@
     const go = (i) => {
       idx = (i + slides.length) % slides.length;
       track.style.transform = `translateX(-${idx * 100}%)`;
-      slides.forEach((s, k) => { s.classList.toggle('is-active', k === idx); s.setAttribute('aria-hidden', String(k !== idx)); s.tabIndex = k === idx ? 0 : -1; });
+      slides.forEach((s, k) => { s.classList.toggle('is-active', k === idx); s.setAttribute('aria-hidden', String(k !== idx)); });
     };
     const auto = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => go(idx + 1), 6000); };
     car.querySelector('.carousel__btn--prev').addEventListener('click', () => { go(idx - 1); auto(); });
@@ -255,11 +268,19 @@
   /* ---------- hide floating WhatsApp over the footer bar ---------- */
   const wa = document.querySelector('.wa-float');
   const bar = document.querySelector('.footer__bar');
+  if (wa) {
+    const atTop = () => wa.classList.toggle('is-top', window.scrollY < 240);
+    atTop(); window.addEventListener('scroll', atTop, { passive: true });
+  }
   if (wa && bar) new IntersectionObserver(([e]) => wa.classList.toggle('is-away', e.isIntersecting)).observe(bar);
 
   /* ---------- footer audit form -> WhatsApp ---------- */
-  const form = document.getElementById('auditForm');
+  const form = document.getElementById('audit');
   if (form) {
+    // "Free SEO audit" buttons scroll here; put the cursor in the field once we arrive
+    document.querySelectorAll('a[href="#audit"]').forEach((a) => a.addEventListener('click', () => {
+      setTimeout(() => form.site.focus({ preventScroll: true }), reduce ? 0 : 900);
+    }));
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const v = form.site.value.trim();
