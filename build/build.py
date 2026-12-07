@@ -282,6 +282,10 @@ def nav(active):
   <div class="mobile-menu" id="mobileMenu" hidden>
 {mlinks}
     <a href="tel:{PHONE_RAW}">Call {PHONE}</a>
+    <a class="btn btn--block mobile-menu__cta" href="/free-seo-audit/">
+      <span class="btn__label">Free SEO audit</span>
+      {ARROW}
+    </a>
   </div>
 </header>
 """
@@ -420,6 +424,30 @@ def cta_strip(page):
 </div></section>"""
 
 
+def wrap_table(m):
+    """Wrap a table so it scrolls, and label each cell with its column heading.
+    Tables with 3+ columns stack into one card per row on phones (see .table-wrap--stack)."""
+    t = m.group(0)
+    head = re.search(r"<thead>(.*?)</thead>", t, re.S)
+    labels = [re.sub(r"<[^>]+>", "", h).strip() for h in re.findall(r"<th[^>]*>(.*?)</th>", head.group(1), re.S)] if head else []
+
+    def label_row(row):
+        i = 0
+        def cell(c):
+            nonlocal i
+            tag = c.group(1)
+            lab = labels[i] if i < len(labels) else ""
+            i += 1
+            if tag == "td" and lab:
+                return f'<td data-label="{esc(lab)}"'
+            return c.group(0)
+        return re.sub(r"<(td|th)(?=[\s>])", cell, row.group(0))
+
+    t = re.sub(r"<tr>.*?</tr>", label_row, t, flags=re.S) if labels else t
+    cls = "table-wrap table-wrap--stack" if len(labels) >= 3 else "table-wrap"
+    return f'<div class="{cls}" tabindex="0">{t}</div>'
+
+
 def render_page(page, registry):
     out = [head(page, registry), nav(page["path"])]
     if page.get("layout") == "raw":
@@ -428,13 +456,13 @@ def render_page(page, registry):
         return "\n".join(out)
 
     body, toc = add_heading_ids(page["body"])
-    body = re.sub(r"<table", '<div class="table-wrap"><table', body).replace("</table>", "</table></div>")
+    body = re.sub(r"<table.*?</table>", wrap_table, body, flags=re.S)
     is_post = page["kind"] == "blog" and page["path"] != "/blog/"
     meta_line = ""
     if is_post:
         mins = max(3, round(word_count(page["body"]) / 200))
         d = date.fromisoformat(page["date"]).strftime("%-d %B %Y")
-        meta_line = (f'<div class="page-hero__meta"><img src="/images/ravish-khan.jpg" alt="" width="40" height="40">'
+        meta_line = (f'<div class="page-hero__meta"><img src="/images/ravish-khan-sm.webp" alt="" width="40" height="40">'
                      f'<span>By <a href="/about/">{FOUNDER}</a>, Founder &amp; SEO Strategist</span>'
                      f'<span>Published <time datetime="{page["date"]}">{d}</time></span><span>{mins} min read</span></div>')
     kicker = page.get("kicker", "")
