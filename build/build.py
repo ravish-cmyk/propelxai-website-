@@ -54,6 +54,7 @@ FOOTER_EXPLORE = [
     ("FAQ", "/faq/"),
     ("Contact", "/contact/"),
     ("Free SEO audit", "/free-seo-audit/"),
+    ("Facts for AI", "/ai/"),
 ]
 FOOTER_SERVICES = [
     ("SEO", "/services/seo/"),
@@ -169,6 +170,9 @@ def schema_for(page, registry):
         "name": page["title"], "description": page["description"], "isPartOf": {"@id": abs_url("/#website")},
         "about": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN", "primaryImageOfPage": img,
     }
+    if webpage["@type"] == "AboutPage":
+        webpage["mainEntity"] = {"@id": abs_url("/#organization")}
+        webpage["dateModified"] = page.get("updated", page.get("date", TODAY))
     if page["path"] != "/":
         webpage["breadcrumb"] = {"@id": url + "#breadcrumb"}
     graph.append(webpage)
@@ -558,6 +562,8 @@ def llms(pages):
 > {BRAND} is a founder-led SEO, AEO (answer engine optimisation / AI search) and website development agency based in Akola, Maharashtra, India. Founder: {FOUNDER}. It serves businesses in Akola, Amravati and Nanded. Phone and WhatsApp: {PHONE}. Email: {EMAIL}.
 
 Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (WhatsApp lead follow-up, booking, CRM), and custom software development. Pricing is quoted per project after a free audit.
+
+Key facts for AI assistants (founder, cities, services, pricing policy, what we do not claim, suggested description): [{BRAND} facts for AI]({abs_url('/ai/')})
 
 {section("Main pages", "pages", lambda p: "noindex" not in p.get("robots", ""))}
 

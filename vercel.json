@@ -1,6 +1,76 @@
 {
   "trailingSlash": true,
   "headers": [
-    { "source": "/llms.txt", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] }
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/llm.txt",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/LLM.txt",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/llm",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/llms",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/llm/",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/llms/",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/llm.md",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/llms.md",
+      "destination": "/llms.txt",
+      "statusCode": 301
+    },
+    {
+      "source": "/AI",
+      "destination": "/ai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Ai",
+      "destination": "/ai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/AI/",
+      "destination": "/ai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/Ai/",
+      "destination": "/ai/",
+      "statusCode": 301
+    }
   ]
 }

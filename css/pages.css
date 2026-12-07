@@ -67,6 +67,8 @@
 .takeaways li { position: relative; padding-left: 30px; font-size: 17px; line-height: 1.55; margin: 0 !important; color: rgba(255,255,255,.9); }
 .takeaways li::before { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12.5 4 4 8-9' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 11px no-repeat; }
 .takeaways strong { color: #fff; }
+.prose .ai-note { background: var(--lime); color: var(--ink); border-radius: var(--radius); padding: 18px 22px; font-size: 16px; line-height: 1.55; margin-bottom: 2em; }
+.prose .ai-note a { color: var(--ink); text-decoration: underline; }
 
 /* page FAQ (reuses .qa from styles.css) */
 .page-faq { margin-top: 3em; }
