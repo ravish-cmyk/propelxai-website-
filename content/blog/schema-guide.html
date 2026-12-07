@@ -1,0 +1,86 @@
+<!--{
+"path": "/blog/schema-markup-local-business-guide/",
+"title": "Schema Markup for Local Businesses: A Plain-English Guide with JSON-LD Examples",
+"description": "What schema markup is, which types a local business needs (LocalBusiness, Service, FAQ, Breadcrumb), a copy-ready JSON-LD example, and how to test it.",
+"h1": "Schema markup for local businesses, explained in plain English",
+"crumb": "Schema markup guide",
+"tag": "Technical SEO · Explainer",
+"card": "Which schema types a local business needs, a JSON-LD example and how to test it.",
+"order": 14,
+"date": "2026-12-07",
+"image": "/images/service-software.jpg",
+"keywords": "schema markup local business, LocalBusiness schema, JSON-LD, structured data, FAQ schema",
+"lead": "Your website tells people what you do in sentences. Schema markup tells machines the same thing in a format they cannot misread: this is a business, here is its address, these are its hours, this is the service on this page.",
+"takeaways": [
+ "Schema is <strong>structured data</strong> added to your page code; visitors do not see it, search engines and AI tools do.",
+ "Most local businesses need <strong>LocalBusiness</strong> (or a more specific type), <strong>Service</strong>, <strong>BreadcrumbList</strong> and, where relevant, <strong>FAQPage</strong>.",
+ "Use <strong>JSON-LD</strong>, the format Google recommends, placed in the page's HTML.",
+ "Schema must <strong>match what is visible</strong> on the page; marking up things that are not there breaks guidelines.",
+ "Test with <strong>Google's Rich Results Test</strong> and the <strong>Schema.org validator</strong> after every change."
+],
+"faqs": [
+ ["Does schema directly improve rankings?", "Google describes structured data as helping it understand pages and enabling some rich results, rather than as a direct ranking boost. In practice clearer understanding supports relevance, and it helps AI tools extract facts accurately."],
+ ["Will FAQ schema give me the expandable FAQ in Google results?", "Google now shows FAQ rich results only for a limited set of authoritative sites. FAQ markup is still useful for clarity and for AI tools, but do not expect the visual dropdown."],
+ ["Do I need a plugin?", "On WordPress, plugins can generate basic schema. On custom or static sites, it is added directly to the page template. Either way, check the output with a validator."]
+],
+"related": ["/blog/business-website-checklist-akola/", "/blog/local-business-website-structure-pages/", "/services/website-development/"]
+}-->
+<h2>What schema markup is</h2>
+<p>Schema.org is a shared vocabulary that Google, Bing and other platforms agreed on for describing things on the web: businesses, people, products, events, articles and more. When you add it to a page, you are labelling facts explicitly. Instead of hoping a crawler works out that "+91 98xxx xxxxx" is your phone number, you state it.</p>
+<p>This matters twice over today. Search engines use it to understand and display your business. AI assistants, which extract facts from pages to build answers, benefit from the same clarity.</p>
+
+<h2>The types a local business needs</h2>
+<table>
+<caption>Common schema types and where they go</caption>
+<thead><tr><th>Type</th><th>Describes</th><th>Put it on</th></tr></thead>
+<tbody>
+<tr><th>LocalBusiness (or a subtype)</th><td>Your business: name, address, phone, hours, area served</td><td>Homepage and contact page, at minimum</td></tr>
+<tr><th>Organization</th><td>Brand-level details: logo, social profiles, founder</td><td>Site-wide, often combined with LocalBusiness</td></tr>
+<tr><th>Service</th><td>A specific service and where it is offered</td><td>Each service page</td></tr>
+<tr><th>BreadcrumbList</th><td>The page's position in your site structure</td><td>Every page except the homepage</td></tr>
+<tr><th>FAQPage</th><td>Questions and answers shown on the page</td><td>Pages with a visible FAQ</td></tr>
+<tr><th>Article or BlogPosting</th><td>Blog posts: headline, author, dates</td><td>Each blog post</td></tr>
+<tr><th>Person</th><td>The founder or key professionals</td><td>About page, author bylines</td></tr>
+</tbody>
+</table>
+<p>Pick the most specific subtype that fits: Dentist, MedicalClinic, Hotel, Restaurant, HomeAndConstructionBusiness, ProfessionalService and many more exist.</p>
+
+<h2>A copy-ready example</h2>
+<p>Here is a simplified LocalBusiness block for a fictional Akola clinic. Replace every value with your own accurate details.</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Example Dental Care",
+  "url": "https://example.com/",
+  "telephone": "+91-00000-00000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Shop 4, Example Road, Jathar Peth",
+    "addressLocality": "Akola",
+    "postalCode": "444001",
+    "addressRegion": "Maharashtra",
+    "addressCountry": "IN"
+  },
+  "openingHours": "Mo-Sa 10:00-20:00",
+  "areaServed": { "@type": "City", "name": "Akola" },
+  "sameAs": ["https://www.facebook.com/example"]
+}
+&lt;/script&gt;</code></pre>
+<p>The name, address and phone here must match your Google Business Profile and the visible footer of your site exactly.</p>
+
+<h2>Rules that keep you out of trouble</h2>
+<ul>
+<li><strong>Only mark up what is on the page.</strong> FAQ schema needs a visible FAQ; review schema needs visible reviews.</li>
+<li><strong>Do not self-award star ratings</strong> with review markup for your own business; Google ignores or penalises this.</li>
+<li><strong>Keep it current.</strong> Changed your hours or phone? Update schema at the same time as the page.</li>
+<li><strong>One entity, one identity.</strong> Use the same name and an <code>@id</code> so different blocks refer to the same business.</li>
+</ul>
+
+<h2>How to test</h2>
+<ol>
+<li>Paste your URL into Google's Rich Results Test to see what Google can read and whether any rich results are eligible.</li>
+<li>Use the Schema.org validator for a fuller check of every type on the page.</li>
+<li>After publishing, watch the Enhancements section of Google Search Console for errors.</li>
+</ol>
+<p>Schema is one of the "easy wins" we check in every audit. It belongs alongside the other points in our <a href="/blog/business-website-checklist-akola/">website checklist</a>, and every site from our <a href="/services/website-development/">website development service</a> ships with it built in.</p>

@@ -1,0 +1,72 @@
+<!--{
+"path": "/blog/multilingual-mobile-website-nanded/",
+"title": "Multilingual, Mobile-First Websites for Nanded: Marathi, Hindi, Punjabi & English Done Right",
+"description": "How Nanded businesses should build websites in Marathi, Hindi, Punjabi and English: URL structure, hreflang, translation quality and speed on mobile data.",
+"h1": "Building a multilingual, mobile-first website for a Nanded business",
+"crumb": "Multilingual websites in Nanded",
+"tag": "Nanded · Websites",
+"card": "URL structures, language tags and translation quality, compared and explained.",
+"order": 10,
+"place": "Nanded",
+"date": "2026-12-07",
+"image": "/images/service-web.jpg",
+"keywords": "multilingual website Nanded, Marathi website, Hindi website, hreflang, website development Nanded",
+"lead": "A pilgrim family from Punjab, a patient from a nearby district and a Nanded local may all look for the same hotel or hospital. They will not all search in the same language. Here is how to build one website that serves them all, quickly, on a phone.",
+"takeaways": [
+ "Give each language its <strong>own URL</strong>, such as <code>/hi/</code> or <code>/pa/</code>; a JavaScript toggle on one URL is invisible to search engines.",
+ "Use <strong>hreflang tags</strong> so Google shows each searcher the right language version.",
+ "Start with the <strong>two languages most of your customers use</strong>, done properly, before adding more.",
+ "Machine translation is a draft, <strong>not a finished page</strong>. Have a fluent person check it.",
+ "Every language version must be <strong>fast on mobile data</strong>; extra fonts are the usual culprit."
+],
+"faqs": [
+ ["Does Google rank Marathi and Hindi pages separately?", "Yes. Google can show different language versions to different searchers, which is why each language needs its own URL and correct language tags."],
+ ["Should I translate every page?", "Not necessarily. Translate the pages that matter most to customers in that language, such as your main services, rooms or departments and contact page. A partially translated site is fine if each translated page is complete."],
+ ["Will multiple languages slow down my site?", "Not if it is built carefully. The main risk is loading several large font files. Using system fonts or subsetting web fonts keeps pages fast."]
+],
+"related": ["/areas-we-serve/nanded/website-development/", "/blog/nanded-seo-90-day-plan/", "/blog/answer-first-content-nanded-businesses/"]
+}-->
+<h2>Who visits a Nanded business website?</h2>
+<p>Nanded's customer base is unusually varied. Residents mostly use Marathi and English. Visitors to Takht Sachkhand Sri Hazur Sahib frequently search in Punjabi, Hindi or English. Patients and students from across Marathwada add Hindi and Marathi. Before deciding on languages, check your actual customers: ask at reception for a week, look at the languages in your reviews, and look at your WhatsApp enquiries.</p>
+
+<h2>Four ways to structure a multilingual site</h2>
+<table>
+<caption>URL structures compared</caption>
+<thead><tr><th>Structure</th><th>Example</th><th>SEO</th><th>Effort</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><th>Subfolders</th><td>example.com/hi/rooms/</td><td>Strong; shares the main domain's authority</td><td>Low to medium</td><td>Best for most local businesses</td></tr>
+<tr><th>Subdomains</th><td>hi.example.com/rooms/</td><td>Works, but treated more separately</td><td>Medium</td><td>Only if a technical reason requires it</td></tr>
+<tr><th>Separate domains</th><td>example-hindi.com</td><td>Each builds authority from zero</td><td>High</td><td>Rarely worth it for one city</td></tr>
+<tr><th>Toggle on the same URL</th><td>example.com with a button</td><td>Search engines see one language only</td><td>Low</td><td>Avoid for SEO</td></tr>
+</tbody>
+</table>
+
+<h2>Language tags, explained simply</h2>
+<p>Every page should declare its language in the HTML, for example <code>lang="hi-IN"</code> for Hindi or <code>lang="mr-IN"</code> for Marathi. Pages that exist in several languages should also list their alternates with <strong>hreflang</strong> links, so Google knows the Hindi rooms page and the English rooms page are the same content in different languages. A typical set looks like this:</p>
+<pre><code>&lt;link rel="alternate" hreflang="en-IN" href="https://example.com/rooms/"&gt;
+&lt;link rel="alternate" hreflang="hi-IN" href="https://example.com/hi/rooms/"&gt;
+&lt;link rel="alternate" hreflang="pa-IN" href="https://example.com/pa/rooms/"&gt;
+&lt;link rel="alternate" hreflang="x-default" href="https://example.com/rooms/"&gt;</code></pre>
+<p>Each language version should include the full set, including a reference to itself.</p>
+
+<h2>Translation quality</h2>
+<p>Machine translation is a reasonable first draft, but it often gets tone, local terms and place names wrong. A hotel page that calls the Gurudwara by the wrong name, or uses stiff formal Hindi, undermines trust instantly. Have a fluent speaker review every page. Translate navigation, buttons and form labels too, so a visitor never lands in a half-translated interface.</p>
+<p>Keep names consistent across languages: your business name, address and phone number should match your Google Business Profile in every version.</p>
+
+<h2>Speed on mobile data</h2>
+<p>Visitors in Nanded often browse on mobile data in busy areas near the Gurudwara or station. Every extra second costs enquiries. The usual culprits on multilingual sites:</p>
+<ul>
+<li><strong>Heavy fonts.</strong> Devanagari and Gurmukhi web fonts can be large. Use system fonts where acceptable or load only the characters you need.</li>
+<li><strong>Uncompressed photos.</strong> Resize for phones and use modern formats.</li>
+<li><strong>Translation plugins</strong> that load scripts on every page. Static translated pages are faster.</li>
+</ul>
+
+<h2>A practical rollout order</h2>
+<ol>
+<li>Build the primary language version completely.</li>
+<li>Add the second most important language for your top five pages: home, main services, contact.</li>
+<li>Add hreflang and language tags; submit the sitemap.</li>
+<li>Watch Search Console for impressions from the new language version.</li>
+<li>Expand to more pages or languages based on what you see.</li>
+</ol>
+<p>Multilingual content also gives AI assistants more ways to match visitors' questions. See <a href="/blog/answer-first-content-nanded-businesses/">answer-first writing</a> for how to structure each page, or let our <a href="/areas-we-serve/nanded/website-development/">Nanded web team</a> build it with you.</p>

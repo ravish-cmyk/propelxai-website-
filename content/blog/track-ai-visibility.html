@@ -1,0 +1,83 @@
+<!--{
+"path": "/blog/track-ai-search-visibility-free/",
+"title": "How to Track Whether ChatGPT and Google AI Mention Your Business (Free Method)",
+"description": "A free way to measure your AI search visibility: build a prompt tracker, test five AI assistants weekly, add an AI channel in GA4 and read the results.",
+"h1": "How to track whether AI assistants mention your business, for free",
+"crumb": "Tracking AI visibility",
+"tag": "AI search · How-to",
+"card": "A free prompt tracker, a GA4 AI channel and how to read the numbers.",
+"order": 13,
+"date": "2026-12-07",
+"image": "/images/service-aeo.jpg",
+"keywords": "track AI visibility, ChatGPT mentions, AI share of voice, GA4 AI traffic, AEO measurement",
+"lead": "Expensive dashboards exist for tracking brand mentions in AI answers. For a single local business, a spreadsheet and thirty minutes a week tell you most of what you need to know.",
+"takeaways": [
+ "List <strong>15 to 30 real customer questions</strong> and run them weekly through ChatGPT, Google AI Mode, Gemini, Perplexity and Copilot.",
+ "Log three things each time: were you <strong>named</strong>, were you <strong>linked</strong>, and <strong>how</strong> were you described.",
+ "Your headline number is <strong>share of voice</strong>: mentions divided by total prompt runs.",
+ "Add an <strong>AI traffic channel</strong> in Google Analytics 4 and a \"ChatGPT / AI\" option on your enquiry form.",
+ "Read trends over <strong>weeks</strong>, not single answers; AI responses vary run to run."
+],
+"faqs": [
+ ["Should I be logged in when testing prompts?", "Use a logged-out or fresh session where possible, so your own history does not personalise answers. Keep the setup the same every week so results are comparable."],
+ ["How many prompts do I need?", "Fifteen to thirty is enough for one local business. Fewer than ten makes the numbers jumpy; more than forty becomes a chore."],
+ ["When is it worth paying for a tool?", "When you track several businesses or many locations and the manual sheet takes more than an hour a week."]
+],
+"related": ["/services/aeo/", "/blog/seo-vs-aeo-difference/", "/blog/get-recommended-by-chatgpt-akola/"]
+}-->
+<h2>Step 1: write your prompt list</h2>
+<p>Think like your customers. Mix these four types, using your own service and city:</p>
+<ul>
+<li><strong>Best-of:</strong> "best [service] in [city]", "top-rated [service] near [area]"</li>
+<li><strong>Need-based:</strong> "[service] in [city] open on Sunday", "[service] for [specific problem] in [city]"</li>
+<li><strong>Brand checks:</strong> "is [your business] good?", "[your business] reviews"</li>
+<li><strong>Comparisons:</strong> "[your business] vs [competitor]", "which is better for [need], [option A] or [option B]?"</li>
+</ul>
+<p>Aim for 15 to 30 prompts. Write them exactly as a customer would type or speak them, including Hinglish phrasing if that is how your customers talk.</p>
+
+<h2>Step 2: set up the tracker sheet</h2>
+<table>
+<caption>Suggested columns</caption>
+<thead><tr><th>Column</th><th>Example entry</th></tr></thead>
+<tbody>
+<tr><th>Date</th><td>2026-12-07</td></tr>
+<tr><th>Prompt</th><td>best physiotherapy clinic in Akola</td></tr>
+<tr><th>Assistant</th><td>ChatGPT / Google AI Mode / Gemini / Perplexity / Copilot</td></tr>
+<tr><th>Named? (Y/N)</th><td>Y</td></tr>
+<tr><th>Position in answer</th><td>2nd of 3</td></tr>
+<tr><th>Linked? (Y/N)</th><td>N</td></tr>
+<tr><th>How described</th><td>"known for sports injury rehab"</td></tr>
+<tr><th>Competitors named</th><td>Clinic X, Clinic Y</td></tr>
+<tr><th>Sources cited</th><td>Justdial, a local blog, Clinic X website</td></tr>
+</tbody>
+</table>
+
+<h2>Step 3: run it weekly, the same way</h2>
+<p>Pick a fixed day. Use a fresh or logged-out session, the same device type and the same wording each week. Paste each prompt into each assistant and fill in a row. With 20 prompts and 5 assistants that is 100 rows; it goes faster than it sounds once you have a rhythm.</p>
+
+<h2>Step 4: calculate share of voice</h2>
+<p>Your share of voice is the number of times you were named divided by the total number of prompt runs. If you were named in 18 of 100 runs, your share of voice is 18 percent. Calculate it per assistant too, because visibility often differs a lot between them.</p>
+<p>The "sources cited" column is the most actionable. If Perplexity keeps citing a particular directory or local article, getting accurately listed there is a direct lever.</p>
+
+<h2>Step 5: catch AI visitors in your analytics</h2>
+<p>In Google Analytics 4, you can create a custom channel group with a channel for AI referrals. A source condition matching a pattern like this catches the main assistants:</p>
+<pre><code>(chatgpt\.com|chat\.openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai|deepseek\.com)</code></pre>
+<p>Place the AI channel above "Referral" in the channel order so those visits are not lumped in with ordinary referrals. You will then see how many sessions come from AI tools and which pages they land on.</p>
+
+<h2>Step 6: ask your customers</h2>
+<p>Some AI referrals arrive with no source data, and many people who see your name in an AI answer simply search for you directly later. The one signal that survives is asking. Add "How did you hear about us?" to your enquiry form and phone script, with "ChatGPT / AI assistant" as an option.</p>
+
+<h2>Other free helpers</h2>
+<table>
+<caption>Free tools that round out the picture</caption>
+<thead><tr><th>Tool</th><th>What it adds</th></tr></thead>
+<tbody>
+<tr><th>Google Search Console</th><td>Your Google search impressions and clicks, the foundation AI visibility builds on</td></tr>
+<tr><th>Bing Webmaster Tools</th><td>Bing search data; Bing also powers parts of Microsoft Copilot</td></tr>
+<tr><th>Cloudflare (free plan)</th><td>Shows which AI crawlers visit your site, if your site uses Cloudflare</td></tr>
+<tr><th>Server or hosting logs</th><td>Visits from bots such as GPTBot and ClaudeBot</td></tr>
+</tbody>
+</table>
+
+<h2>Reading the results</h2>
+<p>Expect noise. Assistants give different answers on different days. Look at four-week averages and at direction: is your share of voice rising, and are the descriptions accurate? If an assistant describes you wrongly, trace which source it is using and correct it there. For the bigger strategy behind the numbers, read <a href="/blog/seo-vs-aeo-difference/">SEO vs AEO</a>, or have us run tracking for you as part of our <a href="/services/aeo/">AEO service</a>.</p>

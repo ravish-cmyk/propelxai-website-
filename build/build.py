@@ -1,0 +1,569 @@
+#!/usr/bin/env python3
+"""Static site generator for Propelxai.
+
+Every page lives in content/**.html as an HTML fragment with a JSON header:
+
+    <!--{ "path": "/services/seo/", "title": "...", ... }-->
+    <p>Body HTML...</p>
+
+Run `python3 build/build.py` from the repo root. It writes each page to
+<path>/index.html, plus sitemap.xml, robots.txt, llms.txt and 404.html.
+No dependencies beyond the Python 3 standard library.
+
+To move the site to its final domain, change SITE_URL below and rebuild.
+"""
+import html
+import json
+import re
+from datetime import date
+from pathlib import Path
+
+# ---------------------------------------------------------------------------
+# The one setting to change when the client's domain goes live.
+SITE_URL = "https://propelxai.com"
+# ---------------------------------------------------------------------------
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content"
+TODAY = date.today().isoformat()
+
+BRAND = "Propelxai"
+PHONE = "+91 98603 53534"
+PHONE_RAW = "+919860353534"
+EMAIL = "ravishkhanbusiness@gmail.com"
+WHATSAPP = "https://wa.me/919860353534"
+FOUNDER = "Ravish Khan"
+SOCIALS = [
+    ("Instagram", "https://www.instagram.com/ravish.creates/"),
+    ("LinkedIn", "https://www.linkedin.com/in/ravish-khan-344134385"),
+]
+CITIES = ["Akola", "Amravati", "Nanded"]
+
+NAV = [
+    ("Home", "/"),
+    ("Services", "/services/"),
+    ("Areas", "/areas-we-serve/"),
+    ("Blog", "/blog/"),
+    ("About", "/about/"),
+    ("Contact", "/contact/"),
+]
+FOOTER_EXPLORE = [
+    ("About", "/about/"),
+    ("How we work", "/how-we-work/"),
+    ("Blog & guides", "/blog/"),
+    ("FAQ", "/faq/"),
+    ("Contact", "/contact/"),
+    ("Free SEO audit", "/free-seo-audit/"),
+]
+FOOTER_SERVICES = [
+    ("SEO", "/services/seo/"),
+    ("AEO / AI search", "/services/aeo/"),
+    ("Website Development", "/services/website-development/"),
+    ("AI Automation", "/services/ai-automation/"),
+    ("Software Development", "/services/software-development/"),
+]
+FOOTER_AREAS = [
+    ("Akola", "/areas-we-serve/akola/"),
+    ("Amravati", "/areas-we-serve/amravati/"),
+    ("Nanded", "/areas-we-serve/nanded/"),
+]
+
+ARROW = ('<span class="btn__knob" aria-hidden="true"><span class="btn__arrow"><svg viewBox="0 0 24 24">'
+         '<path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" '
+         'stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="btn__dot"></span></span>')
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def abs_url(path):
+    return SITE_URL.rstrip("/") + path
+
+
+def slugify(text):
+    text = re.sub(r"<[^>]+>", "", text).lower()
+    text = re.sub(r"&[a-z]+;", "", text)
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")[:60]
+
+
+# ---------------------------------------------------------------------------
+# Load content
+# ---------------------------------------------------------------------------
+def load_pages():
+    pages = []
+    for f in sorted(CONTENT.rglob("*.html")):
+        raw = f.read_text(encoding="utf-8")
+        m = re.match(r"\s*<!--(\{.*?\})-->\s*", raw, re.S)
+        if not m:
+            raise SystemExit(f"{f}: missing JSON header")
+        meta = json.loads(m.group(1))
+        meta["body"] = raw[m.end():]
+        meta["src"] = str(f.relative_to(ROOT))
+        meta.setdefault("kind", f.parent.name)
+        pages.append(meta)
+    paths = [p["path"] for p in pages]
+    dupes = {p for p in paths if paths.count(p) > 1}
+    if dupes:
+        raise SystemExit(f"duplicate paths: {dupes}")
+    return pages
+
+
+# ---------------------------------------------------------------------------
+# Pieces
+# ---------------------------------------------------------------------------
+def org_node():
+    return {
+        "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
+        "@id": abs_url("/#organization"),
+        "name": BRAND,
+        "url": abs_url("/"),
+        "logo": abs_url("/favicon.svg"),
+        "image": abs_url("/images/ravish-khan.jpg"),
+        "telephone": PHONE,
+        "email": EMAIL,
+        "description": "Propelxai is a founder-led SEO, AEO (AI search) and website development agency based in Akola, serving businesses across Akola, Amravati and Nanded, Maharashtra.",
+        "address": {"@type": "PostalAddress", "addressLocality": "Akola", "addressRegion": "Maharashtra", "addressCountry": "IN"},
+        "areaServed": [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in CITIES],
+        "founder": {"@id": abs_url("/#founder")},
+        "knowsAbout": ["Search engine optimization", "Local SEO", "Answer engine optimization", "Generative engine optimization", "Website development", "Schema.org structured data", "Google Business Profile", "AI automation"],
+        "sameAs": [u for _, u in SOCIALS],
+        "contactPoint": {"@type": "ContactPoint", "telephone": PHONE, "contactType": "customer service", "areaServed": "IN", "availableLanguage": ["English", "Hindi", "Marathi"]},
+    }
+
+
+def founder_node():
+    return {
+        "@type": "Person",
+        "@id": abs_url("/#founder"),
+        "name": FOUNDER,
+        "jobTitle": "Founder & SEO Strategist",
+        "image": abs_url("/images/ravish-khan.jpg"),
+        "url": abs_url("/about/"),
+        "worksFor": {"@id": abs_url("/#organization")},
+        "sameAs": [u for _, u in SOCIALS],
+    }
+
+
+def crumbs_for(page, registry):
+    """Breadcrumbs from the URL: / -> /blog/ -> /blog/post/."""
+    parts = [p for p in page["path"].strip("/").split("/") if p]
+    trail = [("Home", "/")]
+    acc = "/"
+    for part in parts:
+        acc += part + "/"
+        name = registry.get(acc, {}).get("crumb") or registry.get(acc, {}).get("h1") or part.replace("-", " ").title()
+        trail.append((name, acc))
+    return trail
+
+
+def schema_for(page, registry):
+    url = abs_url(page["path"])
+    graph = [org_node(), founder_node(), {
+        "@type": "WebSite", "@id": abs_url("/#website"), "url": abs_url("/"), "name": BRAND,
+        "publisher": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN"}]
+    kind = page["kind"]
+    img = abs_url(page.get("image", "/images/cta-landscape.jpg"))
+    webpage = {
+        "@type": page.get("schemaType", "WebPage"), "@id": url + "#webpage", "url": url,
+        "name": page["title"], "description": page["description"], "isPartOf": {"@id": abs_url("/#website")},
+        "about": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN", "primaryImageOfPage": img,
+    }
+    if page["path"] != "/":
+        webpage["breadcrumb"] = {"@id": url + "#breadcrumb"}
+    graph.append(webpage)
+    if kind == "blog" and page["path"] != "/blog/":
+        graph.append({
+            "@type": "BlogPosting", "@id": url + "#article", "headline": page["h1"],
+            "description": page["description"], "image": img, "datePublished": page["date"],
+            "dateModified": page.get("updated", page["date"]), "author": {"@id": abs_url("/#founder")},
+            "publisher": {"@id": abs_url("/#organization")}, "mainEntityOfPage": {"@id": url + "#webpage"},
+            "inLanguage": "en-IN", "keywords": page.get("keywords", ""),
+            "wordCount": word_count(page["body"]),
+        })
+    if page.get("service"):
+        s = page["service"]
+        node = {
+            "@type": "Service", "@id": url + "#service", "name": s["name"], "serviceType": s.get("type", s["name"]),
+            "description": page["description"], "provider": {"@id": abs_url("/#organization")}, "url": url,
+        }
+        areas = s.get("areas") or CITIES
+        node["areaServed"] = [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in areas]
+        graph.append(node)
+    if page["path"] != "/":
+        graph.append({
+            "@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": abs_url(p)}
+                                for i, (n, p) in enumerate(crumbs_for(page, registry))],
+        })
+    blocks = [{"@context": "https://schema.org", "@graph": graph}]
+    if page.get("faqs"):
+        blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}}
+            for q, a in page["faqs"]]})
+    return "\n".join(
+        '  <script type="application/ld+json">' + json.dumps(b, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>"
+        for b in blocks)
+
+
+def head(page, registry):
+    url = abs_url(page["path"])
+    img = abs_url(page.get("image", "/images/cta-landscape.jpg"))
+    og_type = "article" if page["kind"] == "blog" and page["path"] != "/blog/" else "website"
+    extra = ""
+    if og_type == "article":
+        extra = (f'\n  <meta property="article:published_time" content="{page["date"]}">'
+                 f'\n  <meta property="article:modified_time" content="{page.get("updated", page["date"])}">'
+                 f'\n  <meta property="article:author" content="{FOUNDER}">')
+    robots = page.get("robots", "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1")
+    canonical = "" if page.get("noCanonical") else f'\n  <link rel="canonical" href="{url}">'
+    return f"""<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{esc(page["title"])}</title>
+  <meta name="description" content="{esc(page["description"])}">{canonical}
+  <meta name="robots" content="{robots}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#111111">
+  <meta name="author" content="{FOUNDER}">
+  <meta name="geo.region" content="IN-MH">
+  <meta name="geo.placename" content="{esc(page.get("place", "Akola"))}">
+  <meta property="og:site_name" content="{BRAND}">
+  <meta property="og:type" content="{og_type}">
+  <meta property="og:title" content="{esc(page.get("ogTitle", page["title"]))}">
+  <meta property="og:description" content="{esc(page["description"])}">
+  <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{img}">
+  <meta property="og:locale" content="en_IN">{extra}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc(page.get("ogTitle", page["title"]))}">
+  <meta name="twitter:description" content="{esc(page["description"])}">
+  <meta name="twitter:image" content="{img}">
+  <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/pages.css">
+
+{schema_for(page, registry)}
+</head>"""
+
+
+def nav(active):
+    def is_active(p):
+        return (p == "/" and active == "/") or (p != "/" and active.startswith(p))
+    links = "\n".join(
+        f'      <a href="{p}"{" aria-current=\"page\"" if is_active(p) else ""}>{n}</a>' for n, p in NAV)
+    mlinks = "\n".join(f'    <a href="{p}">{n}</a>' for n, p in NAV)
+    return f"""<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="logo" href="/" aria-label="{BRAND} home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M5 19 12 5l7 14-7-4-7 4Z" fill="currentColor"/></svg>
+      </span>
+      <span class="logo__text">PROPELXAI</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+{links}
+    </nav>
+    <a class="btn btn--dark nav__cta" href="{WHATSAPP}?text=Hi%20Ravish%2C%20I%27d%20like%20to%20book%20a%20free%20strategy%20call." target="_blank" rel="noopener">
+      <span class="btn__label">Book a call</span>
+      {ARROW}
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+{mlinks}
+    <a href="tel:{PHONE_RAW}">Call {PHONE}</a>
+  </div>
+</header>
+"""
+
+
+def footer():
+    col = lambda items: "\n".join(f'        <a href="{p}">{n}</a>' for n, p in items)
+    social = "\n".join(f'      <a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in SOCIALS)
+    return f"""
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__grid footer__grid--pages">
+      <form class="footer__form reveal" id="audit">
+        <h2>Get your free SEO audit</h2>
+        <p>Share your website or business name. Ravish will reply on WhatsApp with what's blocking your enquiries.</p>
+        <div class="footer__field">
+          <label class="sr-only" for="auditInput">Website or business name</label>
+          <input id="auditInput" name="site" type="text" placeholder="Website or business name" required>
+          <button class="btn btn--lime" type="submit">
+            <span class="btn__label">Send</span>
+            {ARROW}
+          </button>
+        </div>
+      </form>
+      <div class="footer__col">
+        <h3>Explore</h3>
+{col(FOOTER_EXPLORE)}
+      </div>
+      <div class="footer__col">
+        <h3>Services</h3>
+{col(FOOTER_SERVICES)}
+      </div>
+      <div class="footer__col">
+        <h3>Areas we serve</h3>
+{col(FOOTER_AREAS)}
+      </div>
+      <div class="footer__col footer__contact" id="contact">
+        <h3>Get in touch</h3>
+        <a class="footer__phone" href="tel:{PHONE_RAW}">{PHONE}</a>
+        <a class="footer__mail" href="mailto:{EMAIL}">{EMAIL}</a>
+        <p><strong>{BRAND}</strong><br>Akola, Maharashtra, India<br>Serving Akola, Amravati &amp; Nanded</p>
+      </div>
+    </div>
+    <div class="footer__watermark" aria-hidden="true">{BRAND}</div>
+  </div>
+  <div class="footer__hills" aria-hidden="true"></div>
+  <div class="footer__bar">
+    <p>© 2026 {BRAND} | Founded by {FOUNDER} | Akola, Maharashtra</p>
+    <div class="footer__social">
+{social}
+      <a href="{WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="{WHATSAPP}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+</a>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>
+"""
+
+
+def word_count(body):
+    return len(re.sub(r"<[^>]+>", " ", body).split())
+
+
+def add_heading_ids(body):
+    toc = []
+
+    def repl(m):
+        tag, attrs, inner = m.group(1), m.group(2), m.group(3)
+        if "id=" in attrs:
+            hid = re.search(r'id="([^"]+)"', attrs).group(1)
+            out = m.group(0)
+        else:
+            hid = slugify(inner)
+            out = f'<{tag}{attrs} id="{hid}">{inner}</{tag}>'
+        if tag == "h2":
+            toc.append((hid, re.sub(r"<[^>]+>", "", inner)))
+        return out
+    body = re.sub(r"<(h2|h3)([^>]*)>(.*?)</\1>", repl, body, flags=re.S)
+    return body, toc
+
+
+def render_breadcrumbs(page, registry):
+    trail = crumbs_for(page, registry)
+    items = []
+    for i, (n, p) in enumerate(trail):
+        if i == len(trail) - 1:
+            items.append(f'<li aria-current="page">{esc(n)}</li>')
+        else:
+            items.append(f'<li><a href="{p}">{esc(n)}</a></li>')
+    return f'<nav class="crumbs" aria-label="Breadcrumb"><ol>{"".join(items)}</ol></nav>'
+
+
+def render_related(page, registry):
+    rel = page.get("related") or []
+    if not rel:
+        return ""
+    cards = []
+    for p in rel:
+        r = registry.get(p)
+        if not r:
+            raise SystemExit(f'{page["src"]}: related link {p} has no page')
+        label = {"blog": "Guide", "areas": "Area", "services": "Service"}.get(r["kind"], "Page")
+        cards.append(f'<a class="rcard" href="{p}"><small>{label}</small><strong>{esc(r.get("crumb") or r["h1"])}</strong><span>{esc(r.get("card", r["description"]))}</span></a>')
+    title = page.get("relatedTitle", "Keep reading")
+    return f'<section class="related"><div class="container"><h2 class="related__title">{esc(title)}</h2><div class="rcards">{"".join(cards)}</div></div></section>'
+
+
+def render_faqs(page):
+    if not page.get("faqs"):
+        return ""
+    items = "\n".join(
+        f'<details class="qa"><summary>{esc(q)}<span class="qa__plus"></span></summary><div class="qa__a"><p>{a}</p></div></details>'
+        for q, a in page["faqs"])
+    title = page.get("faqTitle", "Frequently asked questions")
+    return f'<section class="page-faq" id="faq"><h2 id="faqs">{esc(title)}</h2><div class="faq__list">{items}</div></section>'
+
+
+def render_takeaways(page):
+    if not page.get("takeaways"):
+        return ""
+    lis = "".join(f"<li>{t}</li>" for t in page["takeaways"])
+    return f'<aside class="takeaways" aria-labelledby="kt"><h2 id="kt">Key takeaways</h2><ul>{lis}</ul></aside>'
+
+
+def cta_strip(page):
+    text = page.get("cta", "Want to know where your business stands on Google, Maps and AI search? Ravish will audit it for free and send you a prioritised fix list.")
+    return f"""<section class="cta-strip"><div class="cta-strip__inner">
+  <p>{text}</p>
+  <a class="btn btn--lime" href="/free-seo-audit/"><span class="btn__label">Free SEO audit</span>{ARROW}</a>
+</div></section>"""
+
+
+def render_page(page, registry):
+    out = [head(page, registry), nav(page["path"])]
+    if page.get("layout") == "raw":
+        out.append('<main id="main">\n' + page["body"] + "\n</main>")
+        out.append(footer())
+        return "\n".join(out)
+
+    body, toc = add_heading_ids(page["body"])
+    body = re.sub(r"<table", '<div class="table-wrap"><table', body).replace("</table>", "</table></div>")
+    is_post = page["kind"] == "blog" and page["path"] != "/blog/"
+    meta_line = ""
+    if is_post:
+        mins = max(3, round(word_count(page["body"]) / 200))
+        d = date.fromisoformat(page["date"]).strftime("%-d %B %Y")
+        meta_line = (f'<div class="page-hero__meta"><img src="/images/ravish-khan.jpg" alt="" width="40" height="40">'
+                     f'<span>By <a href="/about/">{FOUNDER}</a>, Founder &amp; SEO Strategist</span>'
+                     f'<span>Published <time datetime="{page["date"]}">{d}</time></span><span>{mins} min read</span></div>')
+    kicker = page.get("kicker", "")
+    chip = f'<span class="chip"><span class="chip__spark">✦</span>{kicker}</span>' if kicker else ""
+    lead = f'<p class="page-hero__lead">{page["lead"]}</p>' if page.get("lead") else ""
+    hero = f"""<section class="page-hero">
+  <div class="container">
+    {render_breadcrumbs(page, registry)}
+    {chip}
+    <h1 class="page-hero__title">{page["h1"]}</h1>
+    {lead}
+    {meta_line}
+  </div>
+</section>"""
+    toc_html = ""
+    if page.get("toc", is_post) and len(toc) >= 3:
+        lis = "".join(f'<li><a href="#{i}">{esc(t)}</a></li>' for i, t in toc)
+        toc_html = f'<nav class="toc" aria-label="On this page"><p>On this page</p><ol>{lis}</ol></nav>'
+    layout = "article-wrap" if toc_html else "article-wrap article-wrap--single"
+    article = f"""<div class="container {layout}">
+  {toc_html}
+  <article class="prose">
+    {render_takeaways(page)}
+    {body}
+    {render_faqs(page)}
+  </article>
+</div>"""
+    out.append('<main id="main">\n' + hero + "\n" + article + "\n" + render_related(page, registry) + "\n" + cta_strip(page) + "\n</main>")
+    out.append(footer())
+    return "\n".join(out)
+
+
+def render_listing(pages, kind, prefix, limit=None):
+    """Card grid HTML for a hub page, injected where <!--LIST:kind:/prefix/--> appears.
+    Lists pages of that kind exactly one level below the prefix."""
+    depth = prefix.count("/") + 1
+    items = [p for p in pages if p["kind"] == kind and p.get("listed", True)
+             and p["path"].startswith(prefix) and p["path"].count("/") == depth]
+    items.sort(key=lambda p: (p.get("order", 99), p["path"]))
+    if limit:
+        items = items[:limit]
+    cards = []
+    for p in items:
+        tag = p.get("tag", "")
+        cards.append(f'<a class="lcard" href="{p["path"]}"><small>{esc(tag)}</small><h3>{esc(p.get("crumb") or p["h1"])}</h3><p>{esc(p.get("card", p["description"]))}</p><span class="lcard__more">Read more →</span></a>')
+    return '<div class="lcards">' + "".join(cards) + "</div>"
+
+
+def expand_lists(pages):
+    for p in pages:
+        def repl(m):
+            parts = m.group(1).split(":")
+            limit = int(parts[2]) if len(parts) > 2 else None
+            return render_listing(pages, parts[0], parts[1] if len(parts) > 1 else "/", limit)
+        p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW)
+
+
+# ---------------------------------------------------------------------------
+# Site files
+# ---------------------------------------------------------------------------
+def sitemap(pages):
+    urls = []
+    for p in sorted(pages, key=lambda p: (p["path"].count("/"), p["path"])):
+        if "noindex" in p.get("robots", ""):
+            continue
+        prio = "1.0" if p["path"] == "/" else ("0.9" if p["path"].count("/") <= 2 else "0.7")
+        urls.append(f"  <url><loc>{abs_url(p['path'])}</loc><lastmod>{p.get('updated', p.get('date', TODAY))}</lastmod><priority>{prio}</priority></url>")
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
+
+
+def robots():
+    bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+            "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "CCBot"]
+    ai = "\n\n".join(f"User-agent: {b}\nAllow: /" for b in bots)
+    return f"""# Propelxai robots.txt
+# Search engines and AI assistants are welcome: we want to be found and cited.
+User-agent: *
+Allow: /
+
+{ai}
+
+Sitemap: {abs_url('/sitemap.xml')}
+"""
+
+
+def llms(pages):
+    def section(title, kind, pred=lambda p: True):
+        rows = [p for p in pages if p["kind"] == kind and pred(p)]
+        rows.sort(key=lambda p: (p.get("order", 99), p["path"]))
+        return f"## {title}\n\n" + "\n".join(f"- [{p.get('crumb') or re.sub('<[^>]+>', '', p['h1'])}]({abs_url(p['path'])}): {p['description']}" for p in rows)
+    return f"""# {BRAND}
+
+> {BRAND} is a founder-led SEO, AEO (answer engine optimisation / AI search) and website development agency based in Akola, Maharashtra, India. Founder: {FOUNDER}. It serves businesses in Akola, Amravati and Nanded. Phone and WhatsApp: {PHONE}. Email: {EMAIL}.
+
+Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (WhatsApp lead follow-up, booking, CRM), and custom software development. Pricing is quoted per project after a free audit.
+
+{section("Main pages", "pages", lambda p: "noindex" not in p.get("robots", ""))}
+
+{section("Services", "services")}
+
+{section("Areas we serve", "areas")}
+
+{section("Guides and blog", "blog")}
+"""
+
+
+def main():
+    pages = load_pages()
+    expand_lists(pages)
+    registry = {p["path"]: p for p in pages}
+    for p in pages:
+        if p.get("date") is None and p["kind"] == "blog" and p["path"] != "/blog/":
+            raise SystemExit(f"{p['src']}: blog post needs a date")
+        html_out = render_page(p, registry)
+        if p["path"] == "/404/":
+            target = ROOT / "404.html"
+        else:
+            target = ROOT / p["path"].strip("/") / "index.html" if p["path"] != "/" else ROOT / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html_out, encoding="utf-8")
+    real = [p for p in pages if p["path"] != "/404/"]
+    (ROOT / "sitemap.xml").write_text(sitemap(real), encoding="utf-8")
+    (ROOT / "robots.txt").write_text(robots(), encoding="utf-8")
+    (ROOT / "llms.txt").write_text(llms(real), encoding="utf-8")
+    counts = {}
+    for p in real:
+        counts[p["kind"]] = counts.get(p["kind"], 0) + 1
+    print(f"Built {len(real)} pages for {SITE_URL}: {counts}")
+
+
+if __name__ == "__main__":
+    main()
