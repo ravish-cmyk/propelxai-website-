@@ -25,7 +25,6 @@
 
   /* Fixed radii, scaled to match the variables above. */
   .skip-link { border-radius: 16px; }
-  .logo__mark { border-radius: 13px; }
   .nav__burger, .mobile-menu a { border-radius: 19px; }
   .svc, .plan { border-radius: 40px; }
   .svc__icon { border-radius: 34px; }

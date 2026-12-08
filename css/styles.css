@@ -154,9 +154,8 @@ p { margin: 0; }
   box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 6px 0 -2px #E1E1DA, 0 18px 40px -20px rgba(0,0,0,.35);
 }
 .logo { display: inline-flex; align-items: center; gap: 10px; }
-.logo__mark { width: 32px; height: 32px; border-radius: 8px; background: var(--ink); color: var(--lime); display: grid; place-items: center; }
-.logo__mark svg { width: 20px; height: 20px; }
-.logo__text { font-family: var(--font-head); font-weight: 600; font-size: 22px; letter-spacing: -0.03em; }
+.logo__mark { width: auto; height: 32px; display: block; }
+.logo__text { width: auto; height: 20px; display: block; }
 .nav__links { display: flex; gap: clamp(18px, 2.2vw, 30px); white-space: nowrap; }
 /* compact CTA so it always sits inside the navbar pill */
 .nav__cta { flex-shrink: 0; gap: 14px; padding: 5px 5px 5px 20px; font-size: 13px; letter-spacing: .14em; }
@@ -614,6 +613,9 @@ p { margin: 0; }
    RESPONSIVE
    ========================================================= */
 @media (max-width: 1200px) {
+  .nav__inner { padding-left: 20px; }
+  .logo__mark { height: 28px; }
+  .logo__text { height: 16px; }
   .footer__grid { grid-template-columns: 1fr 1fr 1fr; }
   .footer__form { grid-column: 1 / -1; max-width: 620px; }
   .svc__head { grid-template-columns: 120px 84px 1fr 1fr 44px; gap: 0 22px; }
@@ -661,7 +663,8 @@ p { margin: 0; }
   body { font-size: 15px; }
   .nav { top: 12px; }
   .nav__inner { padding: 8px 8px 8px 16px; gap: 10px; }
-  .logo__text { font-size: 18px; }
+  .logo__mark { height: 28px; }
+  .logo__text { height: 15px; }
   .nav__cta { display: none; }
   .nav__burger { margin-left: auto; }
   .hero__content { padding-top: 130px; }
