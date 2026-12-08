@@ -711,3 +711,7 @@ p { margin: 0; }
   .footer__watermark { transform: none !important; opacity: 1 !important; }
   html { scroll-behavior: auto; }
 }
+
+/* founder social links (homepage founder card) */
+.founder__card .founder-social { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.founder__card .founder-social a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }

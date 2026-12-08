@@ -33,9 +33,15 @@ PHONE_RAW = "+919860353534"
 EMAIL = "ravishkhanbusiness@gmail.com"
 WHATSAPP = "https://wa.me/919860353534"
 FOUNDER = "Ravish Khan"
+# Official Propelxai profiles: footer, contact page and Organization sameAs.
 SOCIALS = [
-    ("Instagram", "https://www.instagram.com/ravish.creates/"),
+    ("Instagram", "https://www.instagram.com/propelxai"),
+    ("LinkedIn", "https://www.linkedin.com/company/propelxai/"),
+]
+# Ravish Khan's personal profiles: founder sections and Person sameAs.
+FOUNDER_SOCIALS = [
     ("LinkedIn", "https://www.linkedin.com/in/ravish-khan-344134385"),
+    ("Instagram", "https://www.instagram.com/ravish.creates"),
 ]
 CITIES = ["Akola", "Amravati", "Nanded"]
 
@@ -142,7 +148,7 @@ def founder_node():
         "image": abs_url("/images/ravish-khan.jpg"),
         "url": abs_url("/about/"),
         "worksFor": {"@id": abs_url("/#organization")},
-        "sameAs": [u for _, u in SOCIALS],
+        "sameAs": [u for _, u in FOUNDER_SOCIALS],
     }
 
 
@@ -560,6 +566,8 @@ def llms(pages):
     return f"""# {BRAND}
 
 > {BRAND} is a founder-led SEO, AEO (answer engine optimisation / AI search) and website development agency based in Akola, Maharashtra, India. Founder: {FOUNDER}. It serves businesses in Akola, Amravati and Nanded. Phone and WhatsApp: {PHONE}. Email: {EMAIL}.
+
+Official profiles: {", ".join(f"[{BRAND} on {n}]({u})" for n, u in SOCIALS)}. Founder profiles: {", ".join(f"[{FOUNDER} on {n}]({u})" for n, u in FOUNDER_SOCIALS)}.
 
 Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (WhatsApp lead follow-up, booking, CRM), and custom software development. Pricing is quoted per project after a free audit.
 
