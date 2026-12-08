@@ -235,7 +235,18 @@
 /* Pricing page plan cards (reuse the homepage .plan styles) */
 .pricing-plans { padding: 10px 0 40px; }
 .pricing-plans .plans__grid { margin: 0 auto; max-width: 1140px; }
-.plans__grid--priced { align-items: start; }
+.plans__grid--priced { align-items: stretch; }
+/* Equal-height cards: each card fills its grid row, the features panel takes the
+   spare space, and the booking button sits at the bottom of the top panel. */
+.plans__grid--priced .plan { display: flex; flex-direction: column; }
+.plans__grid--priced .plan__features { flex: 1; }
+.plans__grid--priced .plan__top { display: flex; flex-direction: column; }
+.plans__grid--priced .plan__top .btn--block { margin-top: auto; }
+/* Where subgrid works, line up the two top panels too, so both buttons sit level. */
+@supports (grid-template-rows: subgrid) {
+  .plans__grid--priced { grid-template-rows: auto; grid-auto-rows: auto; }
+  .plans__grid--priced .plan { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+}
 .plans__grid--priced .plan h3 { font-size: clamp(26px, 2.6vw, 30px); }
 .plans__grid--priced .plan__label { color: var(--muted); font-weight: 500; }
 .plans__grid--priced .plan__top--lime .plan__label { color: rgba(0,0,0,.6); }
