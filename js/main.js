@@ -273,4 +273,14 @@
     atTop(); window.addEventListener('scroll', atTop, { passive: true });
   }
   if (wa && bar) new IntersectionObserver(([e]) => wa.classList.toggle('is-away', e.isIntersecting)).observe(bar);
+
+  /* ---------- mobile booking bar: after the hero, hidden over the footer ---------- */
+  const mcta = document.querySelector('.mobile-cta');
+  const foot = document.querySelector('.footer');
+  if (mcta) {
+    let footIn = false;
+    const sync = () => mcta.classList.toggle('is-on', window.scrollY > 560 && !footIn);
+    if (foot) new IntersectionObserver(([e]) => { footIn = e.isIntersecting; sync(); }).observe(foot);
+    sync(); window.addEventListener('scroll', sync, { passive: true });
+  }
 })();

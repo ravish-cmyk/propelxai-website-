@@ -228,7 +228,7 @@ p { margin: 0; }
   line-height: 1.02;
   text-shadow: 0 2px 30px rgba(10, 50, 110, .18);
 }
-.hero__sub { margin-top: 22px; max-width: 560px; font-size: 19px; line-height: 1.55; color: #fff; text-shadow: 0 1px 14px rgba(10,50,110,.45); }
+.hero__sub { margin-top: 22px; max-width: 600px; font-size: 19px; line-height: 1.55; color: #fff; text-shadow: 0 1px 14px rgba(10,50,110,.45); }
 .hero .btn { margin-top: 34px; }
 
 .hero__cards {
@@ -477,7 +477,10 @@ p { margin: 0; }
 .founder__lime span { color: rgba(0,0,0,.6); }
 .founder__right {
   border-radius: var(--radius); min-height: 560px; display: grid; place-items: center; padding: 70px 40px; overflow: hidden;
-  background: radial-gradient(ellipse 70% 55% at 50% 100%, rgba(200,240,49,.22), transparent 70%), var(--ink);
+  background: url("../images/founder-card-bg.webp") center / cover no-repeat, linear-gradient(180deg, #1f6fd0 0%, #4c97e3 55%, #5a8a26 72%, #1d2b0c 100%);
+}
+@media (max-width: 720px) {
+  .founder__right { background-image: url("../images/founder-card-bg-sm.webp"), linear-gradient(180deg, #1f6fd0 0%, #4c97e3 55%, #5a8a26 72%, #1d2b0c 100%); }
 }
 .quote-stack { position: relative; width: min(100%, 400px); height: 400px; }
 .quote {

@@ -21,7 +21,7 @@
   .svc__toggle, .pills span, .pill-time, .project__tag, .carousel__btn,
   .status, .status__dot, .switch, .switch span, .plan li::before,
   .qa__plus, .wa-float, .page-hero__meta img, .takeaways li::before,
-  .home-areas__links a { corner-shape: round; }
+  .home-areas__links a, .call-step__num, .hero__reassure li::before { corner-shape: round; }
 
   /* Fixed radii, scaled to match the variables above. */
   .skip-link { border-radius: 16px; }

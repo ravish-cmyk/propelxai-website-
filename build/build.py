@@ -89,6 +89,8 @@ def booking_attrs():
 
 
 BOOKING = booking_attrs()
+# Reassurance line shown under the main booking buttons.
+CTA_NOTE = "Free 30-minute call with Ravish. No obligation, no pressure."
 # Contact page card; hidden while BOOKING_URL still points at the contact page itself.
 BOOKING_CARD = (f'<div class="contact-card"><small>Book a call</small><a {BOOKING}>Pick a time</a></div>'
                 if BOOKING_URL.startswith("http") else "")
@@ -335,7 +337,7 @@ def nav(active):
 {links}
     </nav>
     <a class="btn btn--dark nav__cta" {BOOKING}>
-      <span class="btn__label">Book a call</span>
+      <span class="btn__label">Book a free call</span>
       {ARROW}
     </a>
     <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
@@ -366,6 +368,7 @@ def footer():
           <span class="btn__label">Book your free audit</span>
           {ARROW}
         </a>
+        <p class="cta-note cta-note--light">{CTA_NOTE}</p>
       </div>
       <div class="footer__col">
         <h3>Explore</h3>
@@ -401,6 +404,10 @@ def footer():
 <a class="wa-float" href="{WHATSAPP}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
 </a>
+
+<div class="mobile-cta">
+  <a class="btn btn--lime mobile-cta__btn" {BOOKING}><span class="btn__label">Book a free 30-min call</span>{ARROW}</a>
+</div>
 
 <script src="/js/main.js" defer></script>
 </body>
@@ -477,7 +484,10 @@ def cta_strip(page):
     text = page.get("cta", "You've built something worth finding. Book a free call and Ravish will look at where your business stands on Google, Maps and AI search, and hand you a prioritised fix list you can use with or without us.")
     return f"""<section class="cta-strip"><div class="cta-strip__inner">
   <p>{text}</p>
-  <a class="btn btn--lime" {BOOKING}><span class="btn__label">Book a free audit</span>{ARROW}</a>
+  <div class="cta-strip__action">
+    <a class="btn btn--lime" {BOOKING}><span class="btn__label">Book a free audit</span>{ARROW}</a>
+    <p class="cta-note">{CTA_NOTE}</p>
+  </div>
 </div></section>"""
 
 
@@ -532,7 +542,8 @@ def render_plans(page):
 
 
 def render_plans_section(page):
-    return f'<section class="pricing-plans" aria-label="Plans"><div class="container">{render_plans(page)}</div></section>'
+    return (f'<section class="pricing-plans" aria-label="Plans"><div class="container">{render_plans(page)}'
+            f'<p class="plans__note">Both plans start with a free 30-minute call. Ravish will tell you which one fits, or if you don\'t need either yet.</p></div></section>')
 
 
 def render_minimal(page, registry):
@@ -652,11 +663,13 @@ def expand_lists(pages):
     plan_cards = render_plans(priced) if priced else ""
     for p in pages:
         p["body"] = p["body"].replace("{{PLANS}}", plan_cards)
+        for plan in (priced or {}).get("plans", []):
+            p["body"] = p["body"].replace("{{PRICE:" + plan["id"] + "}}", f'₹{plan["price"]:,}')
         def repl(m):
             parts = m.group(1).split(":")
             limit = int(parts[2]) if len(parts) > 2 else None
             return render_listing(pages, parts[0], parts[1] if len(parts) > 1 else "/", limit)
-        p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW).replace("{{BOOKING}}", BOOKING).replace("{{BOOKING_CARD}}", BOOKING_CARD)
+        p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW).replace("{{BOOKING}}", BOOKING).replace("{{BOOKING_CARD}}", BOOKING_CARD).replace("{{CTA_NOTE}}", CTA_NOTE)
 
 
 # ---------------------------------------------------------------------------
