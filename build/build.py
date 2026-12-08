@@ -144,7 +144,7 @@ def org_node():
         "@id": abs_url("/#organization"),
         "name": BRAND,
         "url": abs_url("/"),
-        "logo": abs_url("/favicon.svg"),
+        "logo": abs_url("/icon-512.png"),
         "image": abs_url("/images/ravish-khan.jpg"),
         "telephone": PHONE,
         "email": EMAIL,
@@ -289,7 +289,11 @@ def head(page, registry):
   <title>{esc(page["title"])}</title>
   <meta name="description" content="{esc(page["description"])}">{canonical}
   <meta name="robots" content="{robots}">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#111111">
   <meta name="author" content="{FOUNDER}">
   <meta name="geo.region" content="IN-MH">
