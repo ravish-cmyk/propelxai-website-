@@ -157,7 +157,15 @@ p { margin: 0; }
 .logo__mark { width: 32px; height: 32px; border-radius: 8px; background: var(--ink); color: var(--lime); display: grid; place-items: center; }
 .logo__mark svg { width: 20px; height: 20px; }
 .logo__text { font-family: var(--font-head); font-weight: 600; font-size: 22px; letter-spacing: -0.03em; }
-.nav__links { display: flex; gap: 30px; white-space: nowrap; }
+.nav__links { display: flex; gap: clamp(18px, 2.2vw, 30px); white-space: nowrap; }
+/* compact CTA so it always sits inside the navbar pill */
+.nav__cta { flex-shrink: 0; gap: 14px; padding: 5px 5px 5px 20px; font-size: 13px; letter-spacing: .14em; }
+.nav__cta .btn__knob { width: 64px; height: 34px; }
+.nav__cta .btn__arrow { width: 26px; height: 26px; }
+.nav__cta .btn__arrow svg { width: 15px; height: 15px; }
+.nav__cta .btn__dot { right: 11px; }
+.nav__cta:hover .btn__arrow { left: 34px; }
+.nav__cta:hover .btn__dot { right: 45px; }
 .nav__links a { font-weight: 600; font-size: 14px; letter-spacing: .13em; text-transform: uppercase; position: relative; }
 .nav__links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: var(--ink); transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease); }
 .nav__links a:hover::after { transform: scaleX(1); transform-origin: left; }
