@@ -527,7 +527,11 @@ def render_plans(page):
     <ul>{lis}</ul>
   </div>
 </div>""")
-    return f'<section class="pricing-plans" aria-label="Plans"><div class="container"><div class="plans__grid">{"".join(cards)}</div></div></section>'
+    return f'<div class="plans__grid plans__grid--priced">{"".join(cards)}</div>'
+
+
+def render_plans_section(page):
+    return f'<section class="pricing-plans" aria-label="Plans"><div class="container">{render_plans(page)}</div></section>'
 
 
 def render_minimal(page, registry):
@@ -620,7 +624,7 @@ def render_page(page, registry):
     {render_faqs(page)}
   </article>
 </div>"""
-    plans = render_plans(page) if page.get("plans") else ""
+    plans = render_plans_section(page) if page.get("plans") else ""
     out.append('<main id="main">\n' + hero + "\n" + plans + article + "\n" + render_related(page, registry) + "\n" + cta_strip(page) + "\n</main>")
     out.append(footer())
     return "\n".join(out)
@@ -643,7 +647,10 @@ def render_listing(pages, kind, prefix, limit=None):
 
 
 def expand_lists(pages):
+    priced = next((p for p in pages if p.get("plans")), None)
+    plan_cards = render_plans(priced) if priced else ""
     for p in pages:
+        p["body"] = p["body"].replace("{{PLANS}}", plan_cards)
         def repl(m):
             parts = m.group(1).split(":")
             limit = int(parts[2]) if len(parts) > 2 else None

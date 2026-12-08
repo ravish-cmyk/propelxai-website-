@@ -237,13 +237,16 @@
 
 /* Pricing page plan cards (reuse the homepage .plan styles) */
 .pricing-plans { padding: 10px 0 40px; }
-.pricing-plans .plans__grid { margin: 0 auto; max-width: 1140px; align-items: start; }
-.pricing-plans .plan h3 { font-size: clamp(26px, 2.6vw, 30px); }
-.pricing-plans .plan__label { color: var(--muted); font-weight: 500; }
-.pricing-plans .plan__top--lime .plan__label { color: rgba(0,0,0,.6); }
-.pricing-plans .plan ul { grid-template-columns: 1fr; gap: 14px; }
+.pricing-plans .plans__grid { margin: 0 auto; max-width: 1140px; }
+.plans__grid--priced { align-items: start; }
+.plans__grid--priced .plan h3 { font-size: clamp(26px, 2.6vw, 30px); }
+.plans__grid--priced .plan__label { color: var(--muted); font-weight: 500; }
+.plans__grid--priced .plan__top--lime .plan__label { color: rgba(0,0,0,.6); }
+.plans__grid--priced .plan ul { grid-template-columns: 1fr; gap: 14px; }
 .plan__lead-in { margin-top: 22px; font-weight: 600; }
-.pricing-plans .plan--dark .plan__lead-in { color: #fff; }
-.pricing-plans .plan__price { white-space: nowrap; }
-.pricing-plans .plan__price-row { grid-template-columns: 1fr; gap: 14px; margin: 30px 0; }
-.pricing-plans .plan__price-row p { justify-self: start; max-width: 40ch; }
+.plans__grid--priced .plan--dark .plan__lead-in { color: #fff; }
+.plans__grid--priced .plan__price { white-space: nowrap; }
+.plans__grid--priced .plan__price-row { grid-template-columns: 1fr; gap: 14px; margin: 30px 0; }
+.plans__grid--priced .plan__price-row p { justify-self: start; max-width: 40ch; }
+.plans__more { position: relative; text-align: center; margin-top: 34px; font-weight: 600; }
+.plans__more a { border-bottom: 2px solid var(--lime-2); }
