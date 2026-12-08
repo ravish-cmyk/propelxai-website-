@@ -233,6 +233,16 @@ def schema_for(page, registry):
         for b in blocks)
 
 
+SITE_CSS = """  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/squircle.css">"""
+# Plain reading stylesheet for pages with "layout": "minimal" (the /ai/ facts page).
+MINIMAL_CSS = '  <link rel="stylesheet" href="/css/minimal.css">'
+
+
 def head(page, registry):
     url = abs_url(page["path"])
     img = abs_url(page.get("image", "/images/cta-landscape.jpg"))
@@ -270,11 +280,7 @@ def head(page, registry):
   <meta name="twitter:image" content="{img}">
   <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/styles.css">
-  <link rel="stylesheet" href="/css/pages.css">
+{MINIMAL_CSS if page.get("layout") == "minimal" else SITE_CSS}
 
 {schema_for(page, registry)}
 </head>"""
@@ -471,7 +477,55 @@ def wrap_table(m):
     return f'<div class="{cls}" tabindex="0">{t}</div>'
 
 
+def render_minimal(page, registry):
+    """Plain, script-free layout for reference pages read mostly by AI agents:
+    a simple header and footer, no sticky nav, animations or cards."""
+    body, toc = add_heading_ids(page["body"])
+    body = re.sub(r"<table.*?</table>", wrap_table, body, flags=re.S)
+    links = " ".join(f'<a href="{p}">{n}</a>' for n, p in NAV)
+    lead = f'<p class="lead">{page["lead"]}</p>' if page.get("lead") else ""
+    toc_html = ""
+    if len(toc) >= 3:
+        lis = "".join(f'<li><a href="#{i}">{esc(t)}</a></li>' for i, t in toc)
+        toc_html = f'<nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>{lis}</ol></nav>'
+    faqs = ""
+    if page.get("faqs"):
+        qa = "\n".join(f"<h3>{esc(q)}</h3>\n<p>{a}</p>" for q, a in page["faqs"])
+        faqs = f'<section id="faq"><h2 id="faqs">{esc(page.get("faqTitle", "Frequently asked questions"))}</h2>\n{qa}</section>'
+    related = ""
+    if page.get("related"):
+        lis = "".join(f'<li><a href="{p}">{esc(registry[p].get("crumb") or registry[p]["h1"])}</a></li>' for p in page["related"])
+        related = f'<section><h2>{esc(page.get("relatedTitle", "Keep reading"))}</h2><ul>{lis}</ul></section>'
+    social = " · ".join(f'<a href="{u}" rel="noopener">{BRAND} {n}</a>' for n, u in SOCIALS)
+    return f"""{head(page, registry)}
+<body>
+<header class="site">
+  <a class="brand" href="/">{BRAND}</a>
+  <nav aria-label="Primary">{links}</nav>
+</header>
+<main id="main">
+{render_breadcrumbs(page, registry)}
+<h1>{page["h1"]}</h1>
+{lead}
+{toc_html}
+{body}
+{faqs}
+{related}
+</main>
+<footer class="site">
+  <p><strong>{BRAND}</strong>, Akola, Maharashtra, India. Serving Akola, Amravati and Nanded.</p>
+  <p>Phone and WhatsApp: <a href="tel:{PHONE_RAW}">{PHONE}</a> · Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+  <p>{social}</p>
+  <p><a href="/">← Back to the {BRAND} website</a></p>
+</footer>
+</body>
+</html>
+"""
+
+
 def render_page(page, registry):
+    if page.get("layout") == "minimal":
+        return render_minimal(page, registry)
     out = [head(page, registry), nav(page["path"])]
     if page.get("layout") == "raw":
         out.append('<main id="main">\n' + page["body"] + "\n</main>")

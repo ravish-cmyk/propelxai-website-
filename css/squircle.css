@@ -1,0 +1,43 @@
+/* =========================================================
+   Squircle corners (CSS Borders 4 `corner-shape`).
+   Progressive enhancement: browsers without support keep the
+   normal border-radius from styles.css / pages.css.
+   A squircle corner of the same radius looks tighter, so the
+   radii are raised ~1.6x to keep a similar visual softness.
+   Not loaded on the plain /ai/ page.
+   ========================================================= */
+@supports (corner-shape: squircle) {
+  :root {
+    --radius-lg: 52px;
+    --radius: 32px;
+    --radius-sm: 22px;
+  }
+
+  *, *::before, *::after { corner-shape: squircle; }
+
+  /* Circles and pills stay perfectly round. */
+  .chip, .btn, .btn__knob, .btn__arrow, .btn__dot,
+  .hcard--dark img, .pulse, .avatars > *, .tag-marquee span,
+  .svc__toggle, .pills span, .pill-time, .project__tag, .carousel__btn,
+  .status, .status__dot, .switch, .switch span, .plan li::before,
+  .qa__plus, .wa-float, .page-hero__meta img, .takeaways li::before,
+  .home-areas__links a { corner-shape: round; }
+
+  /* Fixed radii, scaled to match the variables above. */
+  .skip-link { border-radius: 16px; }
+  .logo__mark { border-radius: 13px; }
+  .nav__burger, .mobile-menu a { border-radius: 19px; }
+  .svc, .plan { border-radius: 40px; }
+  .svc__icon { border-radius: 34px; }
+  .step__icon { border-radius: 26px; }
+  .quote__mark, .founder__shield { border-radius: 22px; }
+  .quote figcaption img { border-radius: 16px; }
+  .fan__item { border-radius: 32px; }
+  .prose code { border-radius: 8px; }
+}
+
+@media (max-width: 1024px) {
+  @supports (corner-shape: squircle) {
+    .svc__icon { border-radius: 28px; }
+  }
+}

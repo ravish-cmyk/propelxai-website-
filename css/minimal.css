@@ -1,0 +1,32 @@
+/* Plain reading styles for the /ai/ facts page: no scripts, no effects. */
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0 20px;
+  background: #fff; color: #1a1a1a;
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+header.site, main, footer.site { max-width: 760px; margin: 0 auto; }
+header.site { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; padding: 20px 0 14px; border-bottom: 1px solid #ddd; }
+header.site .brand { font-weight: 700; font-size: 19px; color: #111; text-decoration: none; }
+header.site nav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 15px; }
+a { color: #1a55a6; }
+a:hover { color: #0d3a78; }
+.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 0; padding: 0; font-size: 14px; color: #666; }
+.crumbs li + li::before { content: "/"; margin-right: 6px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 18px 0 14px; }
+h2 { font-size: 24px; line-height: 1.3; margin: 2em 0 .5em; padding-top: .6em; border-top: 1px solid #eee; }
+h3 { font-size: 18px; line-height: 1.35; margin: 1.4em 0 .3em; }
+p, ul, ol { margin: 0 0 1em; }
+li { margin-bottom: .3em; }
+.lead { font-size: 19px; color: #333; }
+.ai-note { background: #f5f5f2; border-left: 4px solid #999; padding: 12px 16px; font-size: 16px; }
+.toc { margin: 1.5em 0; font-size: 16px; }
+.toc h2 { font-size: 16px; margin: 0 0 .4em; padding: 0; border: 0; }
+.table-wrap { overflow-x: auto; margin: 1em 0 1.4em; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+caption { text-align: left; font-weight: 600; padding-bottom: 6px; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+thead th { background: #f5f5f2; }
+footer.site { margin-top: 3em; padding: 18px 0 30px; border-top: 1px solid #ddd; font-size: 15px; color: #444; }
+footer.site p { margin: 0 0 .5em; }
+@media (max-width: 600px) { body { font-size: 16px; } h1 { font-size: 26px; } }
