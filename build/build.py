@@ -55,7 +55,6 @@ NAV = [
     ("Services", "/services/"),
     ("Pricing", "/pricing/"),
     ("Areas", "/areas-we-serve/"),
-    ("Blog", "/blog/"),
     ("About", "/about/"),
     ("Contact", "/contact/"),
 ]

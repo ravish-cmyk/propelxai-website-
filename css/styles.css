@@ -620,12 +620,6 @@ p { margin: 0; }
   .svc__icon { width: 84px; height: 84px; }
   .svc__body-inner { grid-template-columns: 226px 1fr 1fr 44px; gap: 0 22px; }
 }
-/* seven nav links: tighten them on small laptops so the CTA stays inside the pill */
-@media (min-width: 1025px) and (max-width: 1240px) {
-  .nav__inner { gap: 16px; }
-  .nav__links { gap: 14px; }
-  .nav__links a { font-size: 13px; letter-spacing: .08em; }
-}
 @media (max-width: 1024px) {
   .nav__links { display: none; }
   .nav__inner { width: min(100% - 32px, 1000px); }
