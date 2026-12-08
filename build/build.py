@@ -363,7 +363,7 @@ def footer():
     <div class="footer__grid footer__grid--pages">
       <div class="footer__form reveal" id="audit">
         <h2>Get your free SEO audit</h2>
-        <p>Book a free call with Ravish. He'll go through your website, Google Business Profile and AI-search visibility with you and show you what's blocking your enquiries.</p>
+        <p>Book a free call with Ravish. He'll go through your website, Google Business Profile and AI-search visibility with you, show you what's holding your enquiries back, and give you an honest view of what's worth doing.</p>
         <a class="btn btn--lime" {BOOKING}>
           <span class="btn__label">Book your free audit</span>
           {ARROW}
@@ -476,7 +476,7 @@ def render_takeaways(page):
 
 
 def cta_strip(page):
-    text = page.get("cta", "Want to know where your business stands on Google, Maps and AI search? Book a free call and Ravish will audit it with you and hand you a prioritised fix list.")
+    text = page.get("cta", "You've built something worth finding. Book a free call and Ravish will look at where your business stands on Google, Maps and AI search, and hand you a prioritised fix list you can use with or without us.")
     return f"""<section class="cta-strip"><div class="cta-strip__inner">
   <p>{text}</p>
   <a class="btn btn--lime" {BOOKING}><span class="btn__label">Book a free audit</span>{ARROW}</a>
