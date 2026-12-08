@@ -131,11 +131,13 @@
 .services__more { margin-top: 40px; text-align: center; }
 
 /* footer with an extra column */
-.footer__grid--pages { grid-template-columns: 440px 1fr 1fr 1fr 1.3fr; gap: 40px; }
+.footer__grid--pages { grid-template-columns: 440px 1fr 1fr 1fr minmax(max-content, 1.3fr); gap: 40px; }
 
 /* ---------- responsive ---------- */
-@media (max-width: 1200px) {
-  .footer__grid--pages { grid-template-columns: 1fr 1fr 1fr 1fr; }
+@media (max-width: 1340px) {
+  /* form gets its own row earlier so the contact column can fit the phone and email on one line */
+  .footer__grid--pages { grid-template-columns: 1fr 1fr 1fr minmax(max-content, 1.3fr); }
+  .footer__grid--pages .footer__form { grid-column: 1 / -1; max-width: 620px; }
 }
 @media (max-width: 1024px) {
   .article-wrap { grid-template-columns: minmax(0, 1fr); gap: 30px; }
