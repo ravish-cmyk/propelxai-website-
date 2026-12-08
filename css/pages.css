@@ -327,3 +327,38 @@
   .mobile-cta__btn { display: flex; width: calc(100% - 70px); justify-content: space-between; }
   .mobile-cta.is-on ~ .wa-float, body:has(.mobile-cta.is-on) .wa-float { bottom: max(14px, env(safe-area-inset-bottom)); right: 12px; width: 52px; height: 52px; }
 }
+
+/* ---------- Small-phone fixes (mobile audit, Dec 2026) ----------
+   Buttons were white-space: nowrap, so long labels forced cards, the CTA
+   banner and the sticky booking bar wider than the screen. Let the label
+   wrap, keep the knob whole, and let grid children shrink. */
+.plans__grid > .plan, .cta-banner > *, .founder-solo > *, .hero__content { min-width: 0; }
+@media (max-width: 720px) {
+  .btn { white-space: normal; text-align: left; line-height: 1.25; }
+  .btn__label { flex: 1 1 auto; min-width: 0; }
+  .btn__knob { flex: 0 0 auto; }
+  .mobile-cta__btn { width: calc(100% - 64px); gap: 8px; padding-left: 16px; font-size: 12px; letter-spacing: .05em; }
+  /* compact knob: just the arrow circle, so the label fits on one line */
+  .mobile-cta .mobile-cta__btn .btn__knob { width: 40px; }
+  .mobile-cta .mobile-cta__btn .btn__dot { display: none; }
+  .mobile-cta .mobile-cta__btn:hover .btn__arrow { left: 4px; transform: rotate(-45deg); }
+}
+@media (max-width: 400px) {
+  .btn { letter-spacing: .06em; padding-left: 18px; gap: 10px; }
+  .btn__knob { width: 62px; }
+  .btn:hover .btn__arrow { left: 26px; }
+  .btn:hover .btn__dot { right: 41px; }
+  .plans { padding-left: 10px; padding-right: 10px; }
+  .plan { padding: 10px; }
+  .plan__top { padding: 26px 16px 18px; }
+  .plan__features { padding: 22px 10px 10px; }
+  .plan__price { font-size: 42px; }
+  .quote-stack { height: 470px; }
+  .quote { padding: 22px; }
+  .quote__mark { width: 50px; height: 50px; font-size: 52px; padding-top: 18px; }
+  .quote blockquote { margin-top: 22px; font-size: 17px; }
+  .quote figcaption { gap: 12px; }
+  .quote figcaption img { width: 52px; height: 52px; }
+  .quote figcaption strong { font-size: 18px; }
+  .quote figcaption span { font-size: 14px; line-height: 1.3; display: block; }
+}

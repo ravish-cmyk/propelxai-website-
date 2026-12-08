@@ -542,7 +542,9 @@ def render_plans(page):
 
 
 def render_plans_section(page):
-    return (f'<section class="pricing-plans" aria-label="Plans"><div class="container">{render_plans(page)}'
+    title = esc(page.get("plansTitle", f"{BRAND} plans"))
+    return (f'<section class="pricing-plans" aria-labelledby="plans-title"><div class="container">'
+            f'<h2 class="sr-only" id="plans-title">{title}</h2>{render_plans(page)}'
             f'<p class="plans__note">Both plans start with a free 30-minute call. Ravish will tell you which one fits, or if you don\'t need either yet.</p></div></section>')
 
 
@@ -670,6 +672,10 @@ def expand_lists(pages):
             limit = int(parts[2]) if len(parts) > 2 else None
             return render_listing(pages, parts[0], parts[1] if len(parts) > 1 else "/", limit)
         p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW).replace("{{BOOKING}}", BOOKING).replace("{{BOOKING_CARD}}", BOOKING_CARD).replace("{{CTA_NOTE}}", CTA_NOTE)
+        if p.get("faqsFromBody"):
+            # FAQ schema must match the questions people can see, so read it from the page itself.
+            p["faqs"] = [(html.unescape(re.sub(r"<[^>]+>", "", q)).strip(), a.strip())
+                         for q, a in re.findall(r'<details class="qa[^"]*"><summary>(.*?)</summary><div class="qa__a">(.*?)</div></details>', p["body"], re.S)]
 
 
 # ---------------------------------------------------------------------------
