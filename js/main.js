@@ -273,20 +273,4 @@
     atTop(); window.addEventListener('scroll', atTop, { passive: true });
   }
   if (wa && bar) new IntersectionObserver(([e]) => wa.classList.toggle('is-away', e.isIntersecting)).observe(bar);
-
-  /* ---------- footer audit form -> WhatsApp ---------- */
-  const form = document.getElementById('audit');
-  if (form) {
-    // "Free SEO audit" buttons scroll here; put the cursor in the field once we arrive
-    document.querySelectorAll('a[href="#audit"]').forEach((a) => a.addEventListener('click', () => {
-      setTimeout(() => form.site.focus({ preventScroll: true }), reduce ? 0 : 900);
-    }));
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const v = form.site.value.trim();
-      if (!v) return;
-      const msg = `Hi Ravish, I'd like a free SEO audit for: ${v}`;
-      window.open(`https://wa.me/919860353534?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-    });
-  }
 })();

@@ -21,6 +21,11 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # The one setting to change when the client's domain goes live.
 SITE_URL = "https://propelxai.com"
+
+# Every call-to-action on the site (Book a call, Free SEO audit, Free
+# consultation, footer box, CTA strips, blog CTAs) links here. Paste the
+# client's booking calendar URL in place of "/contact/" and rebuild.
+BOOKING_URL = "/contact/"
 # ---------------------------------------------------------------------------
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,6 +79,18 @@ FOOTER_AREAS = [
     ("Amravati", "/areas-we-serve/amravati/"),
     ("Nanded", "/areas-we-serve/nanded/"),
 ]
+
+def booking_attrs():
+    """href (plus new-tab attributes for an external calendar) for every CTA."""
+    if BOOKING_URL.startswith("http"):
+        return f'href="{BOOKING_URL}" target="_blank" rel="noopener"'
+    return f'href="{BOOKING_URL}"'
+
+
+BOOKING = booking_attrs()
+# Contact page card; hidden while BOOKING_URL still points at the contact page itself.
+BOOKING_CARD = (f'<div class="contact-card"><small>Book a call</small><a {BOOKING}>Pick a time</a></div>'
+                if BOOKING_URL.startswith("http") else "")
 
 ARROW = ('<span class="btn__knob" aria-hidden="true"><span class="btn__arrow"><svg viewBox="0 0 24 24">'
          '<path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" '
@@ -283,7 +300,7 @@ def nav(active):
     <nav class="nav__links" aria-label="Primary">
 {links}
     </nav>
-    <a class="btn btn--dark nav__cta" href="{WHATSAPP}?text=Hi%20Ravish%2C%20I%27d%20like%20to%20book%20a%20free%20strategy%20call." target="_blank" rel="noopener">
+    <a class="btn btn--dark nav__cta" {BOOKING}>
       <span class="btn__label">Book a call</span>
       {ARROW}
     </a>
@@ -292,8 +309,8 @@ def nav(active):
   <div class="mobile-menu" id="mobileMenu" hidden>
 {mlinks}
     <a href="tel:{PHONE_RAW}">Call {PHONE}</a>
-    <a class="btn btn--block mobile-menu__cta" href="/free-seo-audit/">
-      <span class="btn__label">Free SEO audit</span>
+    <a class="btn btn--block mobile-menu__cta" {BOOKING}>
+      <span class="btn__label">Book a free call</span>
       {ARROW}
     </a>
   </div>
@@ -308,18 +325,14 @@ def footer():
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__grid footer__grid--pages">
-      <form class="footer__form reveal" id="audit">
+      <div class="footer__form reveal" id="audit">
         <h2>Get your free SEO audit</h2>
-        <p>Share your website or business name. Ravish will reply on WhatsApp with what's blocking your enquiries.</p>
-        <div class="footer__field">
-          <label class="sr-only" for="auditInput">Website or business name</label>
-          <input id="auditInput" name="site" type="text" placeholder="Website or business name" required>
-          <button class="btn btn--lime" type="submit">
-            <span class="btn__label">Send</span>
-            {ARROW}
-          </button>
-        </div>
-      </form>
+        <p>Book a free call with Ravish. He'll go through your website, Google Business Profile and AI-search visibility with you and show you what's blocking your enquiries.</p>
+        <a class="btn btn--lime" {BOOKING}>
+          <span class="btn__label">Book your free audit</span>
+          {ARROW}
+        </a>
+      </div>
       <div class="footer__col">
         <h3>Explore</h3>
 {col(FOOTER_EXPLORE)}
@@ -427,10 +440,10 @@ def render_takeaways(page):
 
 
 def cta_strip(page):
-    text = page.get("cta", "Want to know where your business stands on Google, Maps and AI search? Ravish will audit it for free and send you a prioritised fix list.")
+    text = page.get("cta", "Want to know where your business stands on Google, Maps and AI search? Book a free call and Ravish will audit it with you and hand you a prioritised fix list.")
     return f"""<section class="cta-strip"><div class="cta-strip__inner">
   <p>{text}</p>
-  <a class="btn btn--lime" href="/free-seo-audit/"><span class="btn__label">Free SEO audit</span>{ARROW}</a>
+  <a class="btn btn--lime" {BOOKING}><span class="btn__label">Book a free audit</span>{ARROW}</a>
 </div></section>"""
 
 
@@ -527,7 +540,7 @@ def expand_lists(pages):
             parts = m.group(1).split(":")
             limit = int(parts[2]) if len(parts) > 2 else None
             return render_listing(pages, parts[0], parts[1] if len(parts) > 1 else "/", limit)
-        p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW)
+        p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW).replace("{{BOOKING}}", BOOKING).replace("{{BOOKING_CARD}}", BOOKING_CARD)
 
 
 # ---------------------------------------------------------------------------
