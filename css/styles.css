@@ -117,12 +117,8 @@ p { margin: 0; }
 .link-underline {
   display: inline-block; font-weight: 700; font-size: 15px; letter-spacing: .16em; text-transform: uppercase;
   color: #fff; padding-bottom: 4px;
-  background: linear-gradient(currentColor, currentColor) left bottom / 100% 2px no-repeat;
-  transition: background-size .5s var(--ease), color .3s;
 }
-.link-underline:hover { background-size: 35% 2px; color: var(--lime); }
 .link-underline--dark { color: var(--ink); }
-.link-underline--dark:hover { color: var(--ink); }
 
 /* ---------- reveal animations ---------- */
 .reveal { opacity: 0; transform: translateY(34px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
@@ -580,11 +576,11 @@ p { margin: 0; }
 .footer__col { display: grid; gap: 14px; align-content: start; }
 .footer__col h3 { font-family: var(--font-body); font-weight: 500; font-size: 17px; letter-spacing: 0; color: rgba(255,255,255,.6); margin-bottom: 14px; }
 .footer__col a { font-size: 17px; width: fit-content; position: relative; }
-.footer__col a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 1px; background: var(--lime); transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease); }
+.footer__col a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 2px; background: var(--lime); transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease); }
 .footer__col a:hover { color: var(--lime); }
 .footer__col a:hover::after { transform: scaleX(1); transform-origin: left; }
 .footer__phone { font-family: var(--font-head); font-size: 30px !important; letter-spacing: -0.03em; white-space: nowrap; }
-.footer__mail { text-decoration: underline; text-underline-offset: 4px; font-weight: 500; white-space: nowrap; }
+.footer__mail { font-weight: 500; white-space: nowrap; }
 .footer__contact p { color: rgba(255,255,255,.6); margin-top: 18px; font-size: 17px; line-height: 1.6; }
 .footer__watermark {
   font-family: var(--font-head); font-weight: 700; letter-spacing: -0.06em; line-height: .8;
@@ -595,11 +591,10 @@ p { margin: 0; }
   transform: translate3d(0, 120%, 0); will-change: transform;
 }
 .footer__hills { position: relative; aspect-ratio: 3 / 1; min-height: 170px; margin-top: max(-33.3vw * .62, -560px); z-index: 1; background: url("../images/footer-hills.webp") center bottom / cover no-repeat; pointer-events: none; }
-.footer__bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding: 20px max(26px, calc((100% - 1340px) / 2)) 22px; border-top: 1px solid rgba(255,255,255,.25); color: #fff; font-size: 16px; }
+.footer__bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding: 20px max(26px, calc((100% - 1340px) / 2)) 22px; border-top: 1px solid rgba(255,255,255,.25); color: #fff; font-size: 16px; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.45)); }
 .footer__bar p { text-shadow: 0 1px 4px rgba(0,0,0,.35); }
 .footer__social { display: flex; gap: 30px; }
-.footer__social a { font-weight: 500; text-shadow: 0 1px 4px rgba(0,0,0,.35); }
-.footer__social a:hover { color: var(--ink); }
+.footer__social a { font-weight: 600; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
 
 .wa-float {
   position: fixed; right: 22px; bottom: 22px; z-index: 40;
@@ -720,4 +715,29 @@ p { margin: 0; }
 
 /* founder social links (homepage founder card) */
 .founder__card .founder-social { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
-.founder__card .founder-social a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.founder__card .founder-social a { color: var(--ink); font-weight: 600; }
+
+/* ---------- text links: no line at rest, one green line grows in on hover ----------
+   Shared by every plain text link (buttons, pills, cards and the nav keep their own styles).
+   Footer column links use the same look via .footer__col a::after above. */
+.link-underline, .footer__social a, .plans__more a, .prose a:not(.btn):not(.lcard):not(.rcard),
+.crumbs a, .page-hero__meta a, .toc a, .tile a, .founder-social a, .contact-card a,
+.hero__link, .cta-note a, .worry__link {
+  text-decoration: none !important;
+  background-image: linear-gradient(var(--link-line, var(--lime)), var(--link-line, var(--lime)));
+  background-repeat: no-repeat; background-position: left bottom; background-size: 0% 2px;
+  padding-bottom: 3px;
+  transition: background-size .45s var(--ease), color .3s;
+}
+.link-underline:hover, .footer__social a:hover, .plans__more a:hover, .prose a:not(.btn):not(.lcard):not(.rcard):hover,
+.crumbs a:hover, .page-hero__meta a:hover, .toc a:hover, .tile a:hover, .founder-social a:hover, .contact-card a:hover,
+.hero__link:hover, .cta-note a:hover, .worry__link:hover,
+.link-underline:focus-visible, .footer__social a:focus-visible, .plans__more a:focus-visible,
+.prose a:not(.btn):not(.lcard):not(.rcard):focus-visible, .crumbs a:focus-visible, .page-hero__meta a:focus-visible,
+.toc a:focus-visible, .tile a:focus-visible, .founder-social a:focus-visible, .contact-card a:focus-visible,
+.hero__link:focus-visible, .cta-note a:focus-visible, .worry__link:focus-visible {
+  background-size: 100% 2px;
+}
+.footer__social a { padding-bottom: 4px; }
+/* on light backgrounds the slightly deeper green reads better */
+.link-underline--dark, .plans__more a, .prose a, .crumbs a, .page-hero__meta a, .toc a, .tile a, .founder-social a, .contact-card a, .cta-note a, .worry__link { --link-line: var(--lime-2); }
