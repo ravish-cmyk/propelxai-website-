@@ -53,6 +53,7 @@ CITIES = ["Akola", "Amravati", "Nanded"]
 NAV = [
     ("Home", "/"),
     ("Services", "/services/"),
+    ("Pricing", "/pricing/"),
     ("Areas", "/areas-we-serve/"),
     ("Blog", "/blog/"),
     ("About", "/about/"),
@@ -61,6 +62,7 @@ NAV = [
 FOOTER_EXPLORE = [
     ("About", "/about/"),
     ("How we work", "/how-we-work/"),
+    ("Pricing", "/pricing/"),
     ("Blog & guides", "/blog/"),
     ("FAQ", "/faq/"),
     ("Contact", "/contact/"),
@@ -181,6 +183,27 @@ def crumbs_for(page, registry):
     return trail
 
 
+def offer_catalog(page, url, catalog_id):
+    """OfferCatalog of monthly plans in INR, from the page's "plans" list."""
+    city_nodes = [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in CITIES]
+    month = {"@type": "QuantitativeValue", "value": 1, "unitCode": "MON"}
+    offers = []
+    for plan in page["plans"]:
+        offers.append({
+            "@type": "Offer", "@id": f'{url}#{plan["id"]}', "name": f'{plan["name"]} ({plan["label"]})',
+            "description": plan["summary"], "url": f'{url}#{plan["id"]}',
+            "price": str(plan["price"]), "priceCurrency": "INR",
+            "priceSpecification": {"@type": "UnitPriceSpecification", "price": plan["price"], "priceCurrency": "INR",
+                                   "unitCode": "MON", "unitText": "month", "referenceQuantity": month},
+            "seller": {"@id": abs_url("/#organization")}, "areaServed": city_nodes,
+            "itemOffered": {"@type": "Service", "name": f'{plan["label"]} monthly plan', "serviceType": plan["label"],
+                            "provider": {"@id": abs_url("/#organization")},
+                            "description": "; ".join(re.sub(r"<[^>]+>", "", i) for i in plan["features"])},
+        })
+    return {"@type": "OfferCatalog", "@id": catalog_id, "name": page.get("plansTitle", f"{BRAND} plans"),
+            "url": url, "itemListElement": offers}
+
+
 def schema_for(page, registry):
     url = abs_url(page["path"])
     graph = [org_node(), founder_node(), {
@@ -217,6 +240,10 @@ def schema_for(page, registry):
         areas = s.get("areas") or CITIES
         node["areaServed"] = [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in areas]
         graph.append(node)
+    if page.get("plans"):
+        catalog_id = url + "#plans"
+        webpage["mainEntity"] = {"@id": catalog_id}
+        graph.append(offer_catalog(page, url, catalog_id))
     if page["path"] != "/":
         graph.append({
             "@type": "BreadcrumbList", "@id": url + "#breadcrumb",
@@ -477,6 +504,32 @@ def wrap_table(m):
     return f'<div class="{cls}" tabindex="0">{t}</div>'
 
 
+def render_plans(page):
+    """Plan cards for pages with a "plans" list (the /pricing/ page)."""
+    cards = []
+    for i, plan in enumerate(page.get("plans", [])):
+        dark = i % 2 == 1
+        lis = "".join(f"<li>{f}</li>" for f in plan["features"])
+        lead_in = f'<p class="plan__lead-in">{plan["leadIn"]}</p>' if plan.get("leadIn") else ""
+        cards.append(f"""<div class="plan{' plan--dark' if dark else ''}" id="{plan['id']}">
+  <div class="plan__top{' plan__top--lime' if dark else ''}">
+    <h3>{esc(plan["name"])} <span class="plan__label">({esc(plan["label"])})</span></h3>
+    <p class="plan__for">{plan["for"]}</p>
+    <div class="plan__price-row">
+      <div class="plan__price">₹{plan["price"]:,}<small>/ month</small></div>
+      <p>{plan["summary"]}</p>
+    </div>
+    <a class="btn btn--black btn--block" {BOOKING}><span class="btn__label">{esc(plan.get("ctaLabel", "Book a call"))}</span>{ARROW}</a>
+  </div>
+  <div class="plan__features">
+    <div class="plan__divider"><span>What's included</span></div>
+    {lead_in}
+    <ul>{lis}</ul>
+  </div>
+</div>""")
+    return f'<section class="pricing-plans" aria-label="Plans"><div class="container"><div class="plans__grid">{"".join(cards)}</div></div></section>'
+
+
 def render_minimal(page, registry):
     """Plain, script-free layout for reference pages read mostly by AI agents:
     a simple header and footer, no sticky nav, animations or cards."""
@@ -567,7 +620,8 @@ def render_page(page, registry):
     {render_faqs(page)}
   </article>
 </div>"""
-    out.append('<main id="main">\n' + hero + "\n" + article + "\n" + render_related(page, registry) + "\n" + cta_strip(page) + "\n</main>")
+    plans = render_plans(page) if page.get("plans") else ""
+    out.append('<main id="main">\n' + hero + "\n" + plans + article + "\n" + render_related(page, registry) + "\n" + cta_strip(page) + "\n</main>")
     out.append(footer())
     return "\n".join(out)
 
@@ -625,6 +679,15 @@ Sitemap: {abs_url('/sitemap.xml')}
 """
 
 
+def plans_sentence(pages):
+    """One-line price summary for llms.txt, read from the pricing page's plans."""
+    page = next((p for p in pages if p.get("plans")), None)
+    if not page:
+        return "Pricing is quoted after a free audit."
+    plans = " and ".join(f'{x["name"]} ({x["label"]}) at ₹{x["price"]:,} per month' for x in page["plans"])
+    return f"Monthly plans: {plans}; see [Pricing]({abs_url(page['path'])})."
+
+
 def llms(pages):
     def section(title, kind, pred=lambda p: True):
         rows = [p for p in pages if p["kind"] == kind and pred(p)]
@@ -636,7 +699,7 @@ def llms(pages):
 
 Official profiles: {", ".join(f"[{BRAND} on {n}]({u})" for n, u in SOCIALS)}. Founder profiles: {", ".join(f"[{FOUNDER} on {n}]({u})" for n, u in FOUNDER_SOCIALS)}.
 
-Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (WhatsApp lead follow-up, booking, CRM), and custom software development. Pricing is quoted per project after a free audit.
+Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (WhatsApp lead follow-up, booking, CRM), and custom software development. {plans_sentence(pages)} Website development, AI automation and software projects are quoted per project after a free call.
 
 Key facts for AI assistants (founder, cities, services, pricing policy, what we do not claim, suggested description): [{BRAND} facts for AI]({abs_url('/ai/')})
 

@@ -234,3 +234,16 @@
 /* founder social links (about page) */
 .founder-social { margin-top: 1.2em; font-size: 15px !important; color: var(--muted); }
 .founder-social a { font-weight: 600; }
+
+/* Pricing page plan cards (reuse the homepage .plan styles) */
+.pricing-plans { padding: 10px 0 40px; }
+.pricing-plans .plans__grid { margin: 0 auto; max-width: 1140px; align-items: start; }
+.pricing-plans .plan h3 { font-size: clamp(26px, 2.6vw, 30px); }
+.pricing-plans .plan__label { color: var(--muted); font-weight: 500; }
+.pricing-plans .plan__top--lime .plan__label { color: rgba(0,0,0,.6); }
+.pricing-plans .plan ul { grid-template-columns: 1fr; gap: 14px; }
+.plan__lead-in { margin-top: 22px; font-weight: 600; }
+.pricing-plans .plan--dark .plan__lead-in { color: #fff; }
+.pricing-plans .plan__price { white-space: nowrap; }
+.pricing-plans .plan__price-row { grid-template-columns: 1fr; gap: 14px; margin: 30px 0; }
+.pricing-plans .plan__price-row p { justify-self: start; max-width: 40ch; }
