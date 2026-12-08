@@ -25,7 +25,7 @@ SITE_URL = "https://propelxai.com"
 # Every call-to-action on the site (Book a call, Free SEO audit, Free
 # consultation, footer box, CTA strips, blog CTAs) links here. Paste the
 # client's booking calendar URL in place of "/contact/" and rebuild.
-BOOKING_URL = "/contact/"
+BOOKING_URL = "https://calendly.com/ravishging/30min"
 # ---------------------------------------------------------------------------
 
 ROOT = Path(__file__).resolve().parent.parent
