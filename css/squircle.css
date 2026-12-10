@@ -17,7 +17,7 @@
 
   /* Circles and pills stay perfectly round. */
   .chip, .btn, .btn__knob, .btn__arrow, .btn__dot,
-  .hcard--dark img, .pulse, .avatars > *, .tag-marquee span,
+  .avatars > *, .tag-marquee span,
   .svc__toggle, .pills span, .pill-time, .project__tag, .carousel__btn,
   .status, .status__dot, .switch, .switch span, .plan li::before,
   .qa__plus, .wa-float, .page-hero__meta img, .takeaways li::before,

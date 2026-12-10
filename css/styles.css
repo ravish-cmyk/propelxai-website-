@@ -232,13 +232,6 @@ p { margin: 0; }
   width: 300px; display: grid; gap: 12px;
 }
 .hcard { border-radius: var(--radius); padding: 26px 28px; }
-.hcard--dark { background: var(--ink); display: flex; gap: 16px; align-items: flex-start; box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
-.hcard--dark img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 2px solid var(--lime); flex: none; }
-.hcard__kicker { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--lime); font-weight: 600; letter-spacing: .04em; margin-bottom: 4px; }
-.hcard--dark p { font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.88); }
-.hcard--dark strong { color: #fff; }
-.pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 0 rgba(200,240,49,.7); animation: pulse 2s infinite; }
-@keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(200,240,49,0); } 100% { box-shadow: 0 0 0 0 rgba(200,240,49,0); } }
 .hcard--glass {
   background: linear-gradient(160deg, rgba(255,255,255,.28), rgba(255,255,255,.08));
   border: 1px solid rgba(255,255,255,.35);
@@ -625,9 +618,8 @@ p { margin: 0; }
   .nav__inner { width: min(100% - 32px, 1000px); }
   .nav__burger { display: block; }
   .nav__cta { margin-left: auto; }
-  .hero__cards { position: relative; right: auto; bottom: auto; width: auto; grid-template-columns: 1fr 1fr; margin: 60px auto 0; width: min(100% - 2 * var(--edge) - 20px, var(--max)); padding-bottom: 80px; }
+  .hero__cards { position: relative; right: auto; bottom: auto; width: auto; grid-template-columns: minmax(0, 420px); margin: 60px auto 0; width: min(100% - 2 * var(--edge) - 20px, var(--max)); padding-bottom: 80px; }
   .hcard--glass { min-height: 0; }
-  .hcard--dark { align-items: center; }
   .hero { min-height: 0; display: flex; flex-direction: column; }
   .hero__content { order: 1; }
   .hero__watermark { order: 2; position: relative; left: auto; bottom: auto; transform: none; align-self: center; margin: 56px 0 -40px; font-size: 26vw; color: rgba(255,255,255,.6); }
