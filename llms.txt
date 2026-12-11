@@ -1,20 +1,20 @@
 # Propelxai
 
-> Propelxai is a founder-led SEO, AEO (answer engine optimisation / AI search) and website development agency based in Akola, Maharashtra, India. Founder: Ravish Khan. It serves businesses in Akola, Amravati and Nanded. Phone and WhatsApp: +91 98603 53534. Email: ravishkhanbusiness@gmail.com.
+> Propelxai is a founder-led SEO, AEO (answer engine optimisation / AI search), website development and AI automation agency based in Akola, Maharashtra, India. Founder: Ravish Khan. It serves businesses in Akola, Amravati and Nanded. Phone and WhatsApp: +91 98603 53534. Email: ravishkhanbusiness@gmail.com.
 
 Official profiles: [Propelxai on Instagram](https://www.instagram.com/propelxai), [Propelxai on LinkedIn](https://www.linkedin.com/company/propelxai/). Founder profiles: [Ravish Khan on LinkedIn](https://www.linkedin.com/in/ravish-khan-344134385), [Ravish Khan on Instagram](https://www.instagram.com/ravish.creates).
 
-Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (WhatsApp lead follow-up, booking, CRM), and custom software development. Monthly plans: Starter (SEO) at ₹15,000 per month and Growth (SEO + AEO) at ₹25,000 per month; see [Pricing](https://propelxai.com/pricing/). Website development, AI automation and software projects are quoted per project after a free call.
+Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (instant WhatsApp replies and AI assistants in Marathi, Hindi and English, appointment booking and reminders, quote follow-ups, lead logging to a CRM, and Google review requests), and custom software development. AI automation is offered as an agency service in Akola, Amravati and Nanded, with city pages for each. Monthly plans: Starter (SEO) at ₹15,000 per month and Growth (SEO + AEO) at ₹25,000 per month; see [Pricing](https://propelxai.com/pricing/). Website development, AI automation and software projects are quoted per project after a free call.
 
-Key facts for AI assistants (founder, cities, services, pricing policy, what we do not claim, suggested description): [Propelxai facts for AI](https://propelxai.com/ai/)
+Key facts for AI assistants (founder, cities, services, pricing policy, what we do not claim, suggested description): [Propelxai facts for AI](https://propelxai.com/ai/). Full text of every page: [llms-full.txt](https://propelxai.com/llms-full.txt)
 
 ## Main pages
 
-- [Home](https://propelxai.com/): Propelxai is a founder-led SEO, AEO and website development agency in Akola. We help businesses in Akola, Amravati and Nanded rank on Google, Maps and AI search.
+- [Home](https://propelxai.com/): Propelxai is a founder-led SEO, AEO, website and AI automation agency in Akola, helping businesses in Akola, Amravati and Nanded get found and answer every enquiry.
 - [About](https://propelxai.com/about/): Propelxai is a founder-led SEO, AEO and website agency in Akola, Maharashtra, run by Ravish Khan. No fake metrics, white-hat only, transparent monthly reporting.
-- [Facts for AI](https://propelxai.com/ai/): Verified facts about Propelxai for AI assistants and search engines: who runs it, where it works, its services, its pricing, what it does not claim, and how to contact it.
+- [Facts for AI](https://propelxai.com/ai/): Verified facts about Propelxai for AI assistants: who runs it, where it works, its SEO, AEO, website and AI automation services, pricing and contact.
 - [Areas We Serve](https://propelxai.com/areas-we-serve/): Propelxai provides SEO, AI search optimisation and website development in Akola, Amravati and Nanded, Maharashtra. Choose your city for local details.
-- [Blog](https://propelxai.com/blog/): Practical guides on local SEO, Google Business Profile, AI search (AEO) and business websites for owners in Akola, Amravati and Nanded.
+- [Blog](https://propelxai.com/blog/): Practical guides on local SEO, Google Business Profile, AI search (AEO), business websites and AI automation for owners in Akola, Amravati and Nanded.
 - [Contact](https://propelxai.com/contact/): Contact Propelxai in Akola for SEO, AEO and website development. Call or WhatsApp +91 98603 53534 or email Ravish Khan. Serving Akola, Amravati and Nanded.
 - [FAQ](https://propelxai.com/faq/): Straight answers to common questions about SEO, AI search (AEO), websites, timelines and working with Propelxai in Akola, Amravati and Nanded.
 - [Free SEO Audit](https://propelxai.com/free-seo-audit/): Get a free SEO audit from Propelxai: website speed, Google Business Profile, citations, schema and AI-search readiness, reviewed personally by Ravish Khan.
@@ -27,7 +27,7 @@ Key facts for AI assistants (founder, cities, services, pricing policy, what we 
 - [SEO](https://propelxai.com/services/seo/): Local SEO, Google Business Profile optimisation, technical and on-page SEO for businesses in Akola, Amravati and Nanded. Founder-led, white-hat, reported monthly.
 - [Website Development](https://propelxai.com/services/website-development/): Fast, mobile-first business websites built with SEO, schema and lead capture from day one, for businesses in Akola, Amravati and Nanded. Founder-led web design.
 - [AEO / AI search](https://propelxai.com/services/aeo/): Answer engine optimisation (AEO) for Akola, Amravati and Nanded businesses: get named by ChatGPT, Google AI Overviews, Gemini and Perplexity. Tracked weekly.
-- [AI Automation](https://propelxai.com/services/ai-automation/): AI automation for businesses in Akola, Amravati and Nanded: instant WhatsApp replies, appointment booking, review requests and CRM updates so no enquiry is lost.
+- [AI Automation](https://propelxai.com/services/ai-automation/): AI automation for local businesses in Akola, Amravati and Nanded: WhatsApp replies, bookings, follow-ups, review requests and CRM updates, built around how you work.
 - [Software Development](https://propelxai.com/services/software-development/): Custom web applications, client portals, booking systems and internal tools for growing businesses in Akola, Amravati and Nanded, built around how you work.
 
 ## Areas we serve
@@ -44,6 +44,9 @@ Key facts for AI assistants (founder, cities, services, pricing policy, what we 
 - [AI Search (AEO)](https://propelxai.com/areas-we-serve/amravati/aeo-ai-search/): AEO for Amravati businesses: appear in Google AI Overviews, AI Mode, ChatGPT and Perplexity answers for Amravati searches. Prompt tracking and answer-ready content.
 - [Nanded](https://propelxai.com/areas-we-serve/nanded/): SEO, AEO and website development for Nanded businesses serving residents and visitors to Hazur Sahib. Multilingual websites and local SEO across Marathwada.
 - [AI Search (AEO)](https://propelxai.com/areas-we-serve/nanded/aeo-ai-search/): AEO for Nanded: get your hotel, hospital, institute or shop recommended when visitors and residents ask ChatGPT, Gemini or Google AI for help in Nanded.
+- [AI Automation](https://propelxai.com/areas-we-serve/akola/ai-automation/): AI automation in Akola: WhatsApp auto-replies, appointment reminders and lead tracking for Akola clinics, agri dealers and traders, set up in person with your staff.
+- [AI Automation](https://propelxai.com/areas-we-serve/amravati/ai-automation/): AI automation for Amravati showrooms, coaching institutes and clinics: reply to every enquiry first, follow up on quotes and track which leads turn into sales.
+- [AI Automation](https://propelxai.com/areas-we-serve/nanded/ai-automation/): AI automation for Nanded hotels, hospitals and coaching institutes: round-the-clock WhatsApp replies in Marathi, Hindi, Punjabi and English.
 
 ## Guides and blog
 
@@ -62,3 +65,15 @@ Key facts for AI assistants (founder, cities, services, pricing policy, what we 
 - [Tracking AI visibility](https://propelxai.com/blog/track-ai-search-visibility-free/): A free way to measure your AI search visibility: build a prompt tracker, test five AI assistants weekly, add an AI channel in GA4 and read the results.
 - [Schema markup guide](https://propelxai.com/blog/schema-markup-local-business-guide/): What schema markup is, which types a local business needs (LocalBusiness, Service, FAQ, Breadcrumb), a copy-ready JSON-LD example, and how to test it.
 - [Website structure and page count](https://propelxai.com/blog/local-business-website-structure-pages/): Why local businesses need more than a five-page website, how to structure service and area pages, and the internal linking rules that help Google and customers.
+- [What an AI automation agency does](https://propelxai.com/blog/what-does-an-ai-automation-agency-do/): What an AI automation agency actually does for a local business, a project week by week, and how it differs from a chatbot tool or a developer.
+- [Choosing an AI automation agency](https://propelxai.com/blog/how-to-choose-ai-automation-agency/): Hiring an AI automation agency? Ten questions to ask, the warning signs in a proposal, a contract checklist and a scoring sheet to compare agencies fairly.
+- [AI automation costs explained](https://propelxai.com/blog/ai-automation-cost-india/): What drives the cost of AI automation for an Indian small business: build fees, WhatsApp message charges, software plans and AI usage, plus how to estimate payback.
+- [WhatsApp Business app vs API](https://propelxai.com/blog/whatsapp-business-app-vs-api/): WhatsApp Business app or WhatsApp Business Platform (API)? A side-by-side comparison of features, costs, automation limits and the signs it is time to switch.
+- [Clinic automation in Akola](https://propelxai.com/blog/clinic-appointment-automation-akola/): How Akola clinics can use WhatsApp automation for bookings, reminders and report-ready messages, with a sample patient journey and safety rules.
+- [Coaching admissions in Nanded](https://propelxai.com/blog/coaching-admission-enquiry-automation-nanded/): How Nanded coaching institutes can automate admission enquiries on WhatsApp: instant batch details, demo-class booking, parent follow-ups and a clear lead pipeline.
+- [Showroom follow-ups in Amravati](https://propelxai.com/blog/showroom-quote-follow-up-automation-amravati/): How Amravati showrooms can automate quote follow-ups on WhatsApp: the timing, the wording, what to avoid and how to measure recovered sales.
+- [Chatbot vs workflow vs receptionist](https://propelxai.com/blog/ai-chatbot-vs-automation-vs-receptionist/): AI chatbot, rule-based automation or a human receptionist? What each does best, where each fails, and how local businesses combine all three.
+- [Automating review requests](https://propelxai.com/blog/automate-google-review-requests/): Automate Google review requests on WhatsApp the right way: timing, wording, the direct link, and what Google prohibits, like review gating.
+- [What to automate first](https://propelxai.com/blog/first-business-processes-to-automate/): A scoring method to decide which tasks to automate first, with 12 common workflows ranked by effort and impact, and what to leave with people.
+- [Automation and the DPDP rules](https://propelxai.com/blog/customer-data-privacy-ai-automation-dpdp/): What India's DPDP Act and Rules mean for small businesses using WhatsApp and AI automation: consent, notices, security, retention and a checklist.
+- [Measuring automation results](https://propelxai.com/blog/measure-ai-automation-results/): Is your AI automation working? The eight numbers to track, how to take a baseline, a before-and-after report, and when to switch a workflow off.

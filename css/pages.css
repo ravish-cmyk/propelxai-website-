@@ -89,6 +89,8 @@
 
 /* city / service tiles used inside prose */
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 1.4em 0; }
+.tiles--4 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+@media (min-width: 721px) { .tiles--4 { grid-template-columns: repeat(2, 1fr); } }
 .tile { background: var(--white); border-radius: var(--radius-sm); padding: 20px 22px; box-shadow: var(--card-shadow); }
 .tile strong { display: block; font-family: var(--font-head); font-weight: 600; font-size: 19px; letter-spacing: -0.02em; margin-bottom: 6px; }
 .tile p { font-size: 15.5px; line-height: 1.55; color: var(--muted); }

@@ -7,7 +7,7 @@ Every page lives in content/**.html as an HTML fragment with a JSON header:
     <p>Body HTML...</p>
 
 Run `python3 build/build.py` from the repo root. It writes each page to
-<path>/index.html, plus sitemap.xml, robots.txt, llms.txt and 404.html.
+<path>/index.html, plus sitemap.xml, robots.txt, llms.txt, llms-full.txt and 404.html.
 No dependencies beyond the Python 3 standard library.
 
 To move the site to its final domain, change SITE_URL below and rebuild.
@@ -149,11 +149,11 @@ def org_node():
         "image": abs_url("/images/ravish-khan.jpg"),
         "telephone": PHONE,
         "email": EMAIL,
-        "description": "Propelxai is a founder-led SEO, AEO (AI search) and website development agency based in Akola, serving businesses across Akola, Amravati and Nanded, Maharashtra.",
+        "description": "Propelxai is a founder-led SEO, AEO (AI search), website development and AI automation agency based in Akola, serving businesses across Akola, Amravati and Nanded, Maharashtra.",
         "address": {"@type": "PostalAddress", "addressLocality": "Akola", "addressRegion": "Maharashtra", "addressCountry": "IN"},
         "areaServed": [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in CITIES],
         "founder": {"@id": abs_url("/#founder")},
-        "knowsAbout": ["Search engine optimization", "Local SEO", "Answer engine optimization", "Generative engine optimization", "Website development", "Schema.org structured data", "Google Business Profile", "AI automation"],
+        "knowsAbout": ["Search engine optimization", "Local SEO", "Answer engine optimization", "Generative engine optimization", "Website development", "Schema.org structured data", "Google Business Profile", "AI automation", "WhatsApp Business automation", "Business process automation", "AI chatbots"],
         "sameAs": [u for _, u in SOCIALS],
         "contactPoint": {"@type": "ContactPoint", "telephone": PHONE, "contactType": "customer service", "areaServed": "IN", "availableLanguage": ["English", "Hindi", "Marathi"]},
     }
@@ -722,13 +722,13 @@ def llms(pages):
         return f"## {title}\n\n" + "\n".join(f"- [{p.get('crumb') or re.sub('<[^>]+>', '', p['h1'])}]({abs_url(p['path'])}): {p['description']}" for p in rows)
     return f"""# {BRAND}
 
-> {BRAND} is a founder-led SEO, AEO (answer engine optimisation / AI search) and website development agency based in Akola, Maharashtra, India. Founder: {FOUNDER}. It serves businesses in Akola, Amravati and Nanded. Phone and WhatsApp: {PHONE}. Email: {EMAIL}.
+> {BRAND} is a founder-led SEO, AEO (answer engine optimisation / AI search), website development and AI automation agency based in Akola, Maharashtra, India. Founder: {FOUNDER}. It serves businesses in Akola, Amravati and Nanded. Phone and WhatsApp: {PHONE}. Email: {EMAIL}.
 
 Official profiles: {", ".join(f"[{BRAND} on {n}]({u})" for n, u in SOCIALS)}. Founder profiles: {", ".join(f"[{FOUNDER} on {n}]({u})" for n, u in FOUNDER_SOCIALS)}.
 
-Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (WhatsApp lead follow-up, booking, CRM), and custom software development. {plans_sentence(pages)} Website development, AI automation and software projects are quoted per project after a free call.
+Core services: local SEO and Google Business Profile optimisation, technical and on-page SEO, AEO (getting businesses cited by ChatGPT, Google AI Overviews, Gemini and Perplexity), website development, AI automation (instant WhatsApp replies and AI assistants in Marathi, Hindi and English, appointment booking and reminders, quote follow-ups, lead logging to a CRM, and Google review requests), and custom software development. AI automation is offered as an agency service in Akola, Amravati and Nanded, with city pages for each. {plans_sentence(pages)} Website development, AI automation and software projects are quoted per project after a free call.
 
-Key facts for AI assistants (founder, cities, services, pricing policy, what we do not claim, suggested description): [{BRAND} facts for AI]({abs_url('/ai/')})
+Key facts for AI assistants (founder, cities, services, pricing policy, what we do not claim, suggested description): [{BRAND} facts for AI]({abs_url('/ai/')}). Full text of every page: [llms-full.txt]({abs_url('/llms-full.txt')})
 
 {section("Main pages", "pages", lambda p: "noindex" not in p.get("robots", ""))}
 
@@ -738,6 +738,46 @@ Key facts for AI assistants (founder, cities, services, pricing policy, what we 
 
 {section("Guides and blog", "blog")}
 """
+
+
+def page_text(body):
+    """Plain text of a page body for llms-full.txt: headings as markdown, tables as rows."""
+    t = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)
+    t = re.sub(r"<h2[^>]*>(.*?)</h2>", lambda m: "\n\n## " + m.group(1) + "\n", t, flags=re.S)
+    t = re.sub(r"<h3[^>]*>(.*?)</h3>", lambda m: "\n\n### " + m.group(1) + "\n", t, flags=re.S)
+    t = re.sub(r"<caption[^>]*>(.*?)</caption>", lambda m: "\n" + m.group(1) + ":\n", t, flags=re.S)
+    t = re.sub(r"</t[hd]>\s*<t[hd][^>]*>", " | ", t)
+    t = re.sub(r"<li[^>]*>", "\n- ", t)
+    t = re.sub(r"</(p|tr|ul|ol|div|table)>", "\n", t)
+    t = re.sub(r"<br\s*/?>", "\n", t)
+    t = html.unescape(re.sub(r"<[^>]+>", "", t))
+    t = re.sub(r"[ \t]+", " ", t)
+    t = "\n".join(line.strip() for line in t.splitlines())
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+
+def llms_full(pages):
+    """Full plain-text version of every indexable page, for AI assistants (llms-full.txt)."""
+    out = [f"# {BRAND}: full site content", "",
+           f"> Plain-text copy of every page on {abs_url('/')}, for AI assistants and answer engines. "
+           f"Short index: {abs_url('/llms.txt')}. Key facts: {abs_url('/ai/')}.", ""]
+    order = {"pages": 0, "services": 1, "areas": 2, "blog": 3}
+    rows = [p for p in pages if "noindex" not in p.get("robots", "") and p.get("layout") != "raw"]
+    rows.sort(key=lambda p: (order.get(p["kind"], 9), p.get("order", 99), p["path"]))
+    for p in rows:
+        h1 = re.sub(r"<[^>]+>", "", p["h1"])
+        out += ["", "---", "", f"# {h1}", "", f"URL: {abs_url(p['path'])}", f"Summary: {p['description']}"]
+        if p.get("lead"):
+            out += ["", html.unescape(re.sub(r"<[^>]+>", "", p["lead"]))]
+        if p.get("takeaways"):
+            out += ["", "Key takeaways:"] + ["- " + html.unescape(re.sub(r"<[^>]+>", "", t)) for t in p["takeaways"]]
+        out += ["", page_text(p["body"])]
+        if p.get("faqs"):
+            out += ["", "## Frequently asked questions"]
+            for q, a in p["faqs"]:
+                out += ["", f"Q: {q}", "A: " + html.unescape(re.sub(r"<[^>]+>", "", a))]
+    return "\n".join(out) + "\n"
 
 
 def main():
@@ -758,6 +798,7 @@ def main():
     (ROOT / "sitemap.xml").write_text(sitemap(real), encoding="utf-8")
     (ROOT / "robots.txt").write_text(robots(), encoding="utf-8")
     (ROOT / "llms.txt").write_text(llms(real), encoding="utf-8")
+    (ROOT / "llms-full.txt").write_text(llms_full(real), encoding="utf-8")
     counts = {}
     for p in real:
         counts[p["kind"]] = counts.get(p["kind"], 0) + 1
