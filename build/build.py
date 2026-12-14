@@ -330,8 +330,8 @@ def nav(active):
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a class="logo" href="/" aria-label="{BRAND} home">
-      <img class="logo__mark" src="/images/logo-mark.svg" alt="" width="29" height="32">
-      <img class="logo__text" src="/images/logo-wordmark.svg" alt="{BRAND}" width="169" height="20">
+      <img class="logo__mark" src="/images/logo-mark.svg" alt="" width="25" height="27">
+      <img class="logo__text" src="/images/logo-wordmark.svg" alt="{BRAND}" width="144" height="17">
     </a>
     <nav class="nav__links" aria-label="Primary">
 {links}
