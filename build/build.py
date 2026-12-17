@@ -237,14 +237,17 @@ def schema_for(page, registry):
     webpage = {
         "@type": page.get("schemaType", "WebPage"), "@id": url + "#webpage", "url": url,
         "name": page["title"], "description": page["description"], "isPartOf": {"@id": abs_url("/#website")},
-        "about": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN", "primaryImageOfPage": img,
+        "about": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN",
+        "primaryImageOfPage": {"@type": "ImageObject", "@id": url + "#primaryimage", "url": img, "contentUrl": img},
     }
     if page.get("date"):
         webpage["datePublished"] = page["date"]
         webpage["dateModified"] = page.get("updated", page["date"])
     if webpage["@type"] == "AboutPage":
         webpage["mainEntity"] = {"@id": abs_url("/#organization")}
-    webpage["breadcrumb"] = {"@id": url + "#breadcrumb"}
+    # Google needs at least two ListItems in a BreadcrumbList, so the home page has none.
+    if page["path"] != "/":
+        webpage["breadcrumb"] = {"@id": url + "#breadcrumb"}
     graph.append(webpage)
     if kind == "blog" and page["path"] != "/blog/":
         graph.append({
@@ -273,11 +276,12 @@ def schema_for(page, registry):
         catalog_id = url + "#plans"
         webpage["mainEntity"] = {"@id": catalog_id}
         graph.append(offer_catalog(page, url, catalog_id))
-    graph.append({
-        "@type": "BreadcrumbList", "@id": url + "#breadcrumb",
-        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": abs_url(p)}
-                            for i, (n, p) in enumerate(crumbs_for(page, registry))],
-    })
+    if page["path"] != "/":
+        graph.append({
+            "@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": abs_url(p)}
+                                for i, (n, p) in enumerate(crumbs_for(page, registry))],
+        })
     if page.get("faqs"):
         # Questions and answers are the same strings the page renders, tags stripped.
         graph.append({
