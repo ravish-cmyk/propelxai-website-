@@ -184,23 +184,45 @@ def crumbs_for(page, registry):
     return trail
 
 
+PRICING_PATH = "/pricing/"
+PLANS = []  # filled from the pricing page's "plans" list in expand_lists()
+
+
+def plan_offer(plan, full=True):
+    """One monthly plan as an Offer. Its @id is the plan's anchor on the pricing page,
+    so a Service page that mentions the plan points at the same node in the graph."""
+    url = abs_url(PRICING_PATH)
+    offer = {
+        "@type": "Offer", "@id": f'{url}#{plan["id"]}', "name": f'{plan["name"]} ({plan["label"]})',
+        "url": f'{url}#{plan["id"]}', "price": str(plan["price"]), "priceCurrency": "INR",
+        "priceSpecification": {"@type": "UnitPriceSpecification", "price": plan["price"], "priceCurrency": "INR",
+                               "unitCode": "MON", "unitText": "month",
+                               "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitCode": "MON"}},
+        "seller": {"@id": abs_url("/#organization")},
+    }
+    if full:
+        offer["description"] = plan["summary"]
+    return offer
+
+
+def visible_plans(page, plans):
+    """Plans whose price is written on this page (body or FAQ answers), so a
+    Service only carries the offers a visitor can actually see."""
+    text = page["body"] + " ".join(a for _, a in page.get("faqs", []))
+    return [pl for pl in plans if f'₹{pl["price"]:,}' in text]
+
+
 def offer_catalog(page, url, catalog_id):
     """OfferCatalog of monthly plans in INR, from the page's "plans" list."""
     city_nodes = [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in CITIES]
-    month = {"@type": "QuantitativeValue", "value": 1, "unitCode": "MON"}
     offers = []
     for plan in page["plans"]:
-        offers.append({
-            "@type": "Offer", "@id": f'{url}#{plan["id"]}', "name": f'{plan["name"]} ({plan["label"]})',
-            "description": plan["summary"], "url": f'{url}#{plan["id"]}',
-            "price": str(plan["price"]), "priceCurrency": "INR",
-            "priceSpecification": {"@type": "UnitPriceSpecification", "price": plan["price"], "priceCurrency": "INR",
-                                   "unitCode": "MON", "unitText": "month", "referenceQuantity": month},
-            "seller": {"@id": abs_url("/#organization")}, "areaServed": city_nodes,
-            "itemOffered": {"@type": "Service", "name": f'{plan["label"]} monthly plan', "serviceType": plan["label"],
-                            "provider": {"@id": abs_url("/#organization")},
-                            "description": "; ".join(re.sub(r"<[^>]+>", "", i) for i in plan["features"])},
-        })
+        offer = plan_offer(plan)
+        offer["areaServed"] = city_nodes
+        offer["itemOffered"] = {"@type": "Service", "name": f'{plan["label"]} monthly plan', "serviceType": plan["label"],
+                                "provider": {"@id": abs_url("/#organization")},
+                                "description": "; ".join(re.sub(r"<[^>]+>", "", i) for i in plan["features"])}
+        offers.append(offer)
     return {"@type": "OfferCatalog", "@id": catalog_id, "name": page.get("plansTitle", f"{BRAND} plans"),
             "url": url, "itemListElement": offers}
 
@@ -217,18 +239,20 @@ def schema_for(page, registry):
         "name": page["title"], "description": page["description"], "isPartOf": {"@id": abs_url("/#website")},
         "about": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN", "primaryImageOfPage": img,
     }
+    if page.get("date"):
+        webpage["datePublished"] = page["date"]
+        webpage["dateModified"] = page.get("updated", page["date"])
     if webpage["@type"] == "AboutPage":
         webpage["mainEntity"] = {"@id": abs_url("/#organization")}
-        webpage["dateModified"] = page.get("updated", page.get("date", TODAY))
-    if page["path"] != "/":
-        webpage["breadcrumb"] = {"@id": url + "#breadcrumb"}
+    webpage["breadcrumb"] = {"@id": url + "#breadcrumb"}
     graph.append(webpage)
     if kind == "blog" and page["path"] != "/blog/":
         graph.append({
-            "@type": "BlogPosting", "@id": url + "#article", "headline": page["h1"],
+            "@type": "BlogPosting", "@id": url + "#article", "headline": re.sub(r"<[^>]+>", "", page["h1"]), "url": url,
             "description": page["description"], "image": img, "datePublished": page["date"],
             "dateModified": page.get("updated", page["date"]), "author": {"@id": abs_url("/#founder")},
             "publisher": {"@id": abs_url("/#organization")}, "mainEntityOfPage": {"@id": url + "#webpage"},
+            "isPartOf": {"@id": abs_url("/blog/#webpage")},
             "inLanguage": "en-IN", "keywords": page.get("keywords", ""),
             "wordCount": word_count(page["body"]),
         })
@@ -240,22 +264,38 @@ def schema_for(page, registry):
         }
         areas = s.get("areas") or CITIES
         node["areaServed"] = [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in areas]
+        offers = visible_plans(page, PLANS)
+        if offers:
+            node["offers"] = [plan_offer(pl, full=False) for pl in offers]
+        webpage["mainEntity"] = {"@id": url + "#service"}
         graph.append(node)
     if page.get("plans"):
         catalog_id = url + "#plans"
         webpage["mainEntity"] = {"@id": catalog_id}
         graph.append(offer_catalog(page, url, catalog_id))
-    if page["path"] != "/":
-        graph.append({
-            "@type": "BreadcrumbList", "@id": url + "#breadcrumb",
-            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": abs_url(p)}
-                                for i, (n, p) in enumerate(crumbs_for(page, registry))],
-        })
-    blocks = [{"@context": "https://schema.org", "@graph": graph}]
+    graph.append({
+        "@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": abs_url(p)}
+                            for i, (n, p) in enumerate(crumbs_for(page, registry))],
+    })
     if page.get("faqs"):
-        blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}}
-            for q, a in page["faqs"]]})
+        # Questions and answers are the same strings the page renders, tags stripped.
+        graph.append({
+            "@type": "FAQPage", "@id": url + "#faq", "url": url, "name": page.get("faqTitle", "Frequently asked questions"),
+            "isPartOf": {"@id": url + "#webpage"}, "inLanguage": "en-IN",
+            "mainEntity": [{"@type": "Question", "name": q,
+                            "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a)).strip()}}
+                           for q, a in page["faqs"]]})
+        webpage["hasPart"] = {"@id": url + "#faq"}
+    for i, v in enumerate(page.get("videos", []), 1):
+        # Add a "videos" list to a page's header when it embeds a video:
+        # {"name", "description", "thumbnailUrl", "uploadDate", "embedUrl", "duration" (optional, ISO 8601)}.
+        vid = {"@type": "VideoObject", "@id": f"{url}#video-{i}", "isPartOf": {"@id": url + "#webpage"},
+               "publisher": {"@id": abs_url("/#organization")}}
+        vid.update(v)
+        graph.append(vid)
+        webpage.setdefault("video", []).append({"@id": vid["@id"]})
+    blocks = [{"@context": "https://schema.org", "@graph": graph}]
     return "\n".join(
         '  <script type="application/ld+json">' + json.dumps(b, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>"
         for b in blocks)
@@ -661,7 +701,9 @@ def render_listing(pages, kind, prefix, limit=None):
 
 
 def expand_lists(pages):
+    global PLANS
     priced = next((p for p in pages if p.get("plans")), None)
+    PLANS = (priced or {}).get("plans", [])
     plan_cards = render_plans(priced) if priced else ""
     for p in pages:
         p["body"] = p["body"].replace("{{PLANS}}", plan_cards)
