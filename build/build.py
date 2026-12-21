@@ -97,9 +97,9 @@ CTA_NOTE = "Free 30-minute call with Ravish. No obligation, no pressure."
 # leave it empty when the line is a plain description that makes no ranking claim.
 CLAIMS = {
     "search": {
-        "lead": "On Google's first page",
-        "accent": "for best AEO agency in Akola",
-        "basis": 'organic Google result for "best aeo agency in akola", checked 22 Dec 2026.',
+        "lead": "Akola's No. 1",
+        "accent": "AEO & SEO agency",
+        "basis": 'highest-placed Akola-based agency in Google\'s organic results for "best aeo agency in akola", checked 22 Dec 2026.',
     },
     "automation": {
         "lead": "AI automation agency",
