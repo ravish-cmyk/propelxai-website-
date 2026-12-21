@@ -99,7 +99,7 @@ CLAIMS = {
     "search": {
         "lead": "Akola's No. 1",
         "accent": "AEO & SEO agency",
-        "basis": 'top organic Google result for an agency, search "best aeo agency in akola", checked 22 Dec 2026.',
+        "basis": 'organic Google result for "best aeo agency in akola", checked 22 Dec 2026.',
     },
     "automation": {
         "lead": "AI automation agency",
