@@ -102,9 +102,9 @@ CLAIMS = {
         "basis": 'organic Google result for "best aeo agency in akola", checked 22 Dec 2026.',
     },
     "automation": {
-        "lead": "AI automation agency",
-        "accent": "in Akola",
-        "basis": "",
+        "lead": "Akola's No. 1",
+        "accent": "AI automation agency",
+        "basis": 'organic Google result for "ai agency in akola", last checked on 22 Dec 2026.',
     },
 }
 
