@@ -364,3 +364,17 @@
   .quote figcaption strong { font-size: 18px; }
   .quote figcaption span { font-size: 14px; line-height: 1.3; display: block; }
 }
+
+/* ---------- agency claim above the headline (wording: CLAIMS in build/build.py) ---------- */
+.claim { margin-top: 26px; }
+.claim__basis { margin: 0 0 8px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.claim__line { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: clamp(14px, 1.3vw, 17px); line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+.claim__line span { color: #55700A; }
+.claim + .page-hero__title { margin-top: 16px; }
+.claim--hero .claim__basis, .claim--hero .claim__line { color: #fff; text-shadow: 0 1px 12px rgba(10,50,110,.6); }
+.claim--hero .claim__line span { color: var(--lime); }
+.claim--hero + .hero__title { margin-top: 16px; }
+@media (max-width: 720px) {
+  .claim { margin-top: 22px; }
+  .claim__line { letter-spacing: .08em; }
+}

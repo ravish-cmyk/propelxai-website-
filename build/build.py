@@ -92,6 +92,22 @@ BOOKING = booking_attrs()
 # Reassurance line shown under the main booking buttons.
 CTA_NOTE = "Free 30-minute call with Ravish. No obligation, no pressure."
 # Contact page card; hidden while BOOKING_URL still points at the contact page itself.
+# Agency claim shown above the headline on every page (small basis note, then the claim line).
+# Change the wording here only, then rebuild. "basis" must describe a real, dated Google check;
+# leave it empty when the line is a plain description that makes no ranking claim.
+CLAIMS = {
+    "search": {
+        "lead": "Akola's No. 1",
+        "accent": "AEO & SEO agency",
+        "basis": 'organic Google result for "best aeo agency in akola", checked 22 Dec 2026.',
+    },
+    "automation": {
+        "lead": "Akola's No. 1",
+        "accent": "AI automation agency",
+        "basis": 'organic Google result for "ai agency in akola", last checked on 22 Dec 2026.',
+    },
+}
+
 BOOKING_CARD = (f'<div class="contact-card"><small>Book a call</small><a {BOOKING}>Pick a time</a></div>'
                 if BOOKING_URL.startswith("http") else "")
 
@@ -492,6 +508,22 @@ def render_breadcrumbs(page, registry):
     return f'<nav class="crumbs" aria-label="Breadcrumb"><ol>{"".join(items)}</ol></nav>'
 
 
+def claim_for(page):
+    """Pages with "claim": "automation" in their header get the automation line, the rest the search line."""
+    if page["path"] == "/404/":
+        return None
+    return CLAIMS[page.get("claim", "search")]
+
+
+def render_claim(page, cls=""):
+    claim = claim_for(page)
+    if not claim:
+        return ""
+    note = f'<p class="claim__basis">Basis of the claim: {esc(claim["basis"])}</p>' if claim["basis"] else ""
+    return (f'<div class="claim{cls}">{note}<p class="claim__line">{esc(claim["lead"])} '
+            f'<span>{esc(claim["accent"])}</span></p></div>')
+
+
 def render_related(page, registry):
     rel = page.get("related") or []
     if not rel:
@@ -620,6 +652,7 @@ def render_minimal(page, registry):
 </header>
 <main id="main">
 {render_breadcrumbs(page, registry)}
+{render_claim(page)}
 <h1>{page["h1"]}</h1>
 {lead}
 {toc_html}
@@ -664,6 +697,7 @@ def render_page(page, registry):
   <div class="container">
     {render_breadcrumbs(page, registry)}
     {chip}
+    {render_claim(page)}
     <h1 class="page-hero__title">{page["h1"]}</h1>
     {lead}
     {meta_line}
@@ -717,7 +751,7 @@ def expand_lists(pages):
             parts = m.group(1).split(":")
             limit = int(parts[2]) if len(parts) > 2 else None
             return render_listing(pages, parts[0], parts[1] if len(parts) > 1 else "/", limit)
-        p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW).replace("{{BOOKING}}", BOOKING).replace("{{BOOKING_CARD}}", BOOKING_CARD).replace("{{CTA_NOTE}}", CTA_NOTE)
+        p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW).replace("{{BOOKING}}", BOOKING).replace("{{BOOKING_CARD}}", BOOKING_CARD).replace("{{CTA_NOTE}}", CTA_NOTE).replace("{{CLAIM}}", render_claim(p, " claim--hero reveal"))
         if p.get("faqsFromBody"):
             # FAQ schema must match the questions people can see, so read it from the page itself.
             p["faqs"] = [(html.unescape(re.sub(r"<[^>]+>", "", q)).strip(), a.strip())
