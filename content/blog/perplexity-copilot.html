@@ -1,0 +1,77 @@
+<!--{
+"date": "2026-12-25",
+"path": "/blog/get-cited-by-perplexity-copilot/",
+"title": "How to Get Cited by Perplexity and Copilot: Best Steps for Local Firms",
+"description": "How to get cited by Perplexity and Microsoft Copilot: the crawlers to allow, Bing indexing, IndexNow, quotable summaries and where to see your citations.",
+"h1": "How to get cited by Perplexity and Copilot: best steps for local firms",
+"crumb": "Get cited by Perplexity and Copilot",
+"tag": "AI search · How-to",
+"card": "Crawler access, Bing indexing and the one report that shows your citations.",
+"order": 41,
+"image": "/images/service-aeo.jpg",
+"keywords": "how to get cited by Perplexity, Copilot citations, Bing AI Performance report, PerplexityBot robots.txt",
+"lead": "Everyone chases ChatGPT. Meanwhile two other assistants show their sources openly, beside the answer, with links people can click. For a small firm they're a good place to begin, because you can see exactly who was cited and work out why it wasn't you.",
+"related": ["/blog/is-llms-txt-worth-it/", "/blog/track-ai-search-visibility-free/", "/industries/aeo-for-manufacturers/"],
+"cta": "Want to see who Perplexity cites for your trade and town? Ravish will run it live on a free call and share the list.",
+"takeaways": [
+ "Allow <strong>PerplexityBot</strong> and <strong>Bingbot</strong>. Blocked pages can't be cited in their search results.",
+ "Copilot leans on <strong>Bing's index</strong>. If Bing hasn't got your page, Copilot hasn't either.",
+ "Put a <strong>two or three sentence answer</strong> at the top of each important page.",
+ "Bing Webmaster Tools <strong>counts citations</strong> and shows the phrases behind them, free."
+],
+"faqs": [
+ ["Do enough people here use Perplexity to bother?", "Fewer than use Google, certainly. But nearly every step below helps you in ordinary search as well, so the effort isn't wasted."],
+ ["Can I stop these tools using my content?", "You can disallow the search crawlers in robots.txt. Perplexity says that fetches triggered by a user's own question generally ignore that file, so it isn't a complete lock."],
+ ["I'm cited but described wrongly. What then?", "Open the page it cited and correct the sentence there. If the page isn't yours, ask its owner politely and give them the right fact in one line."]
+],
+"sources": [
+ ["Perplexity: Perplexity crawlers", "https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md"],
+ ["OpenAI: Overview of OpenAI crawlers", "https://developers.openai.com/api/docs/bots.md"],
+ ["SpressxAI: How to get cited by Perplexity and Microsoft Copilot", "https://spressxai.com/blog/perplexity-copilot-citations-guide"],
+ ["Bing Webmaster Blog: AI Performance report (February 2026)", "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"]
+]
+}-->
+<h2>Meet the visitors</h2>
+<table>
+<caption>Which bot belongs to whom</caption>
+<thead><tr><th>Name in your server logs</th><th>Belongs to</th><th>Purpose</th><th>Obeys robots.txt?</th></tr></thead>
+<tbody>
+<tr><th>PerplexityBot</th><td>Perplexity</td><td>Finds pages for its search results</td><td>Yes, within a day or so</td></tr>
+<tr><th>Perplexity-User</th><td>Perplexity</td><td>Opens a page for a live question</td><td>Generally not</td></tr>
+<tr><th>Bingbot</th><td>Microsoft</td><td>Builds the index Copilot relies on</td><td>Yes</td></tr>
+<tr><th>OAI-SearchBot</th><td>OpenAI</td><td>ChatGPT's search results</td><td>Yes, takes about a day</td></tr>
+<tr><th>GPTBot</th><td>OpenAI</td><td>Collects training material</td><td>Yes, separate from search</td></tr>
+</tbody>
+</table>
+<p>Those descriptions come from <a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md" rel="noopener">Perplexity's crawler page</a> and <a href="https://developers.openai.com/api/docs/bots.md" rel="noopener">OpenAI's overview</a>. One practical lesson: refusing GPTBot doesn't remove you from ChatGPT search, but refusing OAI-SearchBot does. Owners who blocked "all AI bots" with a plugin often did both without intending to.</p>
+<p>For balance, SpressxAI notes that Cloudflare accused Perplexity in 2025 of crawling some sites undeclared, which the company disputed. If you hold sensitive material, put it behind a login, not a robots rule.</p>
+
+<h2>Step one: exist in Bing</h2>
+<p>Go to Bing Webmaster Tools, import your site from Google Search Console and submit the sitemap. Ten minutes. Next, search Bing for <code>site:yourdomain.com</code>. If half your pages are missing, you've found the first reason that Copilot ignores you.</p>
+<p>Turn on IndexNow while you're there. It's free, and it tells Bing about new or edited pages within minutes. Google doesn't take part, so it won't help there.</p>
+
+<h2>Step two: write the bit that gets lifted</h2>
+<p><a href="https://spressxai.com/blog/perplexity-copilot-citations-guide" rel="noopener">SpressxAI's guide to both assistants</a> observes that the passage quoted is often the short summary at the top. Compare these two openings for an RO service firm.</p>
+<blockquote><strong>Before:</strong> Welcome to AquaCare, your trusted partner in pure water solutions since 2011.<br><strong>After:</strong> AquaCare repairs and services home RO purifiers in Akola and Murtizapur. A routine service visit takes about 40 minutes. We work on all major brands and stock common filters on the van.</blockquote>
+<p>The second can be dropped straight into an answer to "who services RO purifiers in Murtizapur?" The first can't be dropped into anything.</p>
+
+<h2>Step three: be somewhere else as well</h2>
+<p>Run your question on Perplexity and look at the numbered sources. For a local service you'll often see directories, a "best of" article, a news item and one or two business sites. Being on the pages it already trusts is quicker than persuading it to trust a new one. Make a list, correct your entry where you have one, and ask to be added where you don't.</p>
+
+<h2>Step four: give a reason to be cited</h2>
+<p>Assistants need facts that aren't on fifty other sites. A small firm has more of these than it realises:</p>
+<ul>
+<li>What hardness of water you commonly measure in your area.</li>
+<li>How long parts last on local supply, from your own job cards.</li>
+<li>What a visit costs and what makes it cost more.</li>
+<li>Which older model you'd stop repairing.</li>
+</ul>
+<p>Put figures and dates on them. "In 2026 we replaced 214 membranes; typical life was under two years on borewell water" would be a sentence worth citing. Only write it if your records really show it.</p>
+
+<h2>Step five: watch the count</h2>
+<p>Microsoft's <a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" rel="noopener">AI Performance report</a> arrived as a public preview in February 2026. It shows total citations, pages cited per day, activity for each page and "grounding queries", the phrases that led the AI to you. Those phrases are the prize, for they tell you what to write next.</p>
+<p>Remember its limits: Microsoft surfaces only, citations rather than clicks, and just a sample of the phrases. For Perplexity, check by hand. Ten questions on the first Friday of each month, noted in a sheet.</p>
+
+<h2>What to expect</h2>
+<p>Pages that already rank tend to get picked up first. New pages on a young site take longer. Answers also vary from one run to the next, so a single appearance is a hint, not a result. Give it a quarter before judging.</p>
+<p>To have the setup, rewriting and monthly checks done for you, visit <a href="/services/aeo/">PropelxAI.com</a>.</p>

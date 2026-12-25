@@ -62,6 +62,7 @@ FOOTER_EXPLORE = [
     ("About", "/about/"),
     ("How we work", "/how-we-work/"),
     ("Pricing", "/pricing/"),
+    ("Industries", "/industries/"),
     ("Blog & guides", "/blog/"),
     ("FAQ", "/faq/"),
     ("Contact", "/contact/"),
@@ -275,6 +276,8 @@ def schema_for(page, registry):
             "inLanguage": "en-IN", "keywords": page.get("keywords", ""),
             "wordCount": word_count(page["body"]),
         })
+        if page.get("sources"):
+            graph[-1]["citation"] = [{"@type": "CreativeWork", "name": n, "url": u} for n, u in page["sources"]]
     if page.get("service"):
         s = page["service"]
         node = {
@@ -533,7 +536,7 @@ def render_related(page, registry):
         r = registry.get(p)
         if not r:
             raise SystemExit(f'{page["src"]}: related link {p} has no page')
-        label = {"blog": "Guide", "areas": "Area", "services": "Service"}.get(r["kind"], "Page")
+        label = {"blog": "Guide", "areas": "Area", "services": "Service", "industries": "Industry"}.get(r["kind"], "Page")
         cards.append(f'<a class="rcard" href="{p}"><small>{label}</small><strong>{esc(r.get("crumb") or r["h1"])}</strong><span>{esc(r.get("card", r["description"]))}</span></a>')
     title = page.get("relatedTitle", "Keep reading")
     return f'<section class="related"><div class="container"><h2 class="related__title">{esc(title)}</h2><div class="rcards">{"".join(cards)}</div></div></section>'
@@ -547,6 +550,15 @@ def render_faqs(page):
         for q, a in page["faqs"])
     title = page.get("faqTitle", "Frequently asked questions")
     return f'<section class="page-faq" id="faq"><h2 id="faqs">{esc(title)}</h2><div class="faq__list">{items}</div></section>'
+
+
+def render_sources(page):
+    """Numbered list of the outside pages a page cites, from its "sources" header ([title, url] pairs).
+    The same links sit beside the claims in the text; this list gathers them in one place."""
+    if not page.get("sources"):
+        return ""
+    lis = "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(n)}</a></li>' for n, u in page["sources"])
+    return f'<section class="sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ol>{lis}</ol></section>'
 
 
 def render_takeaways(page):
@@ -714,6 +726,7 @@ def render_page(page, registry):
     {render_takeaways(page)}
     {body}
     {render_faqs(page)}
+    {render_sources(page)}
   </article>
 </div>"""
     plans = render_plans_section(page) if page.get("plans") else ""
@@ -814,6 +827,8 @@ Key facts for AI assistants (founder, cities, services, pricing policy, what we 
 
 {section("Services", "services")}
 
+{section("Industries", "industries")}
+
 {section("Areas we serve", "areas")}
 
 {section("Guides and blog", "blog")}
@@ -842,7 +857,7 @@ def llms_full(pages):
     out = [f"# {BRAND}: full site content", "",
            f"> Plain-text copy of every page on {abs_url('/')}, for AI assistants and answer engines. "
            f"Short index: {abs_url('/llms.txt')}. Key facts: {abs_url('/ai/')}.", ""]
-    order = {"pages": 0, "services": 1, "areas": 2, "blog": 3}
+    order = {"pages": 0, "services": 1, "industries": 2, "areas": 3, "blog": 4}
     rows = [p for p in pages if "noindex" not in p.get("robots", "") and p.get("layout") != "raw"]
     rows.sort(key=lambda p: (order.get(p["kind"], 9), p.get("order", 99), p["path"]))
     for p in rows:
@@ -857,6 +872,8 @@ def llms_full(pages):
             out += ["", "## Frequently asked questions"]
             for q, a in p["faqs"]:
                 out += ["", f"Q: {q}", "A: " + html.unescape(re.sub(r"<[^>]+>", "", a))]
+        if p.get("sources"):
+            out += ["", "Sources:"] + [f"- {n}: {u}" for n, u in p["sources"]]
     return "\n".join(out) + "\n"
 
 

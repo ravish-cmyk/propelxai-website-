@@ -167,7 +167,9 @@ Software development | Registers and spreadsheets that cannot keep up | Scoped p
 
 - About Propelxai and the principles it works by.
 
-- Twenty-seven practical guides on local SEO, AI search, websites and AI automation, written for businesses in these three cities.
+- Twenty industry pages covering SEO, AI search and AI automation for specific trades, listed on the industries page.
+
+- Forty-three practical guides on local SEO, AI search, websites and AI automation, written for businesses in these three cities.
 
 - Machine-readable summaries: llms.txt and the sitemap.
 
@@ -396,6 +398,70 @@ Read more →Measurement
 
 ### Measuring automation results
 The eight numbers that matter, how to take a baseline, and when to switch a workflow off.
+Read more →AI automation · Phones
+
+### Stop missing business calls
+A one-week call diary, a rupee formula and five fixes from free to AI.
+Read more →AI automation · Cash flow
+
+### Automate payment reminders
+Timing, wording in two languages, UPI links and the point where a person must ring.
+Read more →AI automation · Accounts
+
+### Automate GST invoice entry
+Six checks between a scanned bill and your books, with accuracy targets.
+Read more →AI automation · WhatsApp
+
+### WhatsApp template rejected
+The real rejection reasons, five rewrites you can copy and how to appeal.
+Read more →AI automation · Compliance
+
+### Are automated calls legal?
+140 or 1600, consent, the new seven-day rule and a pre-dial checklist.
+Read more →AI automation · Voice
+
+### AI voice agent in Hindi and Marathi
+A 20-phrase test on your own phone line, with a score sheet and vendor questions.
+Read more →AI search · Research
+
+### Do AI Overviews reduce traffic?
+Three studies side by side, their limits, and which of your pages are exposed.
+Read more →SEO · Content
+
+### Does Google penalise AI content?
+What the spam policy says, a page-by-page test and how to clean up a thin site.
+Read more →SEO · Languages
+
+### Hindi, Marathi or English keywords
+Find out which script your customers type in, then choose pages accordingly.
+Read more →Websites · Speed
+
+### Why is my website slow?
+A ten-minute diagnosis and eight repairs, ordered by how much they usually help.
+Read more →SEO · Google Maps
+
+### Google profiles for multiple branches
+Names, logins, duplicates and branch pages for firms with two to twenty outlets.
+Read more →AI search · Content
+
+### How to write a comparison page
+An eight-block template, a worked example and the legal line on naming rivals.
+Read more →AI search · Technical
+
+### Is llms.txt worth it?
+What the file does, what Google says about it, and an example you can copy.
+Read more →AI search · How-to
+
+### Get cited by Perplexity and Copilot
+Crawler access, Bing indexing and the one report that shows your citations.
+Read more →SEO · Content planning
+
+### Best blog topics for a service business
+Mine your own enquiries, score each idea and end up with 24 posts worth writing.
+Read more →Websites · Pricing
+
+### Should you show prices online?
+Fixed price, range or worked example: how to choose, with wording you can borrow.
 Read more →
 
 ---
@@ -611,6 +677,125 @@ Working with an agency should feel easy, not like one more thing to manage. Thes
 
 ---
 
+# Best SEO, AEO and AI automation by industry
+
+URL: https://propelxai.com/industries/
+Summary: Find your trade: SEO, AEO and AI automation pages for clinics, dentists, hotels, schools, jewellers, builders, wholesalers, salons and more in Maharashtra.
+
+A pathology lab and a saree shop lose customers for entirely different reasons. So these pages don't repeat one pitch with the noun swapped. Each covers how people look for that trade, where enquiries leak away, and any rule its owner should know before spending on promotion.
+
+## Start from what's going wrong
+
+Match the symptom to a kind of page:
+
+What you notice | What it points to | Trades covered here
+
+Calls go unanswered during working hours | AI automation | Salons, car workshops, diagnostic labs
+
+Leads arrive, then go cold | AI automation | Real estate agents, travel agencies, solar companies
+
+Staff copy the same details all day | AI automation | Wholesalers, CA firms
+
+Rivals sit above you on Google or Maps | SEO | Dentists, coaching institutes, restaurants, wedding photographers
+
+Apps and marketplaces take a cut of every sale | SEO | Hotels, clothing stores
+
+ChatGPT gets you wrong, or leaves you out | AEO | Schools, manufacturers, jewellers, architects
+
+Buyers research for weeks, everywhere at once | SEO and AEO together | Doctors and hospitals, builders
+
+## All twenty trades
+
+AI automation
+
+### AI automation for real estate agents
+Portal leads answered in minutes, five qualifying questions, and a site visit people turn up for.
+Read more →AI automation
+
+### AI automation for diagnostic labs
+Home collection, fasting instructions and report status, handled safely between 7 and 10 am.
+Read more →AI automation
+
+### AI automation for salons
+Each stylist's own calendar, honest slots, and reminders that stop chairs sitting empty.
+Read more →AI automation
+
+### AI automation for car workshops
+Busy-line forwarding, estimate approvals and "car ready" messages for garages.
+Read more →AI automation
+
+### AI automation for wholesalers
+Repeat orders taken at 6 am, read back line by line, with today's rate and no lost chits.
+Read more →AI automation
+
+### AI automation for CA firms
+Chasing documents, reading invoices and answering "is my return filed?" without late nights.
+Read more →AI automation
+
+### AI automation for travel agencies
+Trip briefs captured properly, dated quotes, and firm limits on visa promises.
+Read more →AI automation
+
+### AI automation for solar companies
+Bill photo to roof survey, honest subsidy answers, and updates until the net meter is live.
+Read more →SEO
+
+### SEO for dentists
+Treatment pages, Maps and reviews that follow the 2026 dental advertising advisory.
+Read more →SEO
+
+### SEO for coaching institutes
+Exam-wise pages, an admission calendar, and topper claims that pass the 2024 rules.
+Read more →SEO
+
+### SEO for hotels
+Free booking links, room pages and the arithmetic of leaving OTA commission behind.
+Read more →SEO
+
+### SEO for restaurants
+Win "best misal near me" with a real menu, correct hours and fresh photos.
+Read more →SEO
+
+### SEO for wedding photographers
+Turn finished weddings into venue pages that bring next season's couples.
+Read more →SEO
+
+### SEO for clothing stores
+Product names buyers type, free Google listings and a plan for one-piece stock.
+Read more →AEO
+
+### AEO for schools
+Make sure ChatGPT tells parents this year's fees and dates, not the 2022 ones.
+Read more →AEO
+
+### AEO for manufacturers
+Capability pages that let ChatGPT shortlist your unit when a buyer asks for suppliers.
+Read more →AEO
+
+### AEO for jewellers
+Clear pages on HUID, making charges and exchange that AI can quote about your shop.
+Read more →AEO
+
+### AEO for architects
+Turn silent project photos into facts that AI assistants can repeat.
+Read more →SEO + AEO
+
+### SEO and AEO for doctors
+Be found by patients without breaching the NMC's 2026 advertising guidelines.
+Read more →SEO + AEO
+
+### SEO and AEO for builders
+Project pages with RERA details, carpet area and honest dates that Google and AI can read.
+Read more →
+
+## Why the advice differs so much
+
+Partly it's habit: nobody plans a puncture, while a wedding is researched for months. Partly it's law. Doctors, dentists, coaching centres, chartered accountants and property developers each work under publicity rules of their own, and several of those changed in 2026. Where a rule applies, the page says so and links to where you can read it.
+
+Prefer to learn before you talk to anyone? The guides are free, and most of the steps in them can be done without an agency.
+
+---
+
 # Simple, transparent monthly pricing
 
 URL: https://propelxai.com/pricing/
@@ -737,6 +922,10 @@ Read more →Service
 ### Software Development
 Web apps, client portals and internal tools built around your workflow.
 Read more →
+
+## Services for your trade
+
+A dentist, a dal trader and a wedding photographer need different work from us. The industries page lists twenty trades, with what we'd do first in each and which rules apply.
 
 ## How the services connect
 
@@ -1113,6 +1302,1498 @@ A: Often, yes. If an existing product fits 80 percent of your process, use it. C
 
 Q: Who owns the code?
 A: You do. We hand over the source code, hosting access and documentation at the end of the project.
+
+---
+
+# Best AI automation for real estate agents
+
+URL: https://propelxai.com/industries/ai-automation-for-real-estate-agents/
+Summary: AI automation for real estate agents and brokers in Maharashtra: answer portal leads in minutes, qualify buyers on WhatsApp and cut site visit no-shows.
+
+A flat hunter in Akola rarely fills in one form. They tap enquire on four listings, then talk to whoever rings back with something useful. The software we set up for brokers makes sure that first useful conversation is yours, including on a Sunday when you are out showing another property.
+
+Enquiries from property portals are commonly sent to four or five projects together, and SpressxAI's guide to portal leads puts it plainly: the first helpful conversation tends to win the visit. Speed is therefore the first thing we fix, and accuracy is the second.
+
+## Five answers worth collecting before you drive anywhere
+
+The same guide lists what a first conversation should establish. We turn those points into short WhatsApp questions a buyer can answer with a thumb.
+
+What the assistant asks and what you do with the answer:
+
+Question | Typical reply | What it changes for you
+
+Budget range | "45 to 50, stretch a bit" | Which of your listings are shown first
+
+Size needed | "2 BHK, parents staying" | Ground floor or lift buildings move up
+
+Home loan status | "Sanction pending" | You suggest a banker before the visit
+
+Moving timeline | "After Diwali" | Hot list or later list
+
+Who else decides | "Wife and her brother" | All three are invited to the visit
+
+That last row looks small. It isn't. Among the reasons buyers skip a visit, SpressxAI names a decision-maker who was never involved, along with an unanswered price or possession query.
+
+## From booked visit to actual visit
+
+- The buyer picks a slot from your real calendar and gets the location pin.
+
+- One day earlier, a message confirms the time, the map and who will be waiting at the gate.
+
+- A "reschedule" button sits beside "yes, coming". Moving a visit is fine; vanishing is what hurts.
+
+- After the visit, you tap one of three words: liked, unsure, no. The next message depends on it.
+
+As an example only: suppose 60 visits are booked in a month and 18 people arrive. If confirmations lift that to 27, nine more families have walked through the door without a rupee added to your portal spend.
+
+## MahaRERA applies to your WhatsApp brochures too
+
+This is where a careless bot can cost money. Since April 2025, MahaRERA's display circular has required project advertisements to show the registration number, a QR code and the authority's website address in the top right. It names WhatsApp and social media among the places covered, with fines up to ₹50,000. So any project brochure our system sends is checked for those three items first, and carpet area is quoted exactly as filed.
+
+## Phone calls have a shorter clock now
+
+TRAI's September 2026 amendment says a business may contact someone about an enquiry for seven days from that enquiry, and the enquiry must be recorded in writing or digitally. A lead who filled in a form in October cannot be cold-rung in December on the strength of it. We store the date and origin of each lead, and the call list drops names once the window shuts unless they have agreed to hear more.
+
+## A sensible first month
+
+Start with a single portal and a single WhatsApp number. Track three figures: minutes until first reply, visits booked per hundred leads, and the share of people who showed up. If those don't move after four weeks, we would rather change the questions than add more software. When they do move, the same approach to scoring tasks tells us what to build next.
+
+## Frequently asked questions
+
+Q: Can the assistant negotiate the price for me?
+A: No, and we would not let it. It repeats figures from the rate sheet you approved that week. The moment a buyer says "last price", the chat moves to your phone with everything they have told us so far.
+
+Q: I am a solo broker with two listings. Is this worth it?
+A: Possibly not yet. If ten people a month contact you, a saved reply and a diary do the job. Come back when leads arrive faster than you can ring them.
+
+Q: Does it work with 99acres, MagicBricks and Housing leads?
+A: Portals usually send an email or an app alert for each lead. We read that alert, pull out the name, number and listing, and start the WhatsApp conversation from there. We check the format of your own alerts before promising anything.
+
+Q: What happens to buyers who say "not now"?
+A: They get a tag with the month they expect to buy. You see that list when the month arrives, so nobody is pestered in between.
+
+Sources:
+- SpressxAI: Real estate lead follow-up: https://spressxai.com/blog/real-estate-portal-leads-live-ai-sales-agent
+- SpressxAI: How to reduce site visit no-shows: https://spressxai.com/blog/site-visit-no-shows-real-estate-developers-live-ai-sales-agent
+- Free Press Journal: MahaRERA display rules for property ads (April 2025): https://www.freepressjournal.in/mumbai/maharera-mandates-prominent-display-of-regulatory-details-in-real-estate-ads
+- TRAI press release 119/2026: TCCCPR Third Amendment (September 2026): https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf
+
+---
+
+# Best AI automation for diagnostic labs
+
+URL: https://propelxai.com/industries/ai-automation-for-diagnostic-labs/
+Summary: AI automation for diagnostic labs and pathology centres: book home collection, answer fasting questions and share report status safely, without tying up the front desk.
+
+Between seven and ten in the morning a pathology counter is drawing blood, printing barcodes and ignoring a ringing phone. Those ringing calls are nearly always one of three questions. We automate the three and leave your technicians with their needles and their patients.
+
+Good lab automation is mostly about restraint. The software should be quick with timings and hopeless at medicine. Below is the call map we work from, adapted from SpressxAI's published call flow for labs, which sorts everything into four branches.
+
+Four branches and their limits:
+
+Branch | What the system may do | Where it must stop
+
+Home collection | Take address, tests, slot and contact number | Doctor's handwriting it can't read goes to staff
+
+Preparation | Read fasting and water rules from the pathologist's approved sheet | Medicines, pregnancy or diabetes questions go to a person
+
+Report status | Say ready, or give the expected time | Never mentions a value or what it means
+
+Everything else | Take a message and a callback time | Complaints and emergencies ring through at once
+
+## Checking who is asking
+
+A report belongs to one patient, not to whoever has their bill photo. SpressxAI recommends matching a sample ID or bill number, the registered mobile and the year of birth before saying anything. We add one local habit: when a son or daughter is calling for a parent, the system offers to send the update to the number on file instead of arguing.
+
+Because health details are involved, the consent wording has to be separate and readable. India's data rules call for a clear standalone notice explaining the specific purpose, and they set penalties of up to ₹250 crore for poor security safeguards. For a town lab, that translates to small habits: fewer staff logins, no report PDFs in a personal gallery, and deleting what you no longer need.
+
+## Write the preparation sheet once, properly
+
+Ask your pathologist to spend an hour on this. List your thirty most ordered tests. Beside each, write the hours of fasting, whether plain water is allowed, the sample type, and the usual reporting time. Have them sign it. Every answer the assistant gives comes from that page, in whichever language the caller chose, and nothing is improvised.
+
+Patient: Udya lipid test aahe, chaha chalel ka?
+Assistant: Lipid profile sathi 12 taas upashi rahava lagta. Pani chalel, chaha nahi. Sakali 7:30 cha slot havay ka?
+(The fasting hours in that chat are a placeholder; yours will come from your own doctor's sheet.)
+
+## Going live without a scare
+
+- Pull about fifty recorded calls from an ordinary week and see how many fit the first three branches. SpressxAI expects roughly eight in ten.
+
+- Have two staff members role-play awkward callers: the angry one, the frightened one, and the one who insists on hearing their sugar number.
+
+- Fix and repeat until not one unsafe sentence is spoken.
+
+- Begin with overflow calls only, so the counter phone still rings first.
+
+## Three figures for the owner's desk
+
+Watch the answer rate from 7 to 10 am, home collections per day, and the portion of "is it ready?" calls settled without staff. If collections rise while the counter gets quieter, keep it. A lab that takes thirty calls a day may not need any of this; a second phone and a printed sheet by the desk could be plenty, and we'll say so.
+
+## Frequently asked questions
+
+Q: Could the assistant ever read out a result?
+A: It is built so that it can't. Values, ranges and words such as "normal" are blocked. It can only say whether the file is ready and how to collect it.
+
+Q: Which lab software does it connect to?
+A: We ask your vendor for an export or an API before quoting. If neither exists, a simple status column that staff already fill in is enough to answer "is it ready?" safely.
+
+Q: Our phlebotomists change routes daily. Will bookings still work?
+A: Yes. Slots are offered by locality and time band, so the coordinator can move a collection between two people without the patient noticing.
+
+Sources:
+- SpressxAI: AI voice agent call flow for a diagnostic lab: https://spressxai.com/blog/how-to-design-voice-agent-call-flow-diagnostic-lab
+- PIB: Digital Personal Data Protection Rules, 2025 explainer: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf
+
+---
+
+# Best AI automation for salons and beauty parlours
+
+URL: https://propelxai.com/industries/ai-automation-for-salons/
+Summary: AI automation for salons and beauty parlours: stylist-wise booking, buffers, bridal season rules and WhatsApp reminders that fill empty chairs.
+
+An empty chair at 4 pm can't be sold at 6. Salons lose those hours in quiet ways: a phone nobody could pick up with colour on their gloves, two brides promised the same Saturday, a regular who simply forgot. Booking automation is how you get the hours back.
+
+Most booking tools fail in a salon for one reason: they treat it as a single resource. A parlour with four stylists is really four small businesses sharing a mirror.
+
+## Set up the calendars before any AI
+
+SpressxAI's salon calendar guide is firm on this and so are we: every stylist gets their own Google Calendar, because a shared one can't show who is free. Then the unglamorous details go in.
+
+An example service sheet (your timings will differ):
+
+Service | Hands-on time | Buffer after | Notes for the system
+
+Haircut | 40 min | 10 min | Any stylist
+
+Global colour | 120 min | 20 min | Patch test asked for if first visit
+
+Facial | 60 min | 15 min | Needs the facial room, not a chair
+
+Bridal trial | 150 min | 30 min | Owner approves before it is confirmed
+
+Buffers cover sweeping, sterilising and a glass of water. Without them the day stacks up, and by evening everybody is forty minutes late and apologising. Weekly offs, lunch and training days get blocked as busy time, and one person checks those blocks each week.
+
+## What the client sees
+
+She messages at 10:40 pm asking for a haircut on Saturday. She is offered two or three genuine openings, not "please call tomorrow". She taps one. A confirmation lands on WhatsApp, a reminder follows a day before, and another goes out two hours ahead. That rhythm is the one SpressxAI suggests, and it is gentle enough not to annoy regulars.
+
+Reminders cost a little. Since October 2026, a delivered utility message in India is ₹0.115 before tax and provider charges, so three messages per visit come to roughly 35 paise. A missed colour appointment costs a good deal more.
+
+## Wedding season needs its own rules
+
+In the November to February rush, the ordinary booking logic can hurt you. We usually change four settings with the owner:
+
+- Bridal slots can only be requested, never auto-confirmed.
+
+- Group bookings above three people go straight to a human.
+
+- Reschedules inside 48 hours trigger a call, not a bot reply.
+
+- A waiting list opens for each Saturday, and a cancelled slot is offered to the first name on it.
+
+## Filling the dead hours
+
+Every salon has them: Tuesday afternoons, the week after a festival. Once visits are logged, you can see who usually returns every five or six weeks and hasn't. One polite note, "It has been seven weeks since your last cut, would Tuesday at 3 suit you?", does more than a discount blast to a thousand numbers. It goes only to clients who agreed to hear from you.
+
+## When to leave things alone
+
+If you run two chairs, know everyone by name and are booked solid, please don't buy software. If the phone rings while your hands are full more than five times a day, that is the point where it starts paying for itself. Our piece on chatbots, workflows and receptionists can help you judge which side you are on.
+
+## Frequently asked questions
+
+Q: Clients always want a particular stylist. Can it handle that?
+A: Yes, that is the main reason for separate calendars. If Pooja is full on Friday, the client sees Pooja's next opening and one alternative stylist, and chooses.
+
+Q: Can I still write bookings in my register?
+A: For the first fortnight, do both. After that the register becomes the thing that causes double bookings, because the system can't see it.
+
+Q: Should I ask for an advance?
+A: For bridal packages and long colour jobs, many owners do. The link is sent on WhatsApp after the slot is chosen; card or UPI details are never taken on a call.
+
+Sources:
+- SpressxAI: Connect a voice agent to Google Calendar for salons: https://spressxai.com/blog/how-to-connect-voice-agent-google-calendar-salon-bookings
+- Business Standard: WhatsApp Business pricing changes in India (October 2026): https://www.business-standard.com/world-news/whatsapp-business-pricing-changes-from-today-what-indian-firms-should-know-126100100165_1.html
+
+---
+
+# Best AI automation for car service workshops
+
+URL: https://propelxai.com/industries/ai-automation-for-car-workshops/
+Summary: AI automation for car and bike workshops: catch calls when mechanics are busy, book service slots, send approval requests and "your car is ready" updates.
+
+The person who knows the answer is under a car. That is the whole difficulty of running a workshop phone. Customers ask what a service costs, whether their vehicle is ready, and if someone can come to a breakdown on the highway, and each call pulls a mechanic off a paid job.
+
+There are two halves to this job. One is catching calls. The other, which most garages forget, is reducing the number of calls people need to make.
+
+## Half one: the calls you can't pick up
+
+Indian mobile networks already have the tool you need. SpressxAI's workshop guide lists the standard dial codes, and we set them up alongside you.
+
+Forwarding codes for a workshop mobile:
+
+Dial | When it forwards | Good for
+
+**67* and the number | Line is engaged | Monday mornings
+
+**61* and the number | Nobody answers | Hands covered in grease
+
+**62* and the number | Phone off or no signal | Basement bays, test drives
+
+##002# | Cancels every rule | Going back to normal
+
+Your operator may bill forwarded calls as outgoing ones, so ask first. A garage with four or more people answering phones, or more than one branch, is better off with a cloud telephony number, which takes a week or two to arrange and gives proper call reports.
+
+Before launch, ring yourself from three different networks while the line is engaged, and again while it rings out. The agent ought to pick up within three rings. If it fails to understand someone twice, it hands over to a person. Nobody should have to repeat "clutch plate" five times.
+
+## Half two: messages that stop the "is it ready?" call
+
+A vehicle passes through the same handful of moments every time. We attach one WhatsApp note to each.
+
+- Checked in. Registration number, odometer reading, a photo of existing scratches.
+
+- Inspected. What was found, in plain words, with a picture of the worn part.
+
+- Approve or decline. Every extra job shows its price, and nothing is fitted until the owner taps yes.
+
+- Waiting for a part. The honest expected date.
+
+- Ready. Amount, payment link, closing time.
+
+Step three is where trust gets built. A customer who approved brake pads from a photo doesn't dispute the bill, and you have a written record if they do.
+
+## Remembering the next service for them
+
+Each job card already holds the date and kilometres. That is enough to predict the next visit. For a car serviced in June at 32,000 km, a note goes out when the interval you set is nearly up: "Your Baleno is about due. Thursday or Saturday?" Monsoon wiper checks and pre-summer AC checks work the same way.
+
+## Price bands, written down once
+
+Before the assistant speaks to anyone, you fill in a single page: basic service by car size, wheel alignment, washing, AC gas, battery swap. Beside each goes a range and what might push it higher. Anything outside that page gets the reply "our mechanic needs to see it". Owners tell customers the same thing every day; now it's consistent.
+
+We quote workshop projects individually, since a two-bay garage and a multi-brand centre need very different builds. The service overview explains how a project runs from first visit to handover.
+
+## Frequently asked questions
+
+Q: Will I have to change my mobile number?
+A: No. Conditional forwarding leaves your existing number alone. Only calls you can't take are passed along, and you can cancel the arrangement from your own handset.
+
+Q: What if the caller is stranded?
+A: Words like "breakdown", "accident" or "smoke" skip the menu. Location is taken first and the call is passed to your towing contact or the owner.
+
+Q: Can it tell a customer the exact bill?
+A: Only for fixed-price jobs you have listed. For repairs it explains that an inspection comes first, which protects you from arguments at the counter.
+
+Sources:
+- SpressxAI: Route a workshop's phone calls to an AI voice agent: https://spressxai.com/blog/how-to-route-business-calls-to-ai-voice-agent-car-service-workshop
+
+---
+
+# Best AI automation for wholesalers and distributors
+
+URL: https://propelxai.com/industries/ai-automation-for-wholesalers/
+Summary: AI automation for wholesalers, stockists and distributors: repeat orders by voice or WhatsApp, read-back confirmation, daily rates and dispatch updates.
+
+Wholesale runs on repetition. The same kirana owner orders the same eleven items every Tuesday, usually by phone, usually while you are loading a tempo. Mistakes creep in at the pencil stage. This page explains how we take the pencil away and keep the relationship.
+
+## Is your trade a good match?
+
+Honesty first. SpressxAI, writing about flower wholesalers, notes that automated ordering suits repeat buyers of standard items and works poorly where every deal is bargained from zero. We agree. Use this quick sort before spending anything.
+
+Which wholesale trades suit automated ordering:
+
+Trade | Fit | Reason
+
+FMCG and grocery stockists | Strong | Fixed packs, weekly rhythm
+
+Pharma distributors | Strong | Exact product names, frequent small orders
+
+Hardware and electrical | Fair | Many sizes, so the item list needs care
+
+Agri inputs | Fair | Seasonal spikes, brand substitutions
+
+Cotton, dal and pulses by the truck | Weak | Quality and rate are negotiated each time
+
+For that last group, automate the paperwork after the handshake instead: contract note, dispatch details, payment date.
+
+## Anatomy of one order
+
+At 5:50 am, a shopkeeper in Murtizapur calls. The agent recognises the number, greets him by shop name and asks if he wants the usual. He changes two lines. It then does the most important thing in the entire design, which is to read the full order back.
+
+"Tur dal 30 kilo, two bags. Sugar 50 kilo, one bag. Poha 10 kilo, three packets instead of five. Delivery today before noon. Correct?"
+He says yes, receives the same list as a text, and your loading team sees it on a sheet. Most disputes in this trade start with a spoken order written in a hurry, a point the SpressxAI article makes as well. A read-back plus a text removes the "I said fifteen, not fifty" argument.
+
+## Decisions that stay with you
+
+- Credit above the limit you've set for that shop.
+
+- Any request for a better rate.
+
+- Complaints about quality, shortage or damage.
+
+- Substituting one brand for another when stock runs out.
+
+Each of these arrives as a short note with the caller's name and history, so you can ring back prepared.
+
+## The list is the hard part
+
+Ask three buyers for the same soap and you will hear a brand, a colour and a price. Before launch we build an item list holding each product's billing name, its everyday names in Marathi and Hindi, the pack sizes and who may buy it. That work takes longer than the AI does. It also happens to be useful by itself: new salesmen learn your stock from it in a week.
+
+## Cut-off times and quiet promises
+
+Pick a time after which changes go to a person, say 9 am for the noon vehicle. Buyers will respect a rule they can rely on. Then add two outgoing updates, one when goods leave and one if the tempo is late. The second matters more than people expect. A shopkeeper told at eleven about a two o'clock arrival can plan; one who finds out at two is annoyed for a month.
+
+## Rolling it out beside the old way
+
+Run both for a normal week, well before a festival. Compare the system's sheet with the handwritten chits each evening. Move ten friendly buyers over first, then the rest. A shared spreadsheet is a perfectly good starting point, and you may find you never need more than that.
+
+## Frequently asked questions
+
+Q: My rates change twice a day. Can the system keep up?
+A: It quotes whatever sits in your rate sheet at that minute. If you haven't updated the sheet by a time you choose, it stops quoting and asks buyers to wait for the morning price.
+
+Q: Half my customers send voice notes. Is that a problem?
+A: No. Voice notes are converted to text, matched against your item list and sent back as a written order for the buyer to approve. Unclear words are asked again rather than guessed.
+
+Q: Can it push orders into Tally?
+A: Usually through an import file or a connector, depending on your version. We test with a dozen real orders before switching anything over.
+
+Sources:
+- SpressxAI: AI phone order taking for wholesalers: https://spressxai.com/blog/panskura-flower-wholesale-phone-orders-ai-agent
+
+---
+
+# Best AI automation for CA firms and tax consultants
+
+URL: https://propelxai.com/industries/ai-automation-for-ca-firms/
+Summary: AI automation for CA firms and tax consultants: document collection, invoice extraction, due-date reminders and status replies, kept within ICAI's advertising rules.
+
+Ask any article assistant what fills the week before a due date and they won't say accounting. They'll say asking clients for bank statements. The skilled part of a practice is small and valuable. The chasing around it is large and can mostly be handed to software.
+
+Picture the compliance month as a funnel: papers come in, data gets extracted, work is prepared, someone senior reviews, the filing goes out, the client is told. Most delay sits at the two ends. So that's where automation belongs.
+
+## The front end: collecting papers
+
+A document chase for a monthly GST client:
+
+Day | Message to client | If there's no response
+
+1st | Checklist with an upload link for that client only | Nothing yet
+
+4th | Lists only what's still missing | Nothing yet
+
+7th | Same, with the due date in bold | Flag appears for the assistant
+
+9th | None; a person calls | Partner sees the name on a short list
+
+The trick is in day four. Clients ignore "please send documents". They respond to "we have everything except the HDFC current account statement". Because the system knows what arrived, it can be that specific.
+
+## The middle: reading invoices
+
+Software can now lift supplier GSTIN, invoice number, date, taxable value and tax from a scan with little fuss. The danger is trusting it blindly. SpressxAI's invoice automation guide sets sensible targets before you go live: at least 99% accuracy on the fields that affect tax credit, and three straight weeks of hitting that before manual entry stops. Our separate walkthrough of invoice extraction goes through the checks one at a time.
+
+One rule deserves an alarm of its own. Businesses with turnover of ₹10 crore or more can't report an e-invoice older than 30 days. A flag on day 20 gives your client ten days to fix it, and gives you the pleasure of being the firm that noticed.
+
+## The back end: "has my return been filed?"
+
+This question arrives hundreds of times in July. A status lookup answers it instantly from your tracker: received, in preparation, waiting for you, filed on 18 July with the acknowledgement attached. Tax opinions are never offered here. "Can I claim my car?" goes to a human being with a diary.
+
+## A word on ICAI's rules
+
+Your firm lives under advertising rules that ours doesn't. ICAI's website advisory, as summarised by SpressxAI, bars client names and logos, fee or free-service claims, and superlatives such as "leading firm". A revised Code of Ethics has applied since April 2026, so confirm the current text yourself. For automation the practical effect is narrow: messages to existing clients about their own work are service messages, and we keep them that way. No festival promotions, no "refer a friend".
+
+## Which firms gain the most
+
+- Sole practitioners with 80 or more monthly filings. The document chase alone frees several evenings.
+
+- Growing firms with junior staff. Checklists stop knowledge walking out when an articled assistant leaves.
+
+- Firms with trader clients. Purchase invoices by the hundred are precisely what extraction is good at.
+
+If your clients are few, large and already organised, you might only need the due-date tracker. That is a small job, and we'd quote it as one.
+
+## Frequently asked questions
+
+Q: Is it safe to send client financials through AI tools?
+A: Only through accounts you control, with training on your data switched off, and with staff access limited by client. Some work, such as anything under a confidentiality clause, may need to stay off cloud tools completely. We map that before building.
+
+Q: Will this file returns on its own?
+A: No. It gathers, sorts and prepares. A qualified person reviews and files, and the log shows who approved what.
+
+Q: Do you also help CA firms with websites and search?
+A: Yes, with information-only pages that avoid claims your institute doesn't allow. Ask us to show the draft wording to your partner before anything is published.
+
+Sources:
+- SpressxAI: How to automate GST invoice data entry: https://spressxai.com/blog/how-to-automate-gst-invoice-data-entry
+- Tally Solutions: What changed in e-invoicing compliance in 2026: https://tallysolutions.com/business-guides/what-changed-in-e-invoicing-compliance-in-2026/
+- SpressxAI: Service pages for a CA firm within ICAI's rules: https://spressxai.com/blog/how-to-write-service-pages-ca-firm-icai-website-rules
+
+---
+
+# Best AI automation for travel agencies
+
+URL: https://propelxai.com/industries/ai-automation-for-travel-agencies/
+Summary: AI automation for travel agencies and tour operators: capture trip details, send dated quotes, explain TCS correctly and hand visa questions to your desk.
+
+"Goa package kitna?" is the most common message a travel agent gets and the least useful. Behind it might be a honeymoon, an office trip for thirty or a teenager dreaming. Automation earns its keep by turning that one line into a brief you can actually price.
+
+## The brief, before the brochure
+
+A PDF sent too early kills a sale, because the customer compares its price with someone else's PDF. Collect first. SpressxAI's setup guide for travel consultants recommends gathering names and ages, dates, departure city, budget per person, hotel preference, interests and permission to be contacted before any quote is raised. Spread over a chat, that's about ninety seconds.
+
+Assistant: Lovely. Who is travelling, and how old are the children?
+Customer: 2 adults, 1 kid 6 yrs, my mother 68
+Assistant: Noted. Would your mother prefer fewer stairs and shorter drives?
+That third line is the difference between a form and a good agent. It is also just a rule: any traveller over 60 triggers it.
+
+## Quotes that don't come back to bite you
+
+How each part of a quote is handled:
+
+Part of the quote | Rule we build in | Why
+
+Package price | Always "from", with the date it was checked | Fares move after you send it
+
+Inclusions | Pulled from the package sheet, never typed fresh | No forgotten airport transfer
+
+Child policy | Stated by age | The commonest dispute at check-in
+
+TCS on foreign tours | Explained as a separate line | Clients think it's your fee
+
+Validity | A clear expiry date | Ends "but you told me in March"
+
+On TCS, tell people the current position in one sentence. From 1 April 2026 it is a flat 2% from the first rupee on overseas packages, and it can be set off against their income tax or refunded. Many families still believe the old 5% to 20% slabs apply, so this small correction can rescue a booking.
+
+## Visa talk has a fence around it
+
+The assistant may name the visa type, list usual documents and link to the official page. It will not predict approval, comment on a past refusal or suggest what to write in a form. Those chats move to your visa desk with a summary. We'd rather a customer waited an hour than got a confident wrong answer about an embassy. Passport numbers aren't collected in chat at all.
+
+## Hand over at the right moment
+
+Certain signals mean a human should take the wheel: a group larger than ten, wheelchairs or medical needs, haggling, or a complaint about an earlier trip. The first three are your best bookings and the fourth is your reputation. None of them belongs with a bot.
+
+## Between payment and departure
+
+This stretch is quiet for you and nervous for them. A simple timeline keeps people calm:
+
+- Deposit received, receipt and next payment date.
+
+- Thirty days out: documents still needed.
+
+- Seven days out: weather, packing note, driver's contact.
+
+- Day of travel: one message with every number that matters.
+
+- Two days after return: "How was it?", and a review link for everybody, happy or not.
+
+## Seasonal agencies, start here
+
+If your year depends on summer holidays and Diwali, launch in a slack month such as August. Load only your six best-selling packages. An assistant that knows six trips thoroughly beats one that half-knows sixty, and your team will trust it sooner.
+
+## Frequently asked questions
+
+Q: Can the bot book flights and hotels directly?
+A: We advise against it for small agencies. Fares shift by the minute and mistakes are expensive. Let it prepare the brief, then have your team confirm and book.
+
+Q: We sell mostly pilgrimage tours. Is it relevant?
+A: Very much so. Yatra groups ask about walking distance, food, senior-friendly rooms and departure points, and those answers rarely change between batches.
+
+Q: What about customers who message from abroad?
+A: The assistant replies at any hour and records the time zone, so your call back doesn't land at three in the morning.
+
+Sources:
+- SpressxAI: Set up a live AI travel consultant: https://spressxai.com/blog/how-to-set-up-live-ai-travel-consultant-tour-packages
+- Business Today: TCS on overseas tour packages cut to 2% (April 2026): https://www.businesstoday.in/personal-finance/tax/story/tcs-reduced-to-2-on-travel-education-remittances-what-changes-for-students-travellers-523852-2026-04-03
+
+---
+
+# Best AI automation for solar companies
+
+URL: https://propelxai.com/industries/ai-automation-for-solar-companies/
+Summary: AI automation for rooftop solar installers: read electricity bills, explain the subsidy honestly, book roof surveys and keep customers posted until net metering.
+
+Solar customers don't lack interest. They lack certainty. They want to know the size, the subsidy, the roof space and the wait, and they ask three installers at once. An assistant that answers those four carefully, then books an engineer, puts you ahead before anyone climbs a ladder.
+
+Demand is not the bottleneck. By 22 December 2026, 75.13 lakh households had benefited from PM Surya Ghar, with over 41 lakh added in nine months, and more than 40,000 vendors are registered. Everyone is busy. The installer who replies clearly stands out.
+
+## Start with a photo of the electricity bill
+
+One picture holds the units used, the sanctioned load, the consumer number and the name on the connection. The assistant reads it and gives an indicative size, using bands such as those in SpressxAI's rooftop solar guide.
+
+Indicative sizing by monthly use, to be confirmed by your engineer:
+
+Monthly units | Rough system size | Central subsidy at that size
+
+Up to about 150 | 1 to 2 kW | ₹30,000 to ₹60,000
+
+About 150 to 300 | 2 to 3 kW | ₹60,000 to ₹78,000
+
+Above 300 | 3 kW or more | ₹78,000, the cap
+
+Subsidy figures come from the same SpressxAI article. Check the national portal before you load them, since scheme terms can be revised, and have the assistant say so too.
+
+## Five questions that save a wasted climb
+
+- Is the house in your name, or a parent's?
+
+- Independent roof, or shared with other flats?
+
+- Any water tank, dish or tree that throws shade after 10 am?
+
+- Concrete slab, tin sheet or tiles?
+
+- Planning another floor in the next few years?
+
+The fifth is our favourite. It is easy to forget, and panels are expensive to move.
+
+## The long middle that customers hate
+
+Signing is easy. Then comes the portal application, feasibility, installation, inspection, the net meter and finally the subsidy credit. A family that hears nothing for three weeks assumes the worst and rings daily. Give each stage a message and a truthful time range.
+
+- Application lodged: reference number and what happens next.
+
+- Feasibility cleared: installation dates to choose from.
+
+- Panels up: photo, and a plain note that the meter is still pending.
+
+- Inspection booked: someone must be home on this date.
+
+- Meter live: how to read it, and what the first bill will look like.
+
+- Subsidy credited: congratulations, and a request for a review.
+
+When a stage overruns, your coordinator is alerted before the customer has to complain. That alert is worth more than the six messages put together.
+
+## After switch-on
+
+Panels get dusty and people forget. A cleaning nudge every few weeks in the dry months, and a yearly inspection offer, turn a one-time sale into steady service income. Owners who are looked after also bring neighbours, and in this business a neighbour's roof is the best advertisement there is.
+
+## Our honest limits
+
+We build the messages, the bill reader, the survey calendar and the tracker. We are not solar engineers, and we won't let software play one. Load calculations, structural checks and final quotations stay with your people. The build is priced after we've seen how many leads and open projects you juggle in a month.
+
+## Frequently asked questions
+
+Q: Can it promise the customer a subsidy?
+A: Never. It explains the published amounts and says that eligibility is decided through the national portal and the electricity company. A wrong promise here becomes your refund.
+
+Q: Does it work for commercial rooftops?
+A: Yes, though with other questions, such as sanctioned load, daytime use and who signs off. Household subsidy wording is switched off for those chats.
+
+Q: Our engineers cover three districts. Can surveys be grouped?
+A: That is one of the best uses. Slots are offered by area and day, so one trip covers four roofs around Daryapur instead of one.
+
+Sources:
+- Business Today: PM Surya Ghar crosses 75 lakh households (December 2026): https://www.businesstoday.in/india/story/major-milestone-pm-surya-ghar-yojana-crosses-75-lakh-households-575405-2026-12-23
+- SpressxAI: A live AI consultant for rooftop solar enquiries: https://spressxai.com/blog/rooftop-solar-installer-live-ai-consultant
+
+---
+
+# Best SEO for dentists and dental clinics
+
+URL: https://propelxai.com/industries/seo-for-dentists/
+Summary: SEO for dentists in Maharashtra: treatment pages, Google Maps, honest pricing and reviews, all within the National Dental Commission's October 2026 advisory.
+
+Toothache patients choose within the hour. Implant patients read for weeks. Most dental websites are built for neither: they show a smiling stock photo and a list of twenty treatments with one line each. Here is how we'd rebuild a clinic's search presence, and the new rule that limits what you can show.
+
+## Read this before you write a word
+
+On 14 October 2026 the National Dental Commission's ethics board issued an advisory to every registered dentist. It cautions against broadcasting procedures, publishing patient testimonials, posting before-and-after pictures and making misleading treatment claims. Proven violations can lead to a show-cause notice, suspension or removal from the register.
+
+Plenty of dental marketing still sells exactly those things. If an agency offers you a smile gallery and a wall of video testimonials, ask them who answers the notice. What remains allowed is ample: who you are, what you treat, how it's done, what it costs and where to find you.
+
+## Two patients, two kinds of page
+
+Urgent and planned dental searches compared:
+
+| Urgent | Planned
+
+Typical search | "dentist open now near me" | "dental implant cost in Akola"
+
+Time to decide | Minutes | Weeks
+
+What wins | Maps position, correct hours, a phone that's answered | A detailed page that settles worries
+
+Best asset | Google Business Profile | One page per treatment
+
+For the first kind, half the battle is accuracy. A clinic marked open until 9 that shuts at 8 loses a patient and gains a one-star review. Phone, address and timings should match on Google, Practo, Justdial and your own site, as SpressxAI's dental guide advises.
+
+## What an implant page should settle
+
+A nervous 58-year-old is reading on her phone. She has eight worries, and the page that calms them in order will earn the call:
+
+- Am I too old, or is my diabetes a problem?
+
+- How many visits, spread across how many months?
+
+- Will it hurt, and what is used to numb it?
+
+- Which implant system do you fit, and why that one?
+
+- What does the quoted figure include: crown, scan, medicines?
+
+- What could go wrong, and how often do you see it?
+
+- Who does the surgery, with which qualification and registration number?
+
+- How do I look after it at home?
+
+Answers written in your own voice beat any keyword trick. They are also what AI assistants lift when somebody asks them the same thing.
+
+## Reviews without breaking a rule
+
+Asking is fine. Rewarding isn't. Google prohibits reviews influenced by payment, discounts or free services, so "₹100 off for five stars" is out. Reply to every review in two lines and never confirm that the person was treated for anything. "Thank you for the kind words" gives nothing away; "glad the root canal went well" does.
+
+## Neighbourhood beats city, at first
+
+A clinic on Gorakshan Road is unlikely to top Maps for someone standing in Malkapur, because distance is one of Google's three local factors. So we win your own streets first, with landmarks, parking notes and a proper pin, and then widen. Broader treatment searches, where people will travel for the right dentist, come through the website instead.
+
+## What you'd get in the first month
+
+A list of the searches your clinic already appears for, corrected listings, your three most valuable treatment pages drafted for your approval, and a wording check against the advisory. Our monthly SEO plan covers the ongoing work.
+
+## Frequently asked questions
+
+Q: Can I still put before and after photos on my website?
+A: The October 2026 advisory cautions dentists against publishing them, along with patient testimonials. We'd leave both off and use diagrams, materials and a clear explanation of steps.
+
+Q: We are two dentists in one clinic. One Google profile or three?
+A: The clinic gets its own. Google also lets public-facing practitioners hold individual profiles, but each needs upkeep, so most two-chair clinics do better with a single, well-kept listing.
+
+Q: How long before an implant page brings patients?
+A: SpressxAI's dental guide puts treatment pages at roughly eight to twelve weeks to rank. Competition in your town can stretch that, so we track enquiries per page rather than promise a date.
+
+Sources:
+- Medical Dialogues: National Dental Commission advisory on advertising (October 2026): https://medicaldialogues.in/news/health/doctors/national-dental-commission-warns-dentists-against-unethical-social-media-advertising-181335
+- SpressxAI: How to get more dental patients for implants and aligners: https://spressxai.com/blog/dental-clinic-implant-aligner-search-guide
+- Google Maps policy: Incentivised or biased reviews: https://support.google.com/contributionpolicy/answer/16597558?hl=en-GB
+- Google Business Profile Help: Improve your local ranking: https://support.google.com/business/answer/7091?hl=en
+
+---
+
+# Best SEO for coaching institutes
+
+URL: https://propelxai.com/industries/seo-for-coaching-institutes/
+Summary: SEO for coaching institutes: exam-wise course pages, a calendar that starts before admission season, and result claims that meet the CCPA's 2024 guidelines.
+
+Parents in Nanded, Latur and Akola compare coaching classes the way others compare hospitals. They search the exam, the town and the fees, and they distrust hoardings. A coaching institute that answers those three searches in writing gets the visit before the hoarding does.
+
+## Work backwards from the admission month
+
+SEO that begins in April for a June batch arrives after the parents do. SpressxAI's coaching guide recommends starting three to four months ahead. This is how that looks for an institute whose main intake is mid-June.
+
+A search calendar for a June intake:
+
+Month | Publish or fix | Search it serves
+
+February | Course page for each exam, with fees or a fee range | "NEET coaching in Nanded fees"
+
+March | Faculty pages, hostel and mess details, bus routes | "coaching with hostel near me"
+
+April | Result page, scholarship test registration | "[institute name] results"
+
+May | After-10th guidance, stream comparison | "PCM or PCB after 10th"
+
+June | Batch dates updated daily, late admission page | "crash course starting now"
+
+July on | Chapter notes, doubt sessions, repeater batch | Next year's audience
+
+## Your topper wall is now a legal document
+
+The Central Consumer Protection Authority's 2024 guidelines changed what you may print. The government's summary is short and worth reading with your designer in the room. In brief:
+
+- A student's name, photo or story needs written consent given after they succeeded, not at admission.
+
+- Beside the photo go the rank, the course they took and whether they paid for it.
+
+- "100% selection" and assured ranks are out.
+
+- "Only 5 seats left" is out unless it's true.
+
+- Disclaimers use the same font size as the claim.
+
+The release mentions ₹54.6 lakh in penalties on eighteen institutes. A result page that follows these rules looks calmer than your rival's, and parents read calm as honest.
+
+## The page parents forward to each other
+
+One page per course, containing: duration, class hours, batch size, medium of teaching, who teaches which subject, the fee or range, what a refund looks like and a photograph of the actual classroom. Hiding the fee doesn't bring more calls. It brings more calls from people who can't pay it.
+
+Include the awkward question too. "What if my child wants to leave after two months?" Answer it in three sentences. It is exactly the sort of thing a mother types at midnight.
+
+## Branches, hostels and the map
+
+If you run a centre near Shyam Nagar and another across town, each deserves its own page and its own Google profile, with its own phone and photographs. Don't stuff the exam into the profile name; Google says it must match your real-world signage, and a suspended listing in May is a disaster.
+
+## What does a lead really cost you?
+
+Here's a sum from SpressxAI's article, with its own assumptions: at ₹400 a lead and one admission from every forty, bought leads cost about ₹16,000 per student. Put your figures in. If three students a month start coming through search instead, compare that saving with what you'd spend on the work. Sometimes ads still win, particularly for a brand-new centre, and we will show you both columns.
+
+## Frequently asked questions
+
+Q: Should our YouTube lectures sit on the website?
+A: Yes, one lecture per topic page with a written summary underneath. The video keeps students watching and the text gives Google something to index.
+
+Q: Do we need separate pages for NEET and JEE?
+A: Definitely. The students, syllabus, timings and worries differ. A combined page tends to rank for neither.
+
+Q: Are we even covered by the CCPA guidelines?
+A: They define a coaching centre as one teaching more than fifty students. Smaller classes would still be wise to follow them, since misleading claims are a consumer law matter at any size.
+
+Sources:
+- SpressxAI: SEO for coaching institutes: https://spressxai.com/blog/coaching-institute-seo-aeo-ccpa-result-claims
+- PIB: CCPA guidelines on coaching sector advertisements (November 2024): https://pib.gov.in/PressReleasePage.aspx?PRID=2073013
+- Google Business Profile Help: Guidelines for representing your business: https://support.google.com/business/answer/3038177?hl=en
+
+---
+
+# Best SEO for hotels and lodges
+
+URL: https://propelxai.com/industries/seo-for-hotels/
+Summary: SEO for hotels, lodges and resorts: free Google booking links, room pages, pilgrim and wedding searches, and the maths of moving OTA guests to direct bookings.
+
+Someone finds your lodge on a booking app, searches your name to check it's real, sees only the app's advert, and books there. You pay commission on a guest who was already yours. Hotel SEO begins by closing that leak, long before it chases new travellers.
+
+## The sum that decides everything
+
+Take the worked example in SpressxAI's hotel booking guide. Two nights at ₹6,000 is ₹12,000. An 18% commission removes ₹2,160. A direct booking, with around 3% for payment and booking tools, costs near ₹360. The gap is ₹1,800 a stay. Now use your own tariff.
+
+Commission kept per month at different tariffs (18% against 3%, two-night stays):
+
+Room rate | Saved per stay | 10 stays moved | 25 stays moved
+
+₹1,500 | ₹450 | ₹4,500 | ₹11,250
+
+₹3,000 | ₹900 | ₹9,000 | ₹22,500
+
+₹6,000 | ₹1,800 | ₹18,000 | ₹45,000
+
+If you're a budget lodge moving a handful of bookings, a monthly retainer may not make sense, and a one-time tidy-up will. Better to know that now.
+
+## Google will list your direct rate for nothing
+
+Hotels can appear in Google's results with their own booking link next to the big apps. Google charges no fee for these free booking links, and it says nobody can buy a better place among them. You need rates supplied through Hotel Center or a connected booking partner. We check whether your current software already supports it.
+
+## Pages travellers actually search for
+
+"Welcome to our luxurious property" answers no query on earth. These do:
+
+- Hotel near Sachkhand Gurudwara with parking. Walking minutes, not adjectives.
+
+- Lodge for family near Akola railway station. Say if you need ID from every guest and whether you take late arrivals.
+
+- Rooms with banquet hall for 200 guests in Amravati. Capacity seated and floating, catering rules, music cut-off.
+
+- Monthly stay for company engineers. Laundry, GST invoice, a desk, weekly rate.
+
+Each becomes a page with real photographs: the bathroom, the corridor, the view that isn't perfect. A guest who arrives expecting exactly what they find writes a kinder review.
+
+## Reviews at the right second
+
+The best moment is checkout, while the keys are changing hands. A QR card on the desk and one WhatsApp the next morning is enough. Reply to the harsh ones within a day, because future guests skip to those. "The geyser in 204 has been replaced" says more than any apology.
+
+## Season by season
+
+Room pages take time to climb; SpressxAI estimates ten to twelve weeks. A lodge that wants the Lonar visitors of November or the wedding parties of December should publish by early September. Profile fixes move faster, often within weeks, so those come first.
+
+## Measuring it without fooling yourself
+
+Ask every direct guest one question at check-in, "How did you find us?", and write the answer down. Analytics misses phone calls and walk-ins. A biro and a register, honestly kept for a month, will tell you more than a dashboard does.
+
+## Frequently asked questions
+
+Q: Do I have to leave the booking apps?
+A: No. Keep them for strangers. The aim is that people who already know your name, return guests and referrals, can reach you without a middleman.
+
+Q: We have eleven rooms and no booking engine. Can we begin?
+A: Yes, with a profile, a small site and a WhatsApp enquiry button. A booking engine is worth adding when you're answering availability questions all day.
+
+Q: Can my own website show a lower price than the apps?
+A: Check your contract first, as many restrict it. Perks are usually safer: breakfast, early check-in or a better room for direct guests.
+
+Sources:
+- SpressxAI: How to increase direct hotel bookings: https://spressxai.com/blog/hotel-resort-direct-bookings-seo-aeo-ota-commission
+- Google Hotel Center Help: Free booking links: https://support.google.com/hotelprices/answer/10472394?hl=en
+
+---
+
+# Best SEO for restaurants and cafes
+
+URL: https://propelxai.com/industries/seo-for-restaurants/
+Summary: SEO for restaurants, cafes and dhabas: rank for dish searches on Google Maps, fix hours, photos and menus, and earn reviews without breaking Google's rules.
+
+Hunger is the shortest buying decision there is. A person standing on Tilak Road opens Maps, glances at three names, checks a photo and starts walking. Restaurant SEO is the craft of being one of those three names, with a photo that makes the walk feel worthwhile.
+
+## Five things a hungry person checks
+
+They look at whether you're open, how far you are, the rating, one or two photographs, and the menu, in roughly that order and in under twenty seconds. Google's own local factors are relevance, distance and prominence. You can't move your kitchen. Everything else on the list is yours to fix.
+
+What to fix first in a restaurant listing:
+
+Item | Good | Costly mistake
+
+Hours | Exact, with festival days and the afternoon break | Showing open on a closed Monday
+
+Category | "Maharashtrian restaurant" | "Restaurant" and nothing more
+
+Photos | Ten recent ones: thali, seating, frontage at night | Stock images or a 2019 banner
+
+Menu | Typed text with prices | A photo of a laminated card
+
+Phone | Rings at the counter | The owner's switched-off second SIM
+
+SpressxAI's restaurant guide makes a point we like: wrong opening hours lose more business than bad reviews do. It also reminds owners that travelling families care about parking and washroom photos almost as much as the food.
+
+## Dish searches are where small places win
+
+Nobody can outrank a big chain for "restaurant". But "patodi rassa in Akola", "Jain food near Rajkamal" or "Hyderabadi biryani Nanded late night"? Those are open goals. List your eight signature plates. Give each a line on what is in it, how hot it is, whether it's Jain-friendly, and what it costs. Mention them in the profile, on the menu page and in weekly posts.
+
+For the menu itself, SpressxAI recommends publishing HTML text rather than a scanned PDF, with diet tags, spice level and a "last updated" date. A typed menu can be read by Google and by ChatGPT; a JPEG often can't.
+
+## A four-week routine for a busy owner
+
+Week one. Correct the name so it matches your board, pick the narrowest true category, place the pin on the entrance and not the back lane.
+
+Week two. Ten photographs in daylight, taken by whoever has the best phone. Wipe the lens first.
+
+Week three. Type the menu. Prices included. If delivery prices differ from the table, say so on the page.
+
+Week four. Reply to the last twenty reviews. Thank the kind ones in a sentence. For the rest, name the fix: "We've added a second tandoor for weekends."
+
+After that it's half an hour a week: one new picture, one post, all replies.
+
+## Reviews: the line you must not cross
+
+Offering a free gulab jamun for five stars breaks Google's policy on incentivised reviews, and a listing can be restricted for it. Put a small card in the bill folder instead, and train one server to say, "If you liked it, a line on Google helps us." Said warmly at the right table, it works.
+
+## Beyond the map
+
+Office lunches, party orders and tiffin plans are searched on ordinary Google, not Maps. They bring larger bills and repeat custom. A simple page for each, with minimum quantity, notice needed and delivery radius, can be ranking while you're chopping onions.
+
+## Frequently asked questions
+
+Q: Is a website necessary if I'm on Zomato?
+A: For a small eatery the Google profile matters more. A one-page site with your menu in text is still useful, since it is the only place where nobody else's restaurant is advertised beside yours.
+
+Q: Someone left a fake one-star review. What now?
+A: Report it through your profile, reply calmly once for other readers, and keep collecting honest ones. Deletion isn't guaranteed, so dilution is your real defence.
+
+Q: Can we ask diners to mention a dish by name?
+A: You may ask what they enjoyed. Don't hand out a script or a free dessert in return for it.
+
+Sources:
+- Google Business Profile Help: Improve your local ranking: https://support.google.com/business/answer/7091?hl=en
+- SpressxAI: How to rank a restaurant higher on Google Maps: https://spressxai.com/blog/kolaghat-hilsa-restaurants-google-maps-reviews-guide
+- SpressxAI: Make your restaurant menu readable by AI assistants: https://spressxai.com/blog/how-to-make-restaurant-menu-readable-ai-assistants
+- Google Maps policy: Incentivised or biased reviews: https://support.google.com/contributionpolicy/answer/16597558?hl=en-GB
+
+---
+
+# Best SEO for wedding photographers
+
+URL: https://propelxai.com/industries/seo-for-wedding-photographers/
+Summary: SEO for wedding photographers and studios: venue pages, Search Console keywords, image SEO and a plan that starts well before the muhurat season.
+
+Your Instagram is gorgeous and it vanishes in a day. A couple planning for next February is on Google right now, typing the name of their lawn and the word photographer. Those searches are small in number, close to a decision, and easy to answer if you have actually worked there.
+
+## Every wedding you've shot is an unwritten page
+
+Consider what one album already contains: a venue, a town, a season, a community's rituals, a lighting problem you solved. Written up in three hundred words with good pictures, that is a page no rival can copy, because they weren't there.
+
+Title: A January Maharashtrian wedding at [venue], Amravati
+Opening line: The mandap faces west here, so the pheras at 5:15 were lit straight into the lens.
+Then: where the bridal room is, how the lawn looks after dark, what we'd do differently.
+A couple who has booked that venue reads the first line and knows you understand their day.
+
+## Let Search Console pick the next topic
+
+You don't have to guess. SpressxAI's walkthrough for photographers shows the method using Google's free tool, and it boils down to this:
+
+- Verify your site early, since nothing is recorded before that.
+
+- Stretch the date range to sixteen months so you catch two seasons.
+
+- Sort queries into groups: venue, style, ceremony, pre-wedding, town, price.
+
+- Look for average positions between 8 and 20. You are nearly on page one; a better page can push you over.
+
+- Where you already sit in the top five but few people click, rewrite the title.
+
+Reading your own numbers:
+
+What you see | What it means | What to do
+
+Many impressions, position 14 | Google thinks you're relevant, not best | Expand that page with details only you have
+
+Position 3, hardly any clicks | Title is dull or vague | Add the venue and the city
+
+A venue you've never written about | Free topic | Write it this week
+
+Only your studio name | Nobody finds you by need | Begin with venue pages
+
+## Make the images do some work
+
+Rename files before uploading; "DSC_8841" tells a search engine nothing, whereas "haldi-ceremony-lawn-akola" does. Write alt text as though describing the picture to your grandmother over the phone. Export in WebP, and set sizes so the page doesn't jump about while loading.
+
+## The booking calendar runs ahead of the season
+
+Couples book well in advance of the muhurat dates. So winter weddings should be researched, written and live by the end of the monsoon. Edit the album, then write the page in the same sitting while you remember the light. Leave it until March and it won't happen.
+
+## Pre-wedding shoots deserve their own cluster
+
+Locations drive this one: Chikhaldara mist, Lonar crater, Katepurna, an old wada. One page per place, noting permissions, best month, travel time and a changing spot. These rank with modest effort, get shared between friends, and lead naturally to the bigger enquiry.
+
+## What we'd handle and what you must
+
+We do the structure, speed, titles, local listings and the monthly query review. You supply the stories. No agency can invent how the light fell at 5:15, and if one offers to, walk away.
+
+## Frequently asked questions
+
+Q: How many photos should a wedding page carry?
+A: Twenty to thirty of your strongest, compressed properly. A page with four hundred images loads slowly and buries the good ones.
+
+Q: Do I need the couple's permission?
+A: Yes, in writing, and separately from the shoot contract. Ask again before using a family member's close-up. A refusal costs one page; a complaint costs far more.
+
+Q: Should I publish my packages?
+A: A starting figure helps. It filters out people who can't afford you and reassures those who assumed you'd be dearer.
+
+Sources:
+- SpressxAI: Wedding photography keywords from Search Console: https://spressxai.com/blog/how-to-find-keywords-google-search-console-wedding-photographer
+
+---
+
+# Best SEO for saree shops and clothing stores
+
+URL: https://propelxai.com/industries/seo-for-clothing-stores/
+Summary: SEO for saree shops, boutiques and clothing stores: product titles buyers search, free Google listings, sold-out pages and local footfall for festival season.
+
+Clothing has an odd search problem. A single Paithani exists once, gets sold on Thursday, and its page dies with it. Meanwhile a customer types a colour, a border and an occasion, never your product code. Good fashion SEO is built around both of those facts.
+
+## Name things the way buyers ask for them
+
+"Design 4471 Pink" is a warehouse label. A buyer wants weave, fabric, region, colour, border and occasion. SpressxAI's saree store guide suggests leading with the most distinctive words and staying below about seventy characters.
+
+Product titles, before and after:
+
+Before | After
+
+Design 4471 Pink | Rani Pink Yeola Paithani Silk Saree, Peacock Pallu
+
+Cotton Saree New | Handloom Khadi Cotton Saree, Indigo, Office Wear
+
+Kids Dress 24 | Boys' Dhoti Kurta Set in Raw Silk, 4 to 5 Years
+
+Bridal Lehenga Red | Maroon Velvet Bridal Lehenga with Zardozi Border
+
+## Six photographs, always the same six
+
+Full drape, pallu, border close up, texture, blouse piece, and folded. That set, again from SpressxAI, answers most of the questions that otherwise reach your WhatsApp. Shoot by a window in the morning. State the true colour in words as well, since every phone screen lies a little.
+
+## When the only piece is sold
+
+Deleting the page throws away whatever ranking it had earned. Leave it up, mark it sold, and show four similar items beneath. For designs in several shades, keep one page with a colour picker instead of six almost identical ones. Search engines struggle to choose between twins.
+
+## Google's free shelf
+
+Most shop owners think Google Shopping is only paid adverts. It isn't. Through a Merchant Center account, products can show up at no cost in Search, Maps, Images, Lens, YouTube and Gemini. You supply title, photo, price, stock status and a returns policy; clothing also needs colour, size, age group and gender. Display isn't guaranteed, but not applying guarantees the opposite.
+
+## The festival ladder
+
+Clothing demand climbs in steps, and each step has its own vocabulary.
+
+- Gudi Padwa and Akshaya Tritiya: nauvari, traditional, gold zari.
+
+- School reopening in June: uniforms by school name.
+
+- Ganpati and Navratri: nine colours, matching family sets, chaniya choli.
+
+- Diwali: gifting, bulk orders for staff, kurta sets.
+
+- Wedding months: bridal shalu, pheta on rent, trousseau.
+
+Category pages for these should stay live all year with their address unchanged. Refresh the stock and the opening paragraph; don't rebuild from nothing each October.
+
+## From search to the shop door
+
+For an apparel shop on Gandhi Chowk, footfall still pays the rent. So each category page ends with practical things: trial rooms, blouse stitching time, alteration charges, whether you'll hold a piece until evening, and where to park a scooter. Add a WhatsApp button that opens with the product name already typed.
+
+## Is online selling right for you?
+
+Shipping one-off sarees means returns, colour disputes and packing at midnight. Some owners love it. Others do better using the website as a window and closing the sale in person. We'll ask which life you want before recommending a website build.
+
+## Frequently asked questions
+
+Q: I sell only from the shop. Is any of this for me?
+A: The local half is. Keep the Google profile stocked with recent arrivals, and create pages for your main categories such as bridal sarees or school uniforms, even with no online checkout.
+
+Q: Can I copy descriptions from my Surat supplier?
+A: Please don't. Dozens of shops paste the same paragraph, so yours has no reason to appear. Three sentences written while holding the fabric are better.
+
+Q: Do reels help with Google?
+A: Indirectly. They create demand for your name. The sale is easier when that person then searches and lands on your own page.
+
+Sources:
+- SpressxAI: Optimise product pages for an online saree store: https://spressxai.com/blog/how-to-optimise-product-pages-online-saree-store
+- Google Merchant Center Help: Free listings for products: https://support.google.com/merchants/answer/13889434?hl=en
+
+---
+
+# Best AEO for schools and colleges
+
+URL: https://propelxai.com/industries/aeo-for-schools/
+Summary: AEO for schools and colleges: correct wrong fees and dates in ChatGPT and Google AI answers, publish board disclosures as text and track what parents are told.
+
+A father asks ChatGPT which CBSE schools near his new posting have a hostel, and what they charge. He gets a confident paragraph in five seconds. If the fee in it is three years old, you'll never know why he didn't visit. AEO for schools is mainly the work of getting that paragraph right.
+
+## An hour of detective work
+
+Before changing anything, find out what's being said. SpressxAI's school guide suggests fresh chats on ChatGPT, Gemini, Copilot, Perplexity and Google's AI results, asking what parents would ask, in every language they'd use. We keep a sheet like this:
+
+A log of AI answers about one imaginary school:
+
+Question | Assistant said | Truth | Likely origin
+
+"Fees for Class 1?" | ₹28,000 | ₹36,500 | A 2023 fee PDF still on the server
+
+"Is there a school bus from Kaulkhed?" | "Not mentioned" | Yes, two routes | Written nowhere
+
+"CBSE or State Board?" | State Board | CBSE since 2021 | An old directory entry
+
+"Last date for admission?" | "Contact the school" | 31 March | Posted only as an image
+
+Look at the final column. Every wrong answer has an address. Stale PDFs, forgotten directories, a second Google profile that some former clerk opened. Repair those and the replies tend to change within days or weeks, as assistants that search the web re-read the sources.
+
+## Your board already asks for half of this
+
+CBSE schools must keep a public disclosure section with fees, calendar, three years of board results, staff strength, infrastructure and safety certificates. Most fulfil it by uploading scans. The compliance officer is satisfied and no machine can read a word.
+
+Type the same information as ordinary text on the page and keep the scans as attachments below. That is one afternoon's typing, and it turns a compliance chore into your strongest AI-search asset.
+
+## Four pages that carry the load
+
+- Admissions for this session. Age criteria class by class, papers needed, steps, dates, and the day it was last updated.
+
+- Fees. What each class pays, what it covers, the instalments. If the trust won't publish exact figures, give a range with a date on it.
+
+- Facts about the school. Board, affiliation number, founding year, classes, medium, strength, address. A plain block with no poetry.
+
+- Getting here. Bus stops with timings, gate for parents, visiting hours.
+
+When the session changes, edit those same pages. Opening a fresh "Admissions 2027" address each year is how schools end up with five contradicting versions.
+
+## Search results and AI answers share a kitchen
+
+There is no secret file that makes Google's AI favour you. Google's own guide says its AI features depend on the usual ranking systems, and that special markup isn't needed. So we don't sell mysteries. Clear headings, readable facts, one true version of everything, and a Google profile that agrees with your site.
+
+## When a real complaint shows up in an answer
+
+Sometimes the assistant repeats an unhappy review or a news item. Don't try to bury it. Publish what the school did about it, factually, on a dated page. An assistant that finds both sides usually reports both, and so do sensible parents.
+
+## How often to look
+
+Weekly from January to April, monthly for the rest of the year. Ten questions, ten minutes. We provide the sheet and do the first two rounds alongside your office.
+
+## Frequently asked questions
+
+Q: Can we ask OpenAI or Google to correct an answer?
+A: You can send feedback, though it's slow and uncertain. Fixing the page or directory the answer came from is far more dependable.
+
+Q: Our site has a chairman's message and a gallery. Isn't that enough?
+A: Those are for current families. An assistant needs facts it can lift: classes offered, age rules, fees, medium, timings, transport.
+
+Q: Who should own this inside the school?
+A: One person in the front office with a monthly reminder. It is a clerical habit more than a technical skill once the pages exist.
+
+Sources:
+- SpressxAI: Correct what AI assistants say about your school: https://spressxai.com/blog/how-to-correct-what-ai-assistants-say-about-your-school
+- Careers360: CBSE website disclosure rules for schools: https://news.careers360.com/cbse-schools-class-10-12-results-fees-student-teacher-details-online-by-february-15-2026-affiliation-rules-public-disclosures
+- Google Search Central: Optimising for generative AI features: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+---
+
+# Best AEO for manufacturers and exporters
+
+URL: https://propelxai.com/industries/aeo-for-manufacturers/
+Summary: AEO for manufacturers and MIDC units: capability pages buyers and AI assistants can read, consistent directory data and a monthly test of supplier questions.
+
+A purchase officer in Pune no longer opens twenty IndiaMART tabs. She asks an assistant for "dal mill machinery makers in Vidarbha who export", and rings the three it names. Plenty of solid factories in MIDC areas are absent from that list because their website says only "quality is our motto".
+
+## What a buyer's question looks like now
+
+Search used to be two words: "oil expeller manufacturer". Conversations with an assistant run longer and carry conditions. "Who makes stainless steel hoppers under 500 kg near Akola, gives a mill test certificate and can deliver in three weeks?" An assistant can only match you to conditions you've written down.
+
+## Build one capability page per product family
+
+SpressxAI's piece on Howrah manufacturers argues for plain web text over PDFs and pictures, and for opening each page with a sentence that could stand alone. Here is the skeleton we use.
+
+Opening sentence: [Company] in Akola MIDC Phase [number] makes screw conveyors in mild and stainless steel, 2 to 18 metres long, for dal, oil and feed mills.
+
+Facts a capability page should state:
+
+Fact | Weak version | Version a machine can use
+
+Size range | "All sizes available" | 2 to 18 m, trough 150 to 600 mm
+
+Material | "Best quality steel" | MS IS 2062, SS 304, SS 316
+
+Minimum order | "Contact us" | 1 unit; spares from ₹5,000
+
+Lead time | "Timely delivery" | 18 to 25 working days
+
+Testing | "Fully tested" | No-load run video, material certificate
+
+Dispatch | "PAN India" | Ex-works Akola; road to Nagpur in a day
+
+The figures shown are samples. Prices swing with steel, so weights, minimums and timelines are safer to publish than a rate that's wrong by Friday.
+
+## Say the same thing everywhere
+
+Assistants weigh up several sources. If IndiaMART calls you a trader, your website a manufacturer and the GST listing something else, the safest thing for the software is to leave you out. We line up company name, address, phone and product categories across your site, Google profile, IndiaMART, TradeIndia, ExportersIndia and whichever export council you belong to.
+
+## Then get someone else to mention you
+
+What others publish about you counts for more than what you publish yourself. Industrial firms have better options than they realise:
+
+- The machinery supplier whose equipment you run may list reference sites.
+
+- Trade fair organisers keep exhibitor pages online for years.
+
+- Your district industries association may have a member directory with a link.
+
+- An engineering college that sends students on factory visits will often write it up.
+
+- A client's vendor page, if they permit it.
+
+One warning. Paying for bulk "mentions" is wasted money: Google states that chasing inauthentic mentions doesn't help.
+
+## A monthly scoreboard
+
+Write fifteen questions the way your three best customers would phrase them. Run them on ChatGPT, Gemini, Perplexity and Copilot on the first Monday of each month. Record who's named, what was said about you, and which web page was cited. Edits to your own site may show up within weeks. Reputation across many sources builds over months, so judge the trend line and not a single run.
+
+## Before we start, one uncomfortable question
+
+Does anyone at your office reply to web enquiries the same day? If the answer is no, sort that out first. Being named by an assistant and then ignoring the email is worse than never being named at all.
+
+## Frequently asked questions
+
+Q: Can we pay to be added to ChatGPT's supplier list?
+A: There's no list and no form. It names firms it can find and understand on the open web, which is why the public facts about your unit matter.
+
+Q: Won't publishing capacity help my competitors?
+A: They mostly know already. If a figure is sensitive, give a band, such as "8 to 12 tonnes a day". Buyers need the order of magnitude, not the secret.
+
+Q: We don't export yet. Should we mention it?
+A: Say so truthfully, along with what you'd need to begin. "Not exporting at present; packing for sea freight available" is useful to a merchant exporter.
+
+Sources:
+- SpressxAI: Get your factory listed on ChatGPT as a supplier: https://spressxai.com/blog/howrah-manufacturers-chatgpt-supplier-shortlists
+- Google Search Central: Optimising for generative AI features: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+---
+
+# Best AEO for jewellers and gold showrooms
+
+URL: https://propelxai.com/industries/aeo-for-jewellers/
+Summary: AEO for jewellery showrooms: explain HUID, making charges and exchange in text so AI assistants describe your shop accurately and buyers arrive informed.
+
+Buying gold is an act of trust between families and a counter they've known for years. The new generation still trusts the counter, but checks with a phone first: is this hallmark real, are the making charges fair, will they take it back? The jeweller whose website answers is the one the assistant quotes.
+
+## The hallmark question, answered properly
+
+Many buyers have heard of HUID and few can explain it. Put a page on your site that does, using the official position:
+
+- HUID is a six-character alphanumeric code marked on each hallmarked piece, introduced in July 2021.
+
+- Selling hallmarked gold without one has been barred since 31 March 2023.
+
+- Older four-mark jewellery that families already own stays valid.
+
+- Anyone can type the code into the BIS CARE app to see the jeweller, purity and testing centre.
+
+Then add the part that shows confidence. If a hallmarked item turns out less pure than marked, the buyer is owed twice the shortfall in value plus the testing fee. A shop that volunteers this has nothing to hide. And invite customers to verify a piece on their own phone while standing at your counter.
+
+A page for every doubt:
+
+What people ask an assistant | What your page should state
+
+"How are making charges worked out?" | Per gram or percentage, the usual band by type of work, an example bill
+
+"Can I exchange old gold bought elsewhere?" | Yes or no, how it's tested, what is deducted
+
+"Is 22K better than 18K for diamonds?" | An honest comparison with when you'd advise each
+
+"Do they have a monthly scheme?" | Duration, bonus, refund terms, who runs it
+
+"Will they repair a broken chain?" | Typical time and starting charge
+
+## Show one bill, line by line
+
+Nothing builds belief like arithmetic. SpressxAI's showroom template sets out the order: day's rate multiplied by net gold weight, then making charge, stone value and GST where it applies. Publish a sample invoice using that sequence and mark it as an example. Assistants are good at repeating a worked calculation, and they will credit the page it came from more readily than a slogan.
+
+## Be careful what you promise in writing
+
+The page isn't the place to guess resale values, call gold a sure investment or judge purity from a photograph. Leave those out, and your staff should avoid them in chat as well. Discounts belong on the page only while they're running. An answer engine that finds last Dhanteras's offer will happily announce it in June.
+
+## Marathi matters here
+
+A grandmother choosing a thushi won't search in English. Write the traditional category pages in Marathi first, with the ornament's name in both scripts. Google's AI Mode has worked in Marathi since October 2025, so there is now an answer engine reading those pages in the language they were written in.
+
+## Proof from outside the shop
+
+Assistants look for agreement. Your listing on Maps, the local jewellers' association, wedding directories and a newspaper feature on your fiftieth year should all give one name, one address and one phone number. Families often trade under a surname at the counter and a company name on the invoice; choose which one the public sees and use it throughout.
+
+## Measured in walk-ins, not clicks
+
+Ask each new customer what they had already read before coming. If people begin arriving with the HUID page open or say "your site said making is 12 to 18 per cent", the work is paying. That sentence at the counter is worth more than a graph.
+
+## Frequently asked questions
+
+Q: Should the daily gold rate be on our website?
+A: Only if somebody updates it every morning without fail. A stale rate damages trust more than none. Showing the date and hour beside it is essential.
+
+Q: We are a third-generation family shop. Does that help with AI?
+A: Yes, when it's written as fact: founding year, address history, the names of the family members who run it. "Trusted since generations" tells a machine nothing.
+
+Q: Which pieces deserve their own page?
+A: Categories people search by name, such as thushi, kolhapuri saaj, tanmani and mangalsutra designs, plus coins. Individual pieces change too fast.
+
+Sources:
+- Department of Consumer Affairs: HUID rule for gold jewellery: https://consumeraffairs.nic.in/sites/default/files/PIB1904262.pdf
+- Bureau of Indian Standards: Hallmarking consumer protection: https://www.bis.gov.in/hallmarking-overview/consumer-protection/
+- SpressxAI: Knowledge base for a jewellery showroom's AI consultant: https://spressxai.com/blog/how-to-write-knowledge-base-live-ai-consultant-jewellery-showroom
+- Google India blog: New languages in AI Mode (October 2025): https://blog.google/intl/en-in/products/supercharging-search-for-india-new-languages-in-ai-mode-search-live-debuts/
+
+---
+
+# Best AEO for architects and interior designers
+
+URL: https://propelxai.com/industries/aeo-for-architects/
+Summary: AEO for architects and interior designers: project pages with real facts, publication mentions AI assistants cite, and promotion that respects professional rules.
+
+Design websites are often beautiful and mute. Forty photographs, a project name, the year, and not one sentence. A person feels something looking at them. An AI assistant sees almost nothing, so it recommends the studio down the road that bothered to write three paragraphs.
+
+## Write the project as if the client were a stranger
+
+Every project page should answer who it was for, what was awkward about the plot, and what you did about it. SpressxAI's article for architects lists the facts to include. We turn them into two parts: a fact block and a short story.
+
+Residence, Khadki area, Akola. 2,150 sq ft on a 30 by 50 ft west-facing plot. Completed 2025. Brief: a cool house for parents in their seventies.
+The problem: afternoon sun across the full frontage.
+The answer: staircase and store placed along the west wall, 14-inch cavity walls, a shaded court to the north. Bedrooms on the ground floor with no level changes.
+(The project above is invented to show the format.) When somebody asks an assistant who designs cool homes for elderly parents in Vidarbha, there's finally something to match.
+
+## Two professions, two rulebooks
+
+What to watch in promotion:
+
+| Architects | Interior designers
+
+Regulated by | Council of Architecture | No single statutory council
+
+Self-promotion | Restricted by conduct rules, so check the current text | General advertising and consumer law
+
+Safe ground | Factual project records, published articles, teaching | The same, plus packages and price bands
+
+Avoid | Claims of being the finest, paid advertorial dressed as news | Fake reviews, borrowed photographs
+
+If you're a registered architect, treat your site as a record rather than an advert. As luck has it, plain record-keeping is precisely what answer engines digest best.
+
+## Find out who the machines are reading
+
+Type ten questions a client might ask, across ChatGPT, Perplexity, Copilot and Gemini. Note each studio named and, more usefully, each website cited. You'll see the same handful repeated: a design magazine, a directory, a city newspaper, a college page. That is your target list.
+
+Approach them one at a time with a single project. A decent press kit has ten to twenty large photographs, drawings, a 300-word description and full credits. Send it to three or four publications whose taste it suits. Mass emailing everything to everyone gets you nowhere.
+
+## Things we'd talk you out of
+
+- Buying a place in a "Top 10 architects" article. Readers and machines are both learning to discount them.
+
+- Publishing your own list with yourself at number one.
+
+- Hiding text behind sliders and animation where a crawler may not find it.
+
+- A home page film that takes eleven seconds to load on a site visit in Washim.
+
+## Make your process quotable
+
+Clients ask assistants about you less often than about the process. "How much does an architect charge for a 1,500 sq ft house?" "What's the difference between a turnkey contractor and an interior designer?" "How long before municipal sanction?" Answer six of these from experience, with ranges and local detail. Such pages bring people who are still deciding, well before a rival has met them.
+
+## Checking progress each quarter
+
+Repeat the ten questions every three months. Count how often you're named, by which source, and if the facts are right. Verify your site in Bing Webmaster Tools too, since some assistants lean on Bing's index and most studios forget it exists.
+
+## Frequently asked questions
+
+Q: Our clients insist on privacy. What can we publish?
+A: Use the locality rather than the address, leave the family out, and describe the brief in general terms. Get approval for each photograph in writing.
+
+Q: Does Instagram count as a source for AI?
+A: Rarely as strongly as a web page. Treat it as the shop window and put the lasting explanation on your own domain.
+
+Q: Is an award worth entering for this?
+A: A respected one, yes, because the shortlist page stays online and is written by someone else. Skip any award that sends an invoice along with the trophy.
+
+Sources:
+- SpressxAI: How architects get mentioned in sources AI cites: https://spressxai.com/blog/how-to-get-mentioned-in-sources-ai-cites-architecture-firm
+
+---
+
+# Best SEO and AEO for doctors and hospitals
+
+URL: https://propelxai.com/industries/seo-aeo-for-doctors/
+Summary: SEO and AEO for doctors, clinics and hospitals under the NMC's October 2026 advertising guidelines: what you may publish, what to remove and how patients find you.
+
+In October 2026 the rules for medical publicity in India tightened sharply, and a good deal of ordinary clinic marketing is now a risk to the doctor's registration. Search visibility is still possible, and still worthwhile. It just has to be built from information instead of persuasion.
+
+## The rule change in plain words
+
+The NMC's Ethics and Medical Registration Board published guidelines on ethical advertising on 6 October 2026, effective at once. They cover individual doctors and, with some differences, hospitals.
+
+Clinic marketing under the 2026 guidelines:
+
+Common practice | Status now | What to do instead
+
+Patient testimonials, even with consent | Barred as promotion | Link to your public Google listing and leave it there
+
+Before and after photographs | Doctors may not display them | Explain the procedure, suitability and risks
+
+"No. 1" or "best" doctor claims | Only if objectively verifiable | Degree, registration number, years in practice
+
+Paid ranking on doctor platforms | Platforms may not offer it | A complete, free profile
+
+Reels made with AI for promotion | Prohibited | Education; permitted AI content must carry a label
+
+Bought likes, followers or reviews | Prohibited | Nothing. Stop.
+
+Consequences climb from a warning to suspension, and for repeated breaches, removal from the register for one to three years. This table is our reading of a press report, not legal advice; read the notice itself before acting.
+
+If you've come across guides, some written before October, that recommend before-and-after galleries with consent, set them aside. The newer rule overrides them.
+
+## So what does good search work look like?
+
+A doctor page that is really a record. Name, qualification, council registration, speciality, languages spoken, OPD days, how to book. The guidelines treat a factual directory as patient information. SpressxAI calls the name, degree and registration number a clinic's strongest trust signal, and we'd put them on every page.
+
+Condition pages, not boast pages. "Knee pain when climbing stairs: when to see someone" is useful at eleven at night. It should cover what's normal, what isn't, which tests are typical, and when to go to casualty without waiting.
+
+A visible reviewer and date. Google holds health topics to a tougher standard, and gives extra weight to expertise and trust on them. "Reviewed by Dr [name], MD, 12 December 2026" beats an anonymous article ten times longer.
+
+## Where AI answers come in
+
+Patients describe symptoms to ChatGPT before they tell their family. An assistant looks for calm, attributable facts. Three habits help:
+
+- Put a two-sentence answer beneath every heading, then the detail.
+
+- State what you don't treat, and where you'd refer someone.
+
+- Keep clinic hours and addresses the same in every listing, because a machine that finds two OPD timings may give neither.
+
+Google adds that you need no special schema or llms.txt file to appear in its AI results, whatever a salesman may tell you.
+
+## Local realities
+
+Patients come to Akola from Washim, Buldhana and Hingoli districts. They search the ailment along with the bigger town. So a page needs travel facts: distance from the bus stand, whether the first visit and the tests can be finished in one day, and if a relative can stay. These lines rarely appear on hospital sites. They decide who gets the call.
+
+## Fertility and other sensitive specialities
+
+Some fields carry further laws. IVF centres, for example, work under the ART Act, and SpressxAI's fertility guide advises that any success rate should carry the age group, dates, cycle count and data source, or be dropped. Given the October guidelines, dropping it is the safer choice.
+
+## Our order of work
+
+Take down what's risky. Correct the listings. Publish doctor records. Then write five condition pages, reviewed by you. The first two steps can be done in days, and they matter even if you never hire us for the rest.
+
+## Frequently asked questions
+
+Q: My old agency posted patient videos. Am I responsible?
+A: Under the 2026 guidelines, using an agency, influencer or platform doesn't by itself free the doctor or hospital from blame. Remove first, then ask your association or lawyer about anything serious.
+
+Q: May a hospital do things that an individual doctor can't?
+A: To a degree. Hospitals may publish facts such as departments, facilities, accreditation and charges, and a directory of doctors. Endorsements and outcome boasts are off limits for both.
+
+Q: Will you write our medical content?
+A: We draft the structure and plain-language questions. Clinical statements come from, and are signed off by, your own specialist with their name on the page.
+
+Sources:
+- Medical Dialogues: NMC ethical advertising guidelines (October 2026): https://medicaldialogues.in/health-news/nmc/nmc-issues-ethical-advertising-public-communication-guidelines-for-doctors-hospitals-details-180731
+- SpressxAI: SEO and AEO for skin and hair clinics: https://spressxai.com/blog/skin-hair-clinic-seo-aeo-before-after-rules
+- Google Search Central: Helpful, reliable, people-first content: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+- Google Search Central: Optimising for generative AI features: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- SpressxAI: IVF clinic marketing in India: https://spressxai.com/blog/ivf-clinic-seo-aeo-ymyl-guide
+
+---
+
+# Best SEO and AEO for builders and property developers
+
+URL: https://propelxai.com/industries/seo-aeo-for-builders/
+Summary: SEO and AEO for builders and developers: MahaRERA-ready project pages, locality guides, NRI buyers and steadier enquiries without paying for every portal lead.
+
+Your project launches with a hoarding, a brochure PDF and a portal package. Six months later the hoarding is faded, the PDF is unreadable to search engines, and the portal wants renewal. A proper project page costs less than any of those and keeps working until the last flat is sold.
+
+## The brochure is the problem
+
+A designer's PDF hides everything a buyer searches for: configuration, carpet area, possession, distance to school. SpressxAI's guide for developers says it directly, that search engines and AI assistants read text far more reliably than images or PDF files. So we unpack the brochure into a page.
+
+Project page checklist for a Maharashtra developer:
+
+Block | Must include | Why it's there
+
+Top of page | MahaRERA number, QR code, authority website | Legal display and instant trust
+
+Homes | Carpet area for every type, beside any saleable figure | The Act works on carpet area
+
+Money | Price band and what it leaves out: GST, registration, parking, club | Stops arguments at booking
+
+Time | Possession date, word for word as filed | Contradictions scare buyers and AI alike
+
+Place | Minutes to school, hospital, highway, market | Answers locality searches
+
+Progress | Dated site photo each month | Shows cement, not renders
+
+The first row isn't decoration. MahaRERA expects those three details in the top right of advertisements, at least as large as the contact details, and says so for social media and messaging too.
+
+## Three audiences, three different searches
+
+The family upgrading within town types a locality: "3 BHK flats in Gorakshan Road". Give each area you build in a guide covering water supply, tuition classes, evening traffic. Write it honestly, including the drawback. They live here; they know.
+
+The son working in Pune or Dubai is buying for his parents. He needs a page about paying from abroad, power of attorney, video walk-throughs and who will check the site for him.
+
+The investor asks an AI assistant to compare. "Which new projects in Amravati have possession in 2027?" That reply is stitched from whatever text exists. If your date reads one way on the portal and another on your site, expect to be skipped or described as uncertain.
+
+## Why SEO and AEO are one job here
+
+A buyer moves back and forth: Maps on Monday, an assistant on Tuesday, your site on the weekend. The facts have to agree at each stop. We keep a master sheet of numbers for every project, and update the website, Google profile and portals from it on the same day. It is dull work, and most of the benefit comes from it.
+
+## How long, realistically
+
+SpressxAI's article puts specific project and locality pages at two to three months before they start to rank. So if bookings open at Gudi Padwa, December is the time to begin. Broad terms such as "flats in Amravati" are crowded with portals and take much longer; we wouldn't stake your launch on them.
+
+## Things a responsible page never says
+
+- "Metro coming soon", when nobody has sanctioned one.
+
+- "Prices rising next week."
+
+- "Guaranteed returns of 12%."
+
+- "Only two left", if there are nine.
+
+Buyers can claim compensation over misleading property advertising, a point made in SpressxAI's article on site visits with reference to Section 12. Restraint is cheaper.
+
+## Portals: keep, cut or swap?
+
+Don't cancel anything in month one. Note the source of each booking for two quarters, including walk-ins who saw a portal first. Then trim the package that sells the fewest homes and move that money into content you own. Some developers find the portal still earns its keep, and that is a perfectly good result.
+
+## Frequently asked questions
+
+Q: Can we put up a page before RERA registration?
+A: Not to advertise a project that needs registering; Section 3 of the Act bars that. You may publish general content on the locality or your completed work meanwhile.
+
+Q: What becomes of a page once the project sells out?
+A: Mark it completed, add handover photographs and link to your current project. It turns into evidence that you finish what you start.
+
+Q: Should each wing or phase have a separate page?
+A: If it holds its own registration, yes. Otherwise keep the wings together, so buyers and Google see one clear page.
+
+Sources:
+- SpressxAI: SEO and AEO for property developers: https://spressxai.com/blog/real-estate-developer-seo-aeo-rera-project-pages
+- Free Press Journal: MahaRERA display rules for property ads (April 2025): https://www.freepressjournal.in/mumbai/maharera-mandates-prominent-display-of-regulatory-details-in-real-estate-ads
+- SpressxAI: How to reduce site visit no-shows: https://spressxai.com/blog/site-visit-no-shows-real-estate-developers-live-ai-sales-agent
 
 ---
 
@@ -5143,3 +6824,1596 @@ A: Yes. Start logging enquiries by hand, or with a simple sheet, for two weeks b
 
 Q: Should the agency report these numbers?
 A: Yes. A good automation partner reports against the baseline you agreed at the start, not just on how many messages were sent.
+
+---
+
+# Best way to stop missing business calls: count, cost, then fix
+
+URL: https://propelxai.com/blog/stop-missing-business-calls/
+Summary: A one-week method to count missed business calls, put a rupee cost on them and choose between a second phone, a callback rule, WhatsApp or an AI voice agent.
+
+Every shop owner knows calls get missed. Hardly any know how many, at what hour, or what each one was worth. This guide gives you a paper diary, one formula and an order in which to try the fixes, beginning with those that cost nothing.
+
+Key takeaways:
+- Log missed calls for one ordinary week before you buy anything. The hour matters as much as the total.
+- Monthly loss = missed calls × share that would have bought × average sale.
+- Try the free fixes first: a forwarding rule, a second handset and an automatic text.
+- An AI voice agent suits many short, similar calls. It is a poor choice for a few long, delicate ones.
+
+## The diary: seven days, five columns
+
+Open your phone's call log each evening and copy the red entries onto paper. Don't rely on memory, which rounds down.
+
+One page from a fictional tile showroom:
+
+Time | New or known number | Rang back? | Reached them? | Result
+
+9:12 am | New | 9:50 | Yes | Already bought elsewhere
+
+1:40 pm | Known, contractor | 2:05 | Yes | Order placed
+
+7:55 pm | New | Next day | No | Lost
+
+8:20 pm | New | Next day | Yes | "Not needed now"
+
+By Sunday a pattern appears. SpressxAI's missed call guide finds the clusters usually fall around opening, lunch, the evening rush and just after closing. Yours may differ, which is precisely why you count.
+
+## Putting a rupee figure on silence
+
+Multiply three numbers: how many you missed in a month, the share who might have bought, and what a typical sale brings in.
+
+Suppose a physiotherapy clinic misses 90 calls. One caller in six would have booked, and a course of sessions averages ₹2,400. That's 15 patients and ₹36,000 a month. Suppose instead a photocopy shop misses 90 calls, one in six matters, and the average job is ₹60. That is ₹900. Same phone problem, completely different answer. The clinic should act this week. The photocopy shop should carry on making copies.
+
+Be mean with the middle number. If you're not sure, halve it.
+
+## Five fixes, cheapest first
+
+### Forward the call to a human who can pick up
+
+Your mobile operator lets you pass calls on only when you're busy, out of reach or not answering. It needs a dial code and one reliable colleague. Check whether forwarded minutes are charged.
+
+### Put a second phone where the noise is
+
+If lunch is the hole, one more handset at the counter from one to three may cover it. No subscription can beat that.
+
+### Send an instant text
+
+When a call is missed, a WhatsApp goes out: your hours, a price list or booking link, and "Tell us what you need and we'll reply before 6." It won't save everybody, but it stops some people from dialling the next shop.
+
+### Hire for the peak, not the day
+
+A student from five to nine in the evening costs less than a full-time receptionist and covers the busiest stretch.
+
+### Let an AI voice agent take the overflow
+
+It speaks, answers set questions, books slots and passes on anything odd. For scale, SpressxAI lists its own starter plan at ₹35,000 a month for 2,000 minutes, with line charges separate. Against the clinic's ₹36,000 loss, that would be roughly break-even, so a smaller build or a cheaper fix should come first. Against a loss of two lakh, it's an easy decision.
+
+## Which fix suits which pattern
+
+Match the remedy to the hour:
+
+Your diary shows | Try first | If that isn't enough
+
+Gaps at lunch only | Second handset | Part-time cover
+
+Gaps after 8 pm | Automatic text with a booking link | Voice agent, nights only
+
+Gaps all day, short questions | Better details on your Google profile | Voice agent for overflow
+
+Gaps all day, long discussions | Another trained person | Call-back slots people can book
+
+The third row surprises owners. If half your callers ask for timings and directions, a complete Google listing removes those calls altogether. Fewer calls is also a fix.
+
+## Check that it worked
+
+Repeat the same diary four weeks later, over the same weekdays. Compare missed calls, callbacks that connected, and bookings. If the count dropped but sales didn't move, the lost callers weren't buyers, and you can stop spending.
+
+If you want something like this set up for you, from the forwarding rule to a full voice agent, visit PropelxAI.com and tell us what your diary showed.
+
+## Frequently asked questions
+
+Q: Is a callback within an hour good enough?
+A: Sometimes. For planned work like a kitchen quotation, yes. For a tooth, a tyre or a table for four, the caller has usually rung the next number already.
+
+Q: Should I put my personal mobile on the signboard?
+A: Better not. Calls then follow you to weddings and hospitals, and staff can't see what was missed. A separate business number fixes both.
+
+Sources:
+- SpressxAI: How to stop missing business calls: https://spressxai.com/blog/missed-calls-medinipur-bengali-voice-agent
+
+---
+
+# Best way to automate payment reminders in India without losing customers
+
+URL: https://propelxai.com/blog/automate-payment-reminders-india/
+Summary: Set up polite automatic payment reminders on WhatsApp with UPI links: timing, wording, when to stop, and what the MSME 45-day rule means for your invoices.
+
+Asking for money you're owed feels ruder than it is, so most of us postpone it. Then the bill turns sixty days old and the conversation gets harder. A polite system that writes on the right day, every time, takes the embarrassment out of it for both sides.
+
+Key takeaways:
+- Start before the due date. A reminder that arrives early reads as service, not suspicion.
+- Four touches are enough: 3 days before, on the day, 3 days after, 7 days after. Then a person takes over.
+- Stop at once when payment lands, and say thank you.
+- Registered micro and small suppliers may have legal protection after 15 or 45 days. Know if you qualify.
+
+## First, clean the list
+
+Automation applied to a messy ledger insults good customers. Before sending anything, sort every open invoice into one of four groups.
+
+- Not due yet. Goes on the schedule.
+
+- Overdue, no dispute. Goes on the schedule, at the later steps.
+
+- Disputed. Short supply, wrong rate, damaged goods. A person settles these first.
+
+- Hardship. You know who they are. Ring them.
+
+Only the first two belong with software.
+
+## The four-touch schedule
+
+The spacing follows SpressxAI's suggested reminder sequence; the wording is ours. Change it until it sounds like you.
+
+Three days before: Namaste Sanjay ji, invoice 218 for ₹14,600 falls due on Friday. Payment link below whenever convenient. Thank you.
+Due day: Sanjay ji, a small note that invoice 218 is due today. Already paid? Please ignore this.
+Three days after: Invoice 218 is still open at our end. If something is wrong with the bill, reply here and we'll fix it.
+Seven days after: We haven't heard back on invoice 218. Shall Meena from accounts call you today or tomorrow?
+See how the third one offers a way out. Plenty of late payments are silent complaints: a missing carton nobody reported. That sentence finds them.
+
+## The link matters more than the words
+
+Every reminder should carry a payment link with the amount filled in. UPI is how the country pays, with a record 25.47 billion transactions in October 2026 according to the same article. Three precautions:
+
+- Generate links from your own bank or gateway so that your registered business name appears.
+
+- Never request a PIN, OTP or card number. Tell customers that you never will.
+
+- Match the payment to its invoice automatically, so nobody who paid at 4 pm gets a nudge at 6.
+
+That last one is the difference between a helpful system and a humiliating one. Test it with ₹1 payments before launch.
+
+## What it costs to send
+
+Payment notes normally count as utility messages. In India, Meta's rate since October 2026 is ₹0.115 per utility message against ₹0.8631 for marketing, before tax and provider fees. Four reminders cost less than fifty paise. Slip a festival offer into one of them, though, and it may be treated as marketing at over seven times the rate.
+
+## Does the 45-day rule protect you?
+
+If you're registered as a micro or small enterprise, possibly. Under the MSMED Act, as TaxGuru explains, payment is due within 15 days of acceptance when nothing is agreed in writing, and a written term can't stretch past 45. Late buyers owe compound interest at three times the RBI's bank rate. New cases go through the government's ODR portal.
+
+There's a catch for shopkeepers and distributors. The article notes that most advisers don't regard traders as covered by these delayed-payment provisions, so ask your accountant before you quote the law to a customer.
+
+Even where you are covered, treat it as a safety net. Print the due date and your Udyam number on each invoice. Often that's all it takes.
+
+## When should a human step in?
+
+Hand over the moment any of these happen:
+
+Signal | Who calls | Opening line
+
+A dispute or "goods not received" | Dispatch | "Tell me what arrived."
+
+Two promises broken | Owner | "Is everything all right at your end?"
+
+Amount above your comfort limit | Owner | Before the due date, not after
+
+Silence after touch four | Accounts | "Which day suits you?"
+
+## Try it on twenty invoices
+
+Pick twenty that fall due next month. Send reminders to ten; leave ten as they are. Compare the average number of days to payment. A small test in your own ledger is more convincing than anything an agency can tell you, ourselves included.
+
+Want the schedule, links and matching built for you? Visit PropelxAI.com so it can be planned around the way you already bill.
+
+## Frequently asked questions
+
+Q: Is WhatsApp allowed for this?
+A: Yes, if the customer has agreed to receive messages from you. A tick box or a line on the order form is the simplest way to record that.
+
+Q: What about customers who always pay late but always pay?
+A: Put them on a softer track with only the due-day note. Automation should know your regulars the way you do.
+
+Q: Can I mention legal action in a reminder?
+A: Not in an automated one. Meta rejects templates that threaten people, and a threat ends a relationship that a phone call might have saved.
+
+Sources:
+- SpressxAI: UPI payment links in automated reminders: https://spressxai.com/blog/upi-payment-links-automated-reminders-india
+- Business Standard: WhatsApp Business pricing changes in India (October 2026): https://www.business-standard.com/world-news/whatsapp-business-pricing-changes-from-today-what-indian-firms-should-know-126100100165_1.html
+- TaxGuru: MSME 45-day payment rule for suppliers: https://taxguru.in/income-tax/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html
+
+---
+
+# Best way to automate GST invoice data entry: checks, targets and mistakes
+
+URL: https://propelxai.com/blog/automate-gst-invoice-data-entry/
+Summary: How to automate GST invoice data entry safely: one inbox, six validation checks, accuracy targets, the 30-day e-invoice rule and a month of running side by side.
+
+Reading a purchase bill takes a machine two seconds. Knowing if it read the bill correctly is the hard part, and it's where most invoice projects go wrong. This guide spends its time there: on the checks between the scan and your ledger.
+
+Key takeaways:
+- Collect every bill in one place first. Automation can't read what's lying in a glovebox.
+- Six arithmetic and identity checks catch most reading errors without any AI at all.
+- Don't switch off manual entry until accuracy has held for three weeks running.
+- At ₹10 crore turnover and above, e-invoices older than 30 days can't be reported. Alert early.
+
+## What travels through the pipe
+
+Think of five stations. A document arrives, gets identified, is read, is checked, and is then either posted or set aside for someone to look at.
+
+Arrival. Give suppliers a single email address or WhatsApp number. Your own staff photograph paper bills into the same place on the day they come.
+
+Identification. Only tax invoices, credit notes and debit notes go forward. Delivery challans, quotations and that restaurant receipt get filed elsewhere. Skip this and your books will show purchases that never happened.
+
+Reading. The software picks out supplier, GSTIN, invoice number, date, HSN codes, taxable value and tax.
+
+Checking. See below. This station earns the money.
+
+Posting or parking. Clean ones go to a draft entry. Doubtful ones wait in a queue showing the image and the problem side by side.
+
+## Six checks that need no intelligence
+
+Validation rules and what each one catches:
+
+Check | Rule | Typical catch
+
+GSTIN shape | 15 characters, valid state code, PAN in the middle | O read as 0
+
+Tax arithmetic | Value multiplied by rate equals tax | A dropped digit
+
+Tax type | Same state: CGST plus SGST. Other state: IGST | Wrong head claimed
+
+Duplicate | Same supplier, number and amount | Bill emailed and also couriered
+
+Date sanity | Not in the future, not two years old | 03/11 read as 11 March
+
+IRN present | Expected when the supplier crosses ₹5 crore | A purchase you can't claim cleanly
+
+The rules come from SpressxAI's step-by-step guide, apart from the date check, which is our addition after thinking about how Indian dates get misread. A spreadsheet could do all six. AI does the reading; plain arithmetic does the policing.
+
+## How accurate is accurate enough?
+
+Not every field deserves the same strictness. That guide sets 99% or better for GSTIN, invoice number, date and tax, 95% for HSN codes, and 90% for line descriptions. The logic is easy to follow: a wrong description is untidy, whereas a wrong GSTIN is a lost credit.
+
+Measure it by hand. Take fifty processed bills, compare each field with the paper, and count. Be suspicious of any vendor who quotes one overall percentage, because 97% overall can hide a dreadful score on the field you care about.
+
+## The thirty-day clock
+
+For businesses with annual turnover of ₹10 crore and above, the invoice portal rejects documents dated more than 30 days earlier, a rule in force since April 2025. E-invoicing as such applies above ₹5 crore. That creates two useful alarms:
+
+- On sales: warn at day 20 if any invoice hasn't got its IRN.
+
+- On purchases: if a large supplier's bill arrives with none, query it now, while they can still register it.
+
+## A month in double harness
+
+Run the old way and the new way together for four weeks. It feels wasteful. It's the cheapest insurance you'll buy, for you will learn which three suppliers print bills in a layout that confuses everything. Fix those with a small rule each. After three weeks in a row at target, stop typing.
+
+## Mistakes we'd steer you away from
+
+- Posting straight to the ledger with no draft stage.
+
+- Letting the software "correct" a supplier's bill. It should flag, never edit.
+
+- Forgetting credit notes, which then turn up at year end.
+
+- Keeping scans in one employee's personal drive.
+
+- Automating before the paper itself is under control.
+
+## What your accountant does afterwards
+
+More interesting work, ideally: chasing suppliers who haven't filed, spotting a price that crept up, asking why diesel doubled in March. If your books are done by an outside firm, share the exceptions list with them and both of you save time.
+
+If you'd like a pipeline like this built and tested on your own bills, visit PropelxAI.com and send us a few samples.
+
+## Frequently asked questions
+
+Q: Will it read handwritten bills?
+A: Printed bills, very well. Neat handwriting, partly. A faded carbon copy, no. Send those to a person and don't feel bad about it.
+
+Q: Do I need new accounting software?
+A: Rarely. Most setups produce a file that Tally, Zoho Books or Busy can import. Ask for a sample import before paying for anything.
+
+Q: How many bills a month make this sensible?
+A: Below about a hundred, careful typing is cheaper. Above three hundred, the hours saved become obvious. In between, it depends on how many mistakes you're fixing at filing time.
+
+Sources:
+- SpressxAI: How to automate GST invoice data entry: https://spressxai.com/blog/how-to-automate-gst-invoice-data-entry
+- Tally Solutions: What changed in e-invoicing compliance in 2026: https://tallysolutions.com/business-guides/what-changed-in-e-invoicing-compliance-in-2026/
+
+---
+
+# Why is my WhatsApp template rejected? Best fixes, with examples
+
+URL: https://propelxai.com/blog/whatsapp-template-rejected/
+Summary: WhatsApp template rejected by Meta? The formatting, category and wording reasons, before-and-after examples for Indian businesses, and how to appeal within a day.
+
+You wrote a perfectly friendly message, pressed submit, and Meta said no without much explanation. It's nearly always one of three things: the brackets, the category or a phrase that sounds like a scam. Here is how to find which, and what to write instead.
+
+Key takeaways:
+- Never begin or end a template with a variable, and number variables in order.
+- One promotional word can turn a utility template into a marketing one, which costs more than seven times as much in India.
+- Always give realistic sample values. Reviewers judge what they can see.
+- Decisions usually come within 24 hours, and so do appeals.
+
+## Look at the brackets first
+
+Meta's reviewers, partly automated, stop at formatting before they reach your meaning. The official review page lists the technical failures:
+
+- Curly braces missing or unequal. It is {{1}}, two on either side.
+
+- Numbers out of sequence, such as {{1}}, {{2}}, {{4}}.
+
+- Symbols like #, $ or % inside a variable.
+
+- Too many variables for a short message.
+
+- A variable at the very start or very end.
+
+If any of these fits, fix it and resubmit. You're probably done.
+
+## Then ask: is this really a utility message?
+
+Utility means it concerns something the customer already did: an order, a booking, a bill. The moment you coax them to buy, it becomes marketing. In India the gap in price is wide, at ₹0.115 for utility and ₹0.8631 for marketing, so the category you pick has to be the true one. SpressxAI's template guide names words like "offer" and "discount" in a utility template as a common reason for refusal.
+
+## Five rewrites
+
+Rejected wording and a version more likely to pass:
+
+Purpose | What was submitted | Try this | What was wrong
+
+Appointment | {{1}}, your visit is on {{2}} | Hello {{1}}, your visit to City Dental is on {{2}}. Reply 1 to confirm. | Started and ended with variables
+
+Order update | Order shipped! Get 10% off your next one | Your order {{1}} left our shop today and should reach you by {{2}}. Thank you. | Promotion inside utility
+
+Payment | Pay immediately or face legal action | Invoice {{1}} for Rs {{2}} was due on {{3}}. Please pay or reply if there is an issue. | Threatening tone
+
+Verification | Send your Aadhaar number to continue | Please bring a photo ID on the day of your visit. | Asked for a sensitive identifier
+
+Re-engagement | Hi | Hello {{1}}, you asked us about modular kitchens last week. Would you like a site visit? | No context at all
+
+## Give samples a reviewer can picture
+
+When the form wants an example for {{2}}, don't type "xyz". Write "Friday, 9 January, 4:30 pm". The reviewer reads the message as your customer would. A template with "test test" in it looks exactly like spam, since that's what spammers type.
+
+## Duplicate text is a silent killer
+
+If the body and footer match a template you already have, the new one can be refused for that alone. It happens in teams where two people create the same reminder with different names. Keep a sheet listing name, category, language, purpose and owner. Boring, and it saves hours.
+
+## How to appeal
+
+Inside WhatsApp Manager, open the template, add samples and resubmit. An appeal must include a sample. Decisions arrive inside a day. Appeal when you believe the category or policy reading was mistaken. If the fault was formatting, correcting it is quicker than arguing.
+
+## Passing review isn't the same as being welcome
+
+Approval only means that Meta permits the message. Your customer can still block you, and enough blocks will hurt the number's standing. Before sending, ask yourself three things. Did this person agree to hear from us? Would they thank us for it? Is there an easy way out? For marketing sends, include an opt-out line every time.
+
+## A checklist to pin beside the screen
+
+- Right category, honestly chosen.
+
+- Text before the first variable and after the last.
+
+- Four variables at most.
+
+- Real samples.
+
+- No threats, no ID numbers, no shouting capitals.
+
+- One idea per message.
+
+If writing and maintaining these isn't how you want to spend your evenings, visit PropelxAI.com. We write them in Marathi, Hindi or English and look after approvals.
+
+## Frequently asked questions
+
+Q: Can I edit an approved template?
+A: You can, but the edited version is reviewed again. For small seasonal changes, use a variable instead of a new edit.
+
+Q: Do I need a template to answer a customer?
+A: No. Within 24 hours of their last message you may answer in your own words. Since October 2026 the first 1,000 such replies per number each month are free, and later ones cost ₹0.115 each. Templates are for starting a conversation, or for restarting one after that window shuts.
+
+Q: Does each language need separate approval?
+A: Yes. Keep the same template name and submit Marathi, Hindi and English as language versions beneath it.
+
+Sources:
+- Meta: WhatsApp template review: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-review/
+- Business Standard: WhatsApp Business pricing changes in India (October 2026): https://www.business-standard.com/world-news/whatsapp-business-pricing-changes-from-today-what-indian-firms-should-know-126100100165_1.html
+- SpressxAI: Get WhatsApp templates approved first time: https://spressxai.com/blog/how-to-get-whatsapp-templates-approved-india
+
+---
+
+# Are automated business calls legal in India? Best practices for 2026
+
+URL: https://propelxai.com/blog/automated-business-calls-legal-india/
+Summary: Automated and AI business calls in India explained: the 140 and 1600 number series, the seven-day enquiry rule from September 2026, consent and penalties.
+
+Yes, with conditions, and the conditions changed again in September 2026. An AI voice doesn't get special treatment: a sales call is a sales call whoever is speaking. This is a plain guide for owners, not legal advice, with links so you can read the original notices.
+
+Key takeaways:
+- Answering calls that customers make to you with an AI agent is the simplest case. Most of the rules below concern calls you place.
+- Promotional calls must use the 140 series. Ordinary ten-digit mobiles aren't allowed for telemarketing.
+- You may contact someone about their enquiry for seven days, and the enquiry must be on record.
+- Three complaints in ten days, plus a network flag, can now trigger action.
+
+## Which kind of call are you making?
+
+Everything follows from this. Sort your idea into a row before thinking about technology.
+
+Call types and where they stand:
+
+Call | Example | Main condition
+
+Inbound, answered by AI | Customer rings your clinic | Tell them it's automated and if you're recording
+
+Service or transaction | "Your car is ready" | Relates to business they already do with you
+
+Enquiry follow-up | They filled in a form on Monday | Within seven days, with proof
+
+Promotion | "New batch, 20% off" | Registered sender, 140 number, preferences respected
+
+Bank or insurer service call | "Your policy is due" | 1600 series
+
+## Number series, decoded
+
+TRAI issued a clarification in July 2026 to clear up confusion. Entities in any sector must use 140 numbers for promotion, having registered with telecom providers beforehand. The 1600 series belongs to banks and financial firms under RBI, SEBI, IRDAI and PFRDA for calls to existing customers, and to government bodies. If you run a furniture shop, 1600 isn't for you.
+
+And since February 2025, ordinary ten-digit numbers can't be used for telemarketing. That single line makes most cheap "AI cold caller" offers unlawful from the first dial. When a vendor says "just give us your SIM", close the laptop.
+
+## What September 2026 changed
+
+The Third Amendment is the freshest layer, and three parts of it affect small firms. TRAI's release says:
+
+- Automated calls must be declared. Tell your telecom provider about them and the numbers used, or they're treated as spam.
+
+- Enquiries expire. You have seven days from the enquiry, and it must exist in writing or in digital form that can be verified.
+
+- Complaints bite sooner. The threshold falls from five unique complaints in ten days to three, where the network has also flagged the number.
+
+Older consents survive only if they were gathered verifiably and registered on the provider's platform. That box of visiting cards from an exhibition in 2023 isn't consent.
+
+## Penalties, briefly
+
+Under the 2025 amendments, a first violation can bar your outgoing service for fifteen days. Repeat it, and all connections may be cut for a year with blacklisting. For a business that lives on its phone, fifteen days is already severe.
+
+## Manners that keep you clear of complaints
+
+The law sets the floor. SpressxAI's article on the number series offers sensible habits above it, and we agree with each:
+
+- Say who's calling, and that it's an AI, in the opening line.
+
+- Ring between 10 am and 7 pm.
+
+- Two attempts, then stop.
+
+- Act on the first "don't call me".
+
+We'd add one. Offer an alternative within ten seconds: "Shall I send this on WhatsApp instead?" A good many irritated people become perfectly pleasant ones.
+
+"Namaskar, this is an automated assistant from Shree Tiles, Amravati. You asked about bathroom tiles on our website on Tuesday. Is now a good time, or shall I message you?"
+It takes nine seconds and says who, what, why and how to escape.
+
+## The pre-dial checklist
+
+- Which row of the first table is it?
+
+- Where is the written or digital evidence of consent or enquiry, with its date?
+
+- Is the number series right, and is the header registered?
+
+- Has the provider been told the calls are automated?
+
+- Does the script disclose AI and recording?
+
+- Who receives the "stop" list tonight, and removes the names?
+
+If one answer is missing, wait. If you are unsure of the category, don't dial.
+
+## Often, you don't need to call at all
+
+Customers who ring you are asking to talk. Improving how you answer them carries far less risk than interrupting strangers, and it usually pays better. We'd put inbound first for almost every local business.
+
+If you want an inbound voice agent or a lawful follow-up system planned properly, visit PropelxAI.com. For large outbound campaigns, take a telecom lawyer's opinion as well.
+
+## Frequently asked questions
+
+Q: Do these rules cover WhatsApp messages?
+A: TRAI's regulations deal with telecom calls and SMS. WhatsApp has its own policy, which also demands consent. Behave the same way on both and you won't have to remember the difference.
+
+Q: Must I say that the caller is an AI?
+A: TRAI's 2025 changes brought in disclosure for auto-diallers and robo-calls. We'd say it in the first sentence regardless. People forgive a machine; they don't forgive being fooled.
+
+Q: Can a small shop skip registration if it only calls old customers?
+A: Don't assume so. Service calls to existing customers and promotional calls are treated differently, and automated calls have to be declared. Ask your telecom provider in writing.
+
+Sources:
+- TRAI press release 91/2026: 1600 and 140 number series (July 2026): https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf
+- TRAI press release 11/2025: TCCCPR amendments (February 2025): https://cms.trai.gov.in/sites/default/files/2025-02/PR_No.11of2025.pdf
+- TRAI press release 119/2026: TCCCPR Third Amendment (September 2026): https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf
+- SpressxAI: TRAI's 140 and 1600 series explained for AI calling: https://spressxai.com/blog/trai-140-1600-series-ai-calls-india
+
+---
+
+# Best AI voice agent for Hindi and Marathi calls: how to test before you buy
+
+URL: https://propelxai.com/blog/best-ai-voice-agent-hindi-marathi/
+Summary: Choosing an AI voice agent for Hindi, Marathi and mixed-language calls: a 20-phrase test, what research says on accuracy, scoring and vendor questions.
+
+Every demo sounds wonderful. The salesperson speaks clearly into a good microphone in a silent room. Your customers call from a running autorickshaw and say "udya cha appointment cancel kara, Monday la chalel ka". The best agent is the one that survives that, and you can find it in an afternoon.
+
+Key takeaways:
+- No product is best for everyone. The right one is whichever scores highest on your callers' sentences.
+- Mixed-language speech is harder for machines. Test it deliberately.
+- Numbers, names and places cause the worst errors, so insist on a read-back.
+- Judge an agent by how it behaves when it doesn't understand.
+
+## Why mixed speech trips them up
+
+Speakers here switch language mid-sentence without noticing. Software notices. SpressxAI's review of the research reports that errors rise by 30 to 50 per cent in relative terms on Hindi-English mixed speech compared with a single language.
+
+The spread between models is more telling. In one 2026 benchmark covered there, a model's error rate on switched words leapt from 12.8% to 28.3%, while another only moved from 10.2% to 12.8%. In an ordinary Hindi demo you couldn't tell those two apart. On a real call you'd know in a minute.
+
+## Build your twenty phrases
+
+Don't invent them at your desk. Listen to a day's calls, or stand beside the receptionist, and write down what's said, word for word. Cover these kinds:
+
+The twenty-phrase test set:
+
+Type | How many | Example
+
+Pure Marathi | 4 | "Doctor aaj kiti vajeparyant aahet?"
+
+Pure Hindi | 4 | "Report kab tak milegi?"
+
+Mixed in one sentence | 5 | "Saturday la slot available aahe ka?"
+
+Names and villages | 3 | "Mi Barshitakli hun boltoy, Deshmukh"
+
+Numbers and dates | 3 | "Nau tarkhela, sade char vajta"
+
+Off the script | 1 | "Tumchya kade parking aahe ka?"
+
+Record them on two ordinary phones: one in a quiet room, and one beside a road. That makes forty clips. Play the same forty to each vendor.
+
+## Score what matters
+
+Word-perfect transcription isn't your goal. Understanding is. Mark each clip:
+
+- 2 points: right meaning, right details.
+
+- 1 point: understood after asking once.
+
+- 0 points: didn't understand, and said so.
+
+- Minus 2: misunderstood and carried on confidently.
+
+That negative mark is the important one. An agent that says "sorry, was that nine or nineteen?" is safe. An agent that books the nineteenth without blinking will cost you a customer and an argument.
+
+## Seven questions for the vendor
+
+- Which speech model do you use for Marathi, by name?
+
+- Can we load our own words: branch names, doctors, products, common surnames?
+
+- What happens after two failed attempts?
+
+- Does it read back dates, amounts and phone numbers?
+
+- Where are the recordings kept, for how long, and who may delete them?
+
+- What will a three-minute call cost, all charges included?
+
+- May we listen to ten real calls from a similar business?
+
+Take your time over question two. Loading custom vocabulary is a small job which often lifts the score more than changing vendor does.
+
+## Design around the weak spots
+
+Even the best engine will stumble, so the conversation should be shaped to help it. Ask narrow questions. "Morning or evening?" is easier to hear than "When would you like to come?" Confirm in short pieces rather than one long recital. Let people key in a phone number. And always leave a way out: say "staff" and a person comes on, or a callback is promised by a stated time.
+
+## Try it at night first
+
+Put the agent on after-hours calls for two weeks. Those callers were getting no answer anyway, so even an imperfect helper is an improvement. Listen to every call. Fix the ten commonest failures. Only then let it take daytime overflow.
+
+## What a fair result looks like
+
+If an agent reaches around thirty-two of a possible eighty marks, keep looking. In the sixties, with no confident mistakes, it's ready for a trial. These bands are our rule of thumb, not an industry standard, so move them according to what an error costs you. A pizza order can tolerate more than a pathology booking can.
+
+Want somebody to run this test on two or three platforms for you? Visit PropelxAI.com and send your recordings; we would much rather use those than our own.
+
+## Frequently asked questions
+
+Q: Is Marathi supported as well as Hindi?
+A: Often not equally. Vendors tend to say "Indian languages" as a group. Ask for the Marathi model by name and test it separately, because a good Hindi score proves nothing about Marathi.
+
+Q: Male or female voice?
+A: Whichever your callers find easy to follow at normal speed on a cheap handset. Play two options to five customers over the phone and ask them.
+
+Q: Can it handle Varhadi or Deccani speech?
+A: Partly. Everyday sentences usually get through, while local words may not. Add yours to the custom vocabulary and retest.
+
+Sources:
+- SpressxAI: Hinglish speech recognition, how accurate are voice agents?: https://spressxai.com/blog/hinglish-speech-recognition-voice-agents
+
+---
+
+# Do AI Overviews reduce website traffic? Best response for small businesses
+
+URL: https://propelxai.com/blog/do-ai-overviews-reduce-website-traffic/
+Summary: What the Ahrefs, Pew and Seer studies found on AI Overviews and clicks, which pages lose most, and what a small Indian business should measure and change.
+
+Yes, for many searches they do, and the drop is large. But the headline percentages come mostly from informational searches in big datasets, not from somebody in Nanded looking for a plumber. Read the studies properly and the right response turns out to be calm.
+
+Key takeaways:
+- Ahrefs measured about 58% fewer clicks for the top page when an AI Overview appears.
+- Pew saw people click a normal result in 8% of visits with an AI summary, against 15% without one.
+- "What is" pages lose the most. Pages about your prices, place and proof lose least, in our judgement.
+- Count enquiries, not visits. Fewer readers can still mean the same number of customers.
+
+## Three studies, three methods
+
+They get quoted as if they were one. They aren't.
+
+What each study looked at:
+
+Study | Data | Main finding | Limit to remember
+
+Ahrefs, February 2026 | 300,000 keywords, December 2023 against December 2025 | 58% lower click rate at position one | Desktop only, and a correlation
+
+Pew Research, July 2025 | 900 US adults, 68,879 searches in March 2025 | 8% clicked with a summary, 15% without | American users, one month
+
+Seer Interactive, late 2025 | 3,119 informational queries, 42 organisations | Organic click rate down about 61% | Informational queries only
+
+The first is on Ahrefs' own blog, the second at Pew Research Center, and the third is reported in SpressxAI's comparison of the click studies.
+
+## Two details most summaries leave out
+
+Clicks fell even where no AI Overview appeared. Seer found a decline of about 41% over a year on those searches. Ahrefs saw informational keywords without an overview fall from 7.6% to 3.9% at the top spot. Something broader is happening, with answers, maps, videos and forums all taking space.
+
+Being cited helped. In Seer's data, brands cited inside the overview received more clicks than those left out. The authors couldn't prove that the citation caused it; well-known brands may simply get both. Still, it points in a useful direction.
+
+## Which of your pages are exposed?
+
+Sort your own site rather than worrying about the internet. This grading is our reasoning, not a published result.
+
+- High exposure. "What is root canal treatment?", "Benefits of solar panels". A machine can answer fully, and hundreds of sites say the same thing.
+
+- Medium. "How to choose a coaching class". The summary covers the basics; a careful parent still wants detail.
+
+- Low. "Root canal cost at our clinic", "Banquet hall for 300 in Akola with parking". The answer depends on facts that only you hold, and the reader must contact somebody.
+
+Most small business sites have put their effort into the first group because it was easy to write. The money was always in the third.
+
+## A response in four moves
+
+- Keep the top answer short and true. If a page is going to be quoted, make sure the quoted sentence is right and carries your name or town.
+
+- Add what a summary can't replace. Your price range, photographs, waiting time, a worked example, an opinion.
+
+- Shift new effort down the list. For each explainer, write two pages near the decision.
+
+- Stop publishing filler. Ten thin explainers now earn less than they did, and too many can drag on a site's reputation.
+
+## Change the monthly report
+
+A report that opens with "sessions down 22%" will cause panic about the wrong thing. Ask for these lines instead: calls, forms and WhatsApp chats by source; impressions; searches for your business name; and citations where they can be counted. Bing's webmaster tool offers a citation count for Copilot and Bing's AI answers, and Google has added generative AI reporting to Search Console this year.
+
+If enquiries held steady while visits dropped, you've lost readers who were never going to buy. That's a pity, not an emergency.
+
+## When you should worry
+
+If both visits and enquiries fell by a third, look for ordinary causes before blaming AI: a redesign that lost pages, a site gone slow, a competitor with new reviews, a listing suspended. Check them in that order. They're likelier, and every one is fixable.
+
+If you want someone to read your numbers with you, visit PropelxAI.com. We'd sooner tell you it's just the season than sell you a rescue.
+
+## Frequently asked questions
+
+Q: Should I block Google from using my pages in AI answers?
+A: Not as a first move. Google now documents controls for this, but opting out also removes you from answers your competitors stay in.
+
+Q: My impressions rose and clicks fell. Is something broken?
+A: Probably not. That pattern is common when your page is shown or cited but the reader gets the gist without visiting. Check whether calls and enquiries fell too.
+
+Q: Will this get worse?
+A: Nobody knows. Between April 2025 and February 2026, Ahrefs' own estimate rose from 34.5% to 58%. Plan as though simple questions will be answered without a visit.
+
+Sources:
+- Ahrefs: AI Overviews reduce clicks by 58%: https://ahrefs.com/blog/ai-overviews-reduce-clicks-update
+- Pew Research Center: Clicks when an AI summary appears (July 2025): https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+- SpressxAI: Do AI Overviews reduce website traffic?: https://spressxai.com/blog/ai-overview-click-studies-what-to-change
+- Bing Webmaster Blog: AI Performance report (February 2026): https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
+- Google Search Central: Documentation updates: https://developers.google.com/search/updates
+
+---
+
+# Does Google penalise AI content? Best rules to follow before you publish
+
+URL: https://propelxai.com/blog/does-google-penalise-ai-content/
+Summary: Google doesn't ban AI-written content, but it does act against mass-produced pages with no value. The policy in plain words and a six-point test for every page.
+
+No, not for being written with AI. Google's objection is to pages churned out by the hundred to catch searches while helping nobody, whoever or whatever typed them. That distinction protects careful businesses and catches lazy ones. Here is where the line falls.
+
+Key takeaways:
+- The offence is called scaled content abuse. It concerns purpose and value, not the tool.
+- Swapping a city name across twenty copies is risky with or without AI.
+- Fact-check everything: titles, descriptions and image text too.
+- If you couldn't defend the page to a customer, don't publish it.
+
+## What the policy says
+
+Google's spam rules define scaled content abuse as producing many pages mainly to manipulate rankings instead of helping people. Its examples include using generative AI to mass-produce pages without adding value, scraping feeds, and stitching together other people's text. The rule arrived in March 2024 and replaced an older one aimed at automatic text, according to SpressxAI's explainer.
+
+Notice how little of that concerns software. A room full of interns paraphrasing Wikipedia would break the same rule.
+
+Google also has a page on using generative AI. It says these tools can be useful for research and for adding structure to original work. Then come the conditions: check the facts, meet the search essentials, and tell readers how something was made where that matters.
+
+## Same tool, opposite results
+
+Two businesses using the same AI on a Monday morning:
+
+| Clinic A | Clinic B
+
+Prompt | "Write 50 articles on teeth" | "Turn my notes on implant aftercare into clear steps"
+
+Source of facts | Whatever the model recalls | The dentist's own sheet
+
+Review | None | Dentist corrects two lines
+
+Published | 50 pages in a day | 1 page this week
+
+What Google sees | Repetition of what's already online | Something it didn't have
+
+Clinic B used just as much AI per page. The difference is that somebody knew something.
+
+## Six questions before you press publish
+
+- Would we put this up if search engines didn't exist?
+
+- Does it contain a fact, figure, photo or opinion that came from us?
+
+- Could a competitor paste their name on it without changing a word? If yes, rewrite.
+
+- Is each claim linked to where it came from?
+
+- Has a named person read it from start to finish?
+
+- Is there already a page on our site that answers this?
+
+Two wrong answers and it goes back. The sixth is the one busy teams forget. Sites tend to collect four articles on one topic, each a little weaker than the last.
+
+## The town-name trap
+
+This matters for local firms. Twenty pages reading "Best plumber in [town]" with nothing changed except the town sit close to what Google calls doorway abuse. The cure isn't a cleverer synonym. Give a town its own page only when you've something true to say about working there: travel time, the old pipework, a building type, a job you completed. If you can't fill three paragraphs with it, list the town on a general page and move on.
+
+## What AI is honestly good at
+
+- Turning a spoken voice note into tidy paragraphs.
+
+- Suggesting questions you forgot to answer.
+
+- Shortening. It's excellent at shortening.
+
+- Drafting a Marathi version for a fluent speaker to correct.
+
+And bad at: prices, laws, dates, local detail, quotations and anything about your customers. It will supply all of these with total assurance. Never let it invent a statistic, a testimonial or a source.
+
+## Cleaning up afterwards
+
+If your site already has a heap of thin pages, don't delete in a panic. Export a year of Search Console data. Pages with visits get improved. Pages that overlap get merged, with the old address redirected to the new one. Pages with no visits, no links and nothing to say can go. Then leave things alone for a few weeks while Google re-reads the site.
+
+## So, should you use it?
+
+Use it the way a good shop uses a calculator. It speeds up the sums and doesn't decide what to stock. Your knowledge of the trade is the one part no model has.
+
+If you want content built from what you know, with sources a reader can check, visit PropelxAI.com. We'd begin by interviewing you.
+
+## Frequently asked questions
+
+Q: Can Google detect AI writing?
+A: Google doesn't say that using AI is itself the trigger, so detection is the wrong worry. Ask instead whether a reader would miss the page if it disappeared.
+
+Q: Must I label AI-assisted articles?
+A: For ordinary articles Google suggests considering it where readers would expect to know. Some shopping content does have firm labelling rules. We think a clear byline and named reviewer do more for trust.
+
+Sources:
+- Google Search Central: Spam policies: https://developers.google.com/search/docs/essentials/spam-policies
+- SpressxAI: AI-written content and Google's spam policies: https://spressxai.com/blog/google-spam-policies-ai-written-content
+- Google Search Central: Using generative AI content: https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+
+---
+
+# Hindi, Marathi or English keywords? Best choice for local SEO
+
+URL: https://propelxai.com/blog/hindi-marathi-english-keywords-local-seo/
+Summary: Should your website target Hindi, Marathi or English keywords? How to find what customers type, when to write in Devanagari and how to set up language pages.
+
+A customer thinks in Marathi, speaks Hindi to the shopkeeper and types "best ac repair near me" in English. Which of the three should your website use? The answer isn't a matter of pride or fashion. It's sitting in your own WhatsApp, and it takes about an hour to dig out.
+
+Key takeaways:
+- Collect real wording from your last 200 enquiries before opening any keyword tool.
+- Many people type Indian languages in English letters. Treat that as a spelling habit, not a separate language.
+- One page, one language. Mixing two side by side confuses Google about both.
+- Don't create a page for each spelling. Pick the main one and mention the other naturally.
+
+## Four ways of asking for one thing
+
+One need, four search styles:
+
+Style | Example | Who tends to use it
+
+English | "borewell contractor near me" | Offices, younger owners
+
+Marathi, Devanagari | "बोरवेल करणारे अकोला" | Voice typing, Marathi keyboards
+
+Marathi in English letters | "borewell karnare akola" | Quick typing on any phone
+
+Mixed | "borewell rate per foot kiti" | Nearly everyone, now and then
+
+The right-hand column is our impression, not survey data. Check it against your own customers.
+
+What is well documented is demand. SpressxAI's article on Hindi search cites an IAMAI and Kantar study from 2024 in which 98% of Indian internet users accessed content in Indian languages. Reading isn't the same as searching, mind you. People who watch only Marathi videos may still type English into Google.
+
+## An hour of digging
+
+Minutes 0 to 25. Scroll through recent enquiries. Copy the exact opening line of each into a sheet, spelling mistakes and all. "Kitna lagega", "charges sanga", "price pls". Mark the language and script.
+
+Minutes 25 to 40. Open Search Console and export your queries. Filter for Devanagari letters, then for giveaway words in English letters: kaise, kitna, kya, sasta, wala. For Marathi, add kiti, kuthe, kasa, sathi, pahije.
+
+Minutes 40 to 55. Type your main service into Google in each script and see what autocomplete offers. No suggestions at all usually means very few people search that way.
+
+The last five. Group by what the person wants, not how they spelt it. "Rate kiti" and "price" belong to a single group.
+
+## Choosing: three patterns
+
+Mostly English, a little mixed. Keep the site in English. Add a short FAQ whose questions are phrased the way customers really ask.
+
+A solid share in Marathi or Hindi. Build your three or four most important pages in that language as proper pages of their own, not as a translate button.
+
+Heavily mixed. Write in the language people read most comfortably, and slip in the common Romanised phrase once where it sounds natural. SpressxAI gives the same advice, with a warning attached: separate pages for each spelling start to resemble doorway pages.
+
+## Setting it up so that Google understands
+
+Google's guidance on multilingual sites comes down to a few points:
+
+- Each language version has its own address, for example /mr/borewell/.
+
+- The versions are linked to one another with hreflang tags.
+
+- Main text and menu are in one language per page. No side-by-side translation.
+
+- Visitors aren't redirected automatically by guesswork. Offer a visible link instead.
+
+Google judges a page's language from its visible words. Declaring Marathi in the code while writing English changes nothing.
+
+## Writing Marathi that people enjoy
+
+Write as your best counter staff speak. Keep technical nouns in the form customers use: nobody asks for a "वातानुकूलन यंत्र" when their AC stops. Put brand names in English letters, with Devanagari in brackets the first time. Set prices as ₹1,25,000, not ₹125,000. Then read the page aloud. If your mother would laugh, rewrite.
+
+## AI search has raised the stakes a little
+
+Google's AI Mode began supporting Marathi in October 2025, alongside six other Indian languages, on top of Hindi and English. A person can now ask a long spoken question in Marathi and get a composed answer. Clear Marathi sources are needed to build it. A well-written page on your trade could be among them.
+
+## Start with one page
+
+Choose the service where customers sound most Marathi or most Hindi. Write one page. Give it eight to ten weeks. Compare its impressions and calls with the English version, and only then decide on the second.
+
+If you would like the digging and the writing handled by people who speak all three, visit PropelxAI.com.
+
+## Frequently asked questions
+
+Q: Will a translation plugin do?
+A: As a rough draft for a fluent person to correct, yes. Published untouched, it often reads like a government form, and customers notice.
+
+Q: Should my Google profile name be in Marathi?
+A: It should match your signboard. If the board carries both scripts, choose the version people know you by and keep it identical everywhere.
+
+Q: Do Marathi pages get less competition?
+A: Usually there are fewer good ones, though there are fewer searches too. It makes sense for services where the decision-maker is older, or the topic is close to home, such as health, farming, schooling and jewellery.
+
+Sources:
+- SpressxAI: Hindi search in two scripts: https://spressxai.com/blog/hindi-search-devanagari-vs-roman-keywords
+- Google Search Central: Multi-regional and multilingual sites: https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
+- Google India blog: New languages in AI Mode (October 2025): https://blog.google/intl/en-in/products/supercharging-search-for-india-new-languages-in-ai-mode-search-live-debuts/
+
+---
+
+# Why is my website so slow? Best fixes for Core Web Vitals
+
+URL: https://propelxai.com/blog/why-is-my-website-so-slow/
+Summary: Find out why your website is slow and fix it in order: images, sliders, chat widgets, fonts and hosting, with Google's Core Web Vitals targets explained.
+
+Usually it's a photograph. Someone uploaded a 6 MB picture straight from a camera, and everybody on a mobile connection has been waiting for it ever since. If it isn't that, it's one of seven other things, and you can narrow it down in ten minutes without knowing any code.
+
+Key takeaways:
+- Google's targets: main content within 2.5 seconds, response within 200 ms, layout shift under 0.1.
+- Test the pages customers land on, on a phone, not only your home page.
+- Images and sliders come first. Hosting is blamed too often and too early.
+- Every widget has a price. Remove two before you add one.
+
+## A ten-minute diagnosis
+
+- Take a mid-range Android phone. Switch off wifi.
+
+- Open your busiest page in a private tab and count aloud until you can read something useful.
+
+- Scroll. Does anything jump as you're about to tap it?
+
+- Tap the menu. Does it respond at once, or sulk?
+
+- Now put the same page into Google's PageSpeed Insights and note three figures.
+
+Translating the three figures:
+
+What you felt | Google's name | Good | Poor
+
+"It takes ages to show" | LCP, largest contentful paint | 2.5 s or less | Over 4 s
+
+"I tapped and nothing happened" | INP, interaction to next paint | 200 ms or less | Over 500 ms
+
+"The button moved!" | CLS, cumulative layout shift | 0.1 or less | Over 0.25
+
+The limits are published on web.dev, and a page passes when at least three visits in four meet them. So your office broadband proves nothing. The slower quarter of your visitors decides.
+
+## Slow to appear? Work down this list
+
+Shrink the big picture. SpressxAI's furniture store guide suggests resizing hero images to 1,600 to 2,000 pixels wide and keeping them under 200 KB in WebP or AVIF. This alone rescues a lot of sites.
+
+Retire the slider. Five rotating banners make five downloads, and few people wait for the second. One strong photograph loads faster and says more.
+
+Don't lazy-load the first image. Many plugins delay every picture, including the one the visitor is waiting to see. Exclude the top image and mark it as high priority.
+
+Trim fonts. Two families, two weights each. A Devanagari font can be large, so leave out every glyph the site never shows.
+
+Then look at hosting. If the page is light and the server still takes over a second to answer, moving host is justified. Not before.
+
+## Slow to respond? Suspect the extras
+
+Chat bubble, review pop-up, heat map, two analytics tags, a festival snowfall effect. Every one runs code on a phone that may be four years old. List them all, and write next to each the last time it brought you an enquiry. Remove what has no answer. Delay the rest until after the page is usable.
+
+## Page jumps about? Reserve the space
+
+The browser needs to know how tall an image will be before it arrives. Set width and height on every picture and embedded map. Keep a fixed gap for banners and cookie notices. It's half an hour's work, and it ends the maddening moment when someone reaching for "Call" hits an advert.
+
+## A worked order of repair
+
+Picture a furniture showroom whose product page takes 7.8 seconds on mobile. This is an illustration, not a client.
+
+- Hero photo cut from 4.1 MB to 160 KB. Now 4.6 seconds.
+
+- Slider replaced by one image. Now 3.4.
+
+- Chat widget delayed until the first scroll. Now 2.9.
+
+- Fonts trimmed from nine files to three. Now 2.4. Passed.
+
+Notice what didn't happen: no new host, no rebuild, no monthly speed service. Do things one at a time so that you know which of them worked.
+
+## Keeping it quick
+
+Sites don't become slow in one go. They silt up. Agree on two house rules: no picture above 200 KB goes live, and any new widget must replace an old one. Test the same three pages on the first of each month, and write the results where everybody can see them.
+
+## When a rebuild really is the answer
+
+If the theme is abandoned, the builder loads a megabyte of code for a contact page, or nobody has the password any longer, patching costs more than starting clean. Our guide to redesign or rebuild walks through that decision.
+
+For someone to do the diagnosis and tell you straight, visit PropelxAI.com.
+
+## Frequently asked questions
+
+Q: My score is 62. Is that bad?
+A: The score is a lab estimate. Look at the field data above it, which comes from real visitors. A site can score 62 and still pass all three measures for actual users.
+
+Q: Will faster pages push up my ranking?
+A: A little, when rivals are otherwise equal. The larger gain is people who no longer give up before your phone number appears.
+
+Q: Should I switch from WordPress?
+A: Rarely for speed alone. A lean WordPress site is quick. One with forty plugins isn't, and nor would anything else be with that much bolted on.
+
+Sources:
+- web.dev: How Core Web Vitals thresholds were defined: https://web.dev/articles/defining-core-web-vitals-thresholds
+- SpressxAI: Fix Core Web Vitals on a furniture store's website: https://spressxai.com/blog/how-to-fix-core-web-vitals-furniture-store-website
+
+---
+
+# Best Google Business Profile setup for multiple locations or branches
+
+URL: https://propelxai.com/blog/multiple-locations-google-business-profile/
+Summary: How to run Google Business Profile for multiple locations: one profile per branch, names, duplicates, bulk verification, branch pages and who owns the logins.
+
+Opening a second branch doubles your counters and roughly quadruples the ways your Google listings can go wrong. An ex-manager holds the login. Two profiles exist for one shop. The new outlet shows the old phone number. Get the structure right at two branches and it will still hold at twelve.
+
+Key takeaways:
+- One profile for each real place customers can visit. Not one per service, and never one per keyword.
+- The name stays the same as the board, everywhere. Locality goes in the address and on the branch page.
+- Ten or more locations can apply for bulk verification. Fewer must be verified one at a time.
+- The company owns the account. Branch staff get manager access that can be withdrawn.
+
+## Decide what deserves a profile
+
+Google's rule is brief: one profile for each business location. The difficulties are at the edges, so here is how we read the common cases.
+
+Does it get its own Google profile?:
+
+Situation | Own profile? | Reason
+
+Showroom in Akola and another in Amravati | Yes, one each | Two places the public visits
+
+Ladies' and gents' sections of one salon | No | Same entrance, same business
+
+Pharmacy inside a hospital with its own door | Yes | Separate department, different category
+
+Three surgeons in one clinic | Optional | Public-facing practitioners may hold their own
+
+Rented desk used as a "Nanded office" | No | Not staffed; an address alone doesn't count
+
+Plumber covering four talukas | One in total | Service-area business, address hidden
+
+## Names: resist the temptation
+
+"Shree Furniture" is on the board. Someone will suggest "Shree Furniture Best Sofa Shop Amravati Rajapeth". Google's guidelines forbid adding locations or services to the name, and SpressxAI's guide for chains warns it can lead to suspension. Branches in the same country should share one name and one main category. If two listings look identical in a search, the address underneath tells them apart. That's its job.
+
+## Clear out duplicates first
+
+Before you improve anything, hunt for strays. Search your name with every old address and each phone number you've had. You may find a listing opened by a former employee, or one Google generated by itself. Claim it. Merge it if it's the same place. If the shop has shut, mark it permanently closed instead of removing it, so customers aren't sent there by an old link.
+
+## Logins: a short horror story
+
+A chain's six profiles sit under the personal Gmail of a marketing boy who left in 2022. He isn't malicious, just unreachable. Nobody can change the Diwali hours. We invented the boy, though you may recognise him.
+
+Set it up so this can't happen:
+
+- One company email, with recovery details held by the owner.
+
+- A business group containing every branch.
+
+- Managers added by name, one branch each.
+
+- A leaving checklist that includes removing access.
+
+## Verification with fewer than ten branches
+
+Each location is verified separately, frequently by a video showing the street, the board and proof that you can open up. Film it in daylight, in a single take, moving from the road to the inside. Have the shutter key in your hand.
+
+At ten and above you can ask for bulk verification in Business Profile Manager: Verifications, then Chain, then the form. Service-area businesses and agency accounts holding many different firms aren't eligible. Fix errors before applying.
+
+## Give every branch a page of its own
+
+Link each profile to its branch page and not to the home page. The page should pass a simple test: could a stranger tell this branch from the others with the name covered up? Include:
+
+- The manager's name and photograph.
+
+- Parking, landmarks and the bus stop.
+
+- What this outlet stocks or does that the others don't.
+
+- Its own hours, phone and holiday list.
+
+- Photos of this shopfront, not the flagship's.
+
+If two branch pages would read the same, you don't have enough to say yet. Visit the branch.
+
+## The monthly ten minutes
+
+Ask each manager to answer five questions by message on the first of the month. Have hours changed? Has the phone changed? Any new service? Are there three new photos? Any review needing the owner? One person at head office updates everything. If branch staff edit freely, in a year you'll have twelve different businesses.
+
+## Which branch should you work on first?
+
+Not the weakest. Choose the one with demand nearby and an easily fixed listing: wrong hours, few photos, thirty unanswered reviews. A quick success there teaches the team what good looks like.
+
+If you'd like all branches audited and brought into line together, visit PropelxAI.com.
+
+## Frequently asked questions
+
+Q: We share premises with our sister company. Two profiles?
+A: Only if each is a distinct business that customers deal with separately, with its own name and category. Two boards on one counter won't usually pass.
+
+Q: Our godown gets deliveries but no customers. Should it have a listing?
+A: No. A place the public can't visit during working hours doesn't qualify, and it would bring people to a locked shutter.
+
+Q: One branch has far better reviews. Can we combine them?
+A: Reviews belong to the place they were written about. Learn what that branch does at the counter and copy it.
+
+Sources:
+- Google Business Profile Help: Guidelines for representing your business: https://support.google.com/business/answer/3038177?hl=en
+- SpressxAI: Google Business Profile for multiple locations: https://spressxai.com/blog/multi-branch-google-business-profile-india
+- Google Business Profile Help: Verify profiles in bulk: https://support.google.com/business/answer/4490296?hl=en
+
+---
+
+# How to write the best comparison page for SEO and AI search
+
+URL: https://propelxai.com/blog/how-to-write-comparison-page-seo/
+Summary: A template for fair comparison pages that rank and get quoted by AI: criteria first, a real table, where you lose, dated facts and Indian advertising rules.
+
+Someone typing "modular kitchen vs carpenter-made kitchen" is weeks from spending two lakh. They don't want a brochure. They want a sensible relative who has done it both ways. Write like that relative and you'll be read, trusted and, more and more, quoted by machines.
+
+Key takeaways:
+- State your criteria before your verdict. Readers forgive a conclusion they disagree with if the method was fair.
+- Say where you lose. It is the most persuasive sentence on the page.
+- Use a real table with measurable rows, not "good, better, best".
+- Comparing with a named rival is allowed in India if it's true and provable. Running them down is not.
+
+## Pick a hesitation, not a keyword
+
+The best subjects are the pauses in your own sales conversations. "Let me think about whether to repair it or replace it." "My brother-in-law says a loan is better than EMI." Note five. Each is a page, and nobody else has your vantage point on it.
+
+## The eight blocks
+
+SpressxAI sets out an eight-part structure running from audience and method through to sources and a review date. We've adapted it for a local service firm.
+
+- Who this is for, in one line.
+
+- Our interest. "We sell modular kitchens, so read us with that in mind."
+
+- What we compared, and how.
+
+- The short verdict, by type of buyer.
+
+- The table.
+
+- A frank section on each option, including its worst feature.
+
+- When to choose neither.
+
+- Sources and the date it was last checked.
+
+Block two worries people. It shouldn't. The reader has seen your logo already. Saying it aloud is what makes the rest believable.
+
+## A worked example
+
+Modular against carpenter-made kitchen, with example criteria:
+
+What we measured | Modular | Carpenter-made
+
+Time on site | Days, after weeks in a factory | Weeks, with dust throughout
+
+Fitting an odd-shaped wall | Fillers needed | Made to the wall
+
+Changing your mind midway | Costly | Usually possible
+
+Repairs after five years | Standard parts, if the brand survives | Any good carpenter
+
+Price clarity | Full quote upfront | Often grows as work proceeds
+
+Best for | Flats, fixed deadlines | Old houses, unusual layouts
+
+See how neither column wins everywhere. If yours does, you've picked the criteria to suit yourself, and readers can smell it. Compare that table with one that says "Quality: excellent / average". The first helps. The second is an advertisement wearing a table's clothes.
+
+## Verdicts by person
+
+One winner for everybody is almost never true. Try this shape:
+
+Moving into a new flat by a fixed date? Modular.
+Renovating a wada with walls that lean? Find a carpenter whose work you've seen.
+Renting? Neither. Buy a freestanding unit and take it with you.
+Those three lines can be lifted whole by an AI assistant answering a question, since each makes sense alone.
+
+## The law, in brief
+
+Indian advertising allows comparison, even by name, within limits. A law firm's summary of the rules boils down to this: be factual, be able to prove it, state clearly what is being compared and compare like with like. You may say yours is better. You may not mock, discredit or mislead. Hand-picking points to create a false advantage fails as well.
+
+So keep a folder with a screenshot, date and link for each claim you make about somebody else. When their price changes, yours is the page that must be corrected.
+
+## Will search engines and assistants use it?
+
+They're inclined to, for a practical reason: a labelled table answers "which is better for" questions in a form that's easy to read. Use genuine HTML rows and column headings, never a picture of a table. Give each row a plain name. There's no special code for AI; Google says structured data isn't required for its generative features.
+
+## Maintenance: the unglamorous half
+
+A comparison goes stale faster than any other page. Put a reminder in the diary every three months. Re-check each fact, then change the "last checked" date. Changing the date without checking is a small lie, and sooner or later someone will catch it.
+
+## Common ways to spoil it
+
+- Beginning with four paragraphs on the history of kitchens.
+
+- A table with fifteen rows, nine of them ties.
+
+- "Contact us to know more" where the answer should be.
+
+- A verdict that could have been written before the comparison.
+
+For help choosing the hesitation, building the page and keeping it honest, visit PropelxAI.com.
+
+## Frequently asked questions
+
+Q: Should I name competitors at all?
+A: For most local firms, compare options rather than rivals: rent or buy, granite or quartz, coaching or self-study. It's more useful to the buyer and starts no quarrels.
+
+Q: What if the honest answer is the cheaper option?
+A: Say it, and say for whom. The people you send away remember you, and those who stay are surer.
+
+Q: How long should such a page be?
+A: As long as the decision is difficult. A choice between two paints needs 500 words. Choosing between two surgical approaches may need 2,000 and a specialist's name.
+
+Sources:
+- SpressxAI: Write a comparison page that AI and buyers trust: https://spressxai.com/blog/comparison-and-alternatives-pages-ai-trusts
+- Lakshmikumaran & Sridharan: Comparative advertising in India: https://www.lkslaw.com/insights/articles/comparative-advertising-acceptable-competitive-behaviour-and-law-of-disparagement
+- Google Search Central: Optimising for generative AI features: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+---
+
+# Is llms.txt worth it? Best use for a small business website
+
+URL: https://propelxai.com/blog/is-llms-txt-worth-it/
+Summary: Is llms.txt worth adding to a small business site? What Google says, who reads the file, a copy-ready example and five jobs that should come before it.
+
+It won't raise your Google ranking, and it probably won't bring a customer this month. It also takes twenty minutes and does no harm. So the honest answer is "worth it, last". This page explains what should come first, then gives you a file to copy.
+
+Key takeaways:
+- Google Search doesn't use llms.txt. It neither helps nor hurts there.
+- Some AI agents and coding tools do read it, mainly when a person points them at your site.
+- Anyone selling it as the secret of ChatGPT rankings is overselling.
+- If you add one, generate it from your pages so that it never goes out of date.
+
+## Where the idea came from
+
+In September 2024 Jeremy Howard proposed a simple text file, kept at the root of a website, to give language models a clean overview. Websites are cluttered with menus and scripts; a short list of links with descriptions is easier to digest. It's a proposal, not a standard, and SpressxAI's explainer is a level-headed history of it.
+
+## What Google has said
+
+There's no ambiguity left here. In June 2026 Google added a note to its documentation saying Search doesn't use these files. Its guide to generative AI features repeats that you may keep them for other services, but they won't change your visibility in Search either way. Neither will writing special Markdown copies, or chopping your articles into tiny pieces.
+
+Who does what with an llms.txt file:
+
+Reader | Uses it? | So what?
+
+Google Search and its AI features | No | Spend the time on the pages themselves
+
+A coding assistant told to read your site | Often | Helpful if you sell software or have an API
+
+A person pasting the link into a chatbot | Yes, when asked | Gives them a quick, accurate brief
+
+Your local customers | They'll never see it | Their needs come first
+
+## Five jobs that outrank it
+
+- Let the right crawlers in. Check that robots.txt isn't blocking search bots by accident. Security plugins sometimes do that without telling you.
+
+- Get indexed by Google and Bing. Verify the site in both webmaster tools. A page that isn't indexed can't be cited.
+
+- Say what you do in words. Services, area, hours, price range, as plain text.
+
+- Match your details everywhere. Same name, address and phone on each listing.
+
+- Be mentioned by others. Associations, local news, suppliers, directories.
+
+Done all five? Excellent. Now have your twenty minutes.
+
+## A file you can copy
+
+The only compulsory line is the first, a heading with your name. Everything after is good manners.
+
+# Shree Dental Care
+> Family dental clinic in Ramdas Peth, Akola. Two dentists. Open Monday to Saturday, 10 am to 8 pm. Phone 07XX-XXXXXXX.
+## Main pages
+- [Treatments and fees](https://example.com/treatments/): what we do, with price ranges
+- [Our dentists](https://example.com/dentists/): qualifications and registration numbers
+- [Visit us](https://example.com/visit/): map, parking, bus stop
+## Good to know
+- We don't offer orthodontics. We refer to a specialist nearby.
+Save it as llms.txt, upload it beside your home page and open yoursite.com/llms.txt to check. That's the entire job. Keep it under a page. The "Good to know" lines are the most useful part, because they stop an assistant from guessing.
+
+## And MCP, the newer thing?
+
+You may hear that every business needs an MCP server, which lets an AI assistant request live facts straight from your system. For a hotel chain with availability to share, or a parts dealer with ten thousand items, it could become useful. For a clinic or a coaching class, a clear web page does the same job today. If you ever build one, keep it read-only and share only what's already public.
+
+## A fair test for any AI-search tip
+
+New tricks will keep arriving. Three questions sort most of them out:
+
+- Has the company that runs the assistant said it uses this?
+
+- Would it help a human visitor as well?
+
+- What does it cost to be wrong?
+
+This file scores "no, no, almost nothing". Clear service pages score "yes, yes, nothing". Spend your week accordingly.
+
+If you want those five jobs checked before anyone sells you a sixth, visit PropelxAI.com.
+
+## Frequently asked questions
+
+Q: Is it the same as robots.txt?
+A: No. A robots file sets out which crawlers may go where. The llms file is a friendly summary with links. One is a gate, the other a leaflet.
+
+Q: You have one on this site. Why?
+A: Because we build sites, and we like assistants that are sent here to find tidy facts. It's written automatically each time we publish, so it costs us nothing to keep.
+
+Q: Could it hurt me if it's wrong?
+A: Yes, in a small way. An old price in that file can be repeated by a tool that trusts it. A missing file beats a stale one.
+
+Sources:
+- SpressxAI: llms.txt, Markdown copies and MCP explained: https://spressxai.com/blog/llms-txt-markdown-mcp-explained
+- Google Search Central: Documentation updates: https://developers.google.com/search/updates
+- Google Search Central: Optimising for generative AI features: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+---
+
+# How to get cited by Perplexity and Copilot: best steps for local firms
+
+URL: https://propelxai.com/blog/get-cited-by-perplexity-copilot/
+Summary: How to get cited by Perplexity and Microsoft Copilot: the crawlers to allow, Bing indexing, IndexNow, quotable summaries and where to see your citations.
+
+Everyone chases ChatGPT. Meanwhile two other assistants show their sources openly, beside the answer, with links people can click. For a small firm they're a good place to begin, because you can see exactly who was cited and work out why it wasn't you.
+
+Key takeaways:
+- Allow PerplexityBot and Bingbot. Blocked pages can't be cited in their search results.
+- Copilot leans on Bing's index. If Bing hasn't got your page, Copilot hasn't either.
+- Put a two or three sentence answer at the top of each important page.
+- Bing Webmaster Tools counts citations and shows the phrases behind them, free.
+
+## Meet the visitors
+
+Which bot belongs to whom:
+
+Name in your server logs | Belongs to | Purpose | Obeys robots.txt?
+
+PerplexityBot | Perplexity | Finds pages for its search results | Yes, within a day or so
+
+Perplexity-User | Perplexity | Opens a page for a live question | Generally not
+
+Bingbot | Microsoft | Builds the index Copilot relies on | Yes
+
+OAI-SearchBot | OpenAI | ChatGPT's search results | Yes, takes about a day
+
+GPTBot | OpenAI | Collects training material | Yes, separate from search
+
+Those descriptions come from Perplexity's crawler page and OpenAI's overview. One practical lesson: refusing GPTBot doesn't remove you from ChatGPT search, but refusing OAI-SearchBot does. Owners who blocked "all AI bots" with a plugin often did both without intending to.
+
+For balance, SpressxAI notes that Cloudflare accused Perplexity in 2025 of crawling some sites undeclared, which the company disputed. If you hold sensitive material, put it behind a login, not a robots rule.
+
+## Step one: exist in Bing
+
+Go to Bing Webmaster Tools, import your site from Google Search Console and submit the sitemap. Ten minutes. Next, search Bing for site:yourdomain.com. If half your pages are missing, you've found the first reason that Copilot ignores you.
+
+Turn on IndexNow while you're there. It's free, and it tells Bing about new or edited pages within minutes. Google doesn't take part, so it won't help there.
+
+## Step two: write the bit that gets lifted
+
+SpressxAI's guide to both assistants observes that the passage quoted is often the short summary at the top. Compare these two openings for an RO service firm.
+
+Before: Welcome to AquaCare, your trusted partner in pure water solutions since 2011.
+After: AquaCare repairs and services home RO purifiers in Akola and Murtizapur. A routine service visit takes about 40 minutes. We work on all major brands and stock common filters on the van.
+The second can be dropped straight into an answer to "who services RO purifiers in Murtizapur?" The first can't be dropped into anything.
+
+## Step three: be somewhere else as well
+
+Run your question on Perplexity and look at the numbered sources. For a local service you'll often see directories, a "best of" article, a news item and one or two business sites. Being on the pages it already trusts is quicker than persuading it to trust a new one. Make a list, correct your entry where you have one, and ask to be added where you don't.
+
+## Step four: give a reason to be cited
+
+Assistants need facts that aren't on fifty other sites. A small firm has more of these than it realises:
+
+- What hardness of water you commonly measure in your area.
+
+- How long parts last on local supply, from your own job cards.
+
+- What a visit costs and what makes it cost more.
+
+- Which older model you'd stop repairing.
+
+Put figures and dates on them. "In 2026 we replaced 214 membranes; typical life was under two years on borewell water" would be a sentence worth citing. Only write it if your records really show it.
+
+## Step five: watch the count
+
+Microsoft's AI Performance report arrived as a public preview in February 2026. It shows total citations, pages cited per day, activity for each page and "grounding queries", the phrases that led the AI to you. Those phrases are the prize, for they tell you what to write next.
+
+Remember its limits: Microsoft surfaces only, citations rather than clicks, and just a sample of the phrases. For Perplexity, check by hand. Ten questions on the first Friday of each month, noted in a sheet.
+
+## What to expect
+
+Pages that already rank tend to get picked up first. New pages on a young site take longer. Answers also vary from one run to the next, so a single appearance is a hint, not a result. Give it a quarter before judging.
+
+To have the setup, rewriting and monthly checks done for you, visit PropelxAI.com.
+
+## Frequently asked questions
+
+Q: Do enough people here use Perplexity to bother?
+A: Fewer than use Google, certainly. But nearly every step below helps you in ordinary search as well, so the effort isn't wasted.
+
+Q: Can I stop these tools using my content?
+A: You can disallow the search crawlers in robots.txt. Perplexity says that fetches triggered by a user's own question generally ignore that file, so it isn't a complete lock.
+
+Q: I'm cited but described wrongly. What then?
+A: Open the page it cited and correct the sentence there. If the page isn't yours, ask its owner politely and give them the right fact in one line.
+
+Sources:
+- Perplexity: Perplexity crawlers: https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md
+- OpenAI: Overview of OpenAI crawlers: https://developers.openai.com/api/docs/bots.md
+- SpressxAI: How to get cited by Perplexity and Microsoft Copilot: https://spressxai.com/blog/perplexity-copilot-citations-guide
+- Bing Webmaster Blog: AI Performance report (February 2026): https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
+
+---
+
+# Best blog topics for a service business: how to plan a year of posts
+
+URL: https://propelxai.com/blog/best-blog-topics-service-business/
+Summary: Find the best blog topics for a service business from real customer questions, score them, group them into clusters and plan 24 posts you can actually finish.
+
+"What should we write about?" is asked in January with enthusiasm and in March with despair. The topics run out because they were guessed. This method takes them from people who already want to buy, and it gives you a year's list in roughly one afternoon.
+
+Key takeaways:
+- Your topics are in WhatsApp, call notes and your staff's heads, not in a list of "100 blog ideas".
+- One question, one page. If two ideas share half their content, merge them.
+- Write more for people who are about to decide and fewer for the merely curious.
+- Two good posts a month beats ten thin ones.
+
+## Collect before you create
+
+Set aside ninety minutes. Gather everyone who speaks to customers, including the person who answers the phone and the technician who hears complaints on site. Ask four things and write down the answers in the customers' own words.
+
+- What do people ask before they give you a rupee?
+
+- What do they misunderstand?
+
+- What do they ask after the work is done?
+
+- What do they compare you with?
+
+SpressxAI suggests 80 to 150 raw questions for each main service. That sounds like a lot. A technician who visits six homes a day will have heard most of them this month. Expect plenty of overlap; that comes out next.
+
+## Sort by where the buyer stands
+
+Four stages, with questions for a pest control firm:
+
+Stage | What they're thinking | A question at that stage
+
+Understanding | "What is this?" | Are these termites or flying ants?
+
+Comparing | "What are my options?" | Gel or spray for cockroaches?
+
+Deciding | "Is it you?" | How much for a 2 BHK, and is it safe with a toddler?
+
+Using | "Now what?" | How soon can we mop after treatment?
+
+Most firms write nearly everything for the top row, since it's easy. The third row is where money changes hands, and SpressxAI finds that it's the most neglected. Aim for something like five deciding, three comparing, two understanding and two using in every twelve.
+
+## Score, then cut
+
+Give each idea one to three points on three questions. How close is it to a sale? Do we know something others don't? How easy is it to write?
+
+"Is pest control safe with a toddler at home?" Close to sale 3, special knowledge 3, ease 2. Total 8. Write it.
+"History of pesticides." Close to sale 1, special knowledge 1, ease 1. Total 3. Never.
+Keep anything scoring seven or more. Put fives and sixes in a drawer. Bin the rest without guilt.
+
+## Build clusters, not a heap
+
+Gather related ideas around a service page, which acts as the hub. Termite treatment might have five posts around it: signs, cost, warranty, preparation, and new-build protection. Each links up to the service page and across to one or two siblings. Readers move about easily, and search engines see that you cover the subject properly.
+
+Keep a sheet with three columns: the question, the address, the hub. Look at it before writing anything new. That small habit stops you writing the same article in July that you wrote in February.
+
+## Fit it to your calendar
+
+A plan that ignores your busy months will fail. Write in slack times and publish ahead of demand.
+
+- January to March: write eight posts while it's quiet, and publish four.
+
+- April to June: termite and summer topics go live before the rains.
+
+- July to September: you're flat out. Publish from the store cupboard.
+
+- October to December: pre-Diwali cleaning, then annual contracts.
+
+Twenty-four in a year, and none written in a panic. SpressxAI reckons that two to four thorough articles a month suits most firms, and ten or more is seldom justified.
+
+## What makes a post worth its place
+
+Google encourages content showing first-hand experience and a clear purpose. In practice, put at least two of these in each post: a photograph you took, a figure from your own jobs, a mistake you've seen, a price, a clear opinion. If none fits, somebody else has probably written it better already.
+
+## Review every quarter
+
+Look at which posts brought enquiries, not only visits. If two of your pages appear for one search, combine them. Update prices. Retire anything that's no longer true. An hour each quarter keeps the shelf fresh.
+
+If you'd rather talk than type, visit PropelxAI.com. Our plans include regular content, written from conversations with you.
+
+## Frequently asked questions
+
+Q: We have no time to write. Any shortcut?
+A: Talk instead. Answer the question aloud into your phone for five minutes, have it typed up, then correct it. It'll sound more like you than anything composed at a desk.
+
+Q: Should each post end by selling something?
+A: Point to one sensible next step. If the article answered the question well, one line is enough.
+
+Q: What do I do with old posts nobody reads?
+A: Fold anything useful into a stronger page and redirect the old address there. Tidy sites are easier for readers and for Google.
+
+Sources:
+- SpressxAI: Topic clusters for SEO: https://spressxai.com/blog/topic-clusters-service-business-plan
+- Google Search Central: Helpful, reliable, people-first content: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+
+---
+
+# Should you show prices on your website? Best approach for Indian businesses
+
+URL: https://propelxai.com/blog/should-you-show-prices-on-website/
+Summary: Should you show prices on your website? When to publish a fixed rate, a range or a worked example, how to handle GST, and the dark-pattern rules to avoid.
+
+"Price on request" feels safe. Competitors can't see it, and nobody is scared off. But the customer reads it differently: too expensive, or they'll decide after looking at my shoes. In most cases you should show something. The real question is what.
+
+Key takeaways:
+- Publish a fixed price if the job is standard, a range if it varies and a worked example if it's bespoke.
+- Always say if GST is included, and list what costs extra.
+- Naming the three or four things that move the price earns more trust than the figure itself.
+- Hidden charges at the end can count as drip pricing, an unfair practice under the 2023 guidelines.
+
+## Which of the three suits you?
+
+Choosing how to show a price:
+
+Your work | Show | Example wording
+
+The same each time: haircut, blood test, AC service | Fixed price | "Split AC service, ₹599 including GST"
+
+Same job, varying size: painting, catering, tuition | Range | "₹180 to ₹320 a plate, minimum 50 guests"
+
+Different each time: interiors, software, events | Worked example | "A 2 BHK in Akola came to ₹6.4 lakh; here's the breakdown"
+
+Set by a regulator or the market: gold, medicines | Method | "Day's rate × weight + making + GST"
+
+Truly confidential: bulk trade rates | Say why | "Dealer rates depend on volume. Send us your quantity."
+
+All figures in the last column are samples. Even the bottom row gives a reason, and a reason is far better than silence.
+
+## The anatomy of an honest range
+
+"Starting from ₹999" is technically a price. When nobody ever pays it, it's bait. A useful range has a floor that real customers pay, a ceiling that covers most jobs and an explanation of the space between.
+
+House painting in Amravati: ₹14 to ₹28 per sq ft, including labour and material.
+Lower end: repainting sound walls, one colour.
+Upper end: damp treatment, putty, premium paint, high ceilings.
+A typical 2 BHK takes six to nine days.
+GST extra at the current rate. Furniture moving is free; scaffolding isn't.
+(Invented rates. Please don't quote a painter on them.) That's fifty words, and it answers what twelve phone calls would have asked.
+
+SpressxAI's guide to rupee price pages makes the same case: name the factors which move the figure, give one or two worked examples, state GST clearly and write amounts in the Indian style, as in ₹1,25,000.
+
+## Where the law comes in
+
+In November 2023 the consumer authority notified guidelines against dark patterns. Three of them concern pricing, going by Deloitte's summary:
+
+- Drip pricing. Leaving out part of the cost, or revealing it late.
+
+- Basket sneaking. Slipping an extra item or donation into the total without consent.
+
+- False urgency. Claiming scarcity that doesn't exist.
+
+So "convenience fee" on the last screen, a pre-ticked insurance box and "only 2 slots left today" when the diary is empty aren't clever selling. They're listed offences. Put the full cost where the first figure appears.
+
+## What it does to your enquiries
+
+Expect fewer. Then look at them more closely. The person who rings after reading a price has already decided that it's possible. You skip the most awkward minute of the call and begin with their problem. We can't give you a universal percentage, and we'd distrust anyone who does. Test it: publish prices for one service, leave another as it is, and compare over two months how many callers turn into customers.
+
+## Prices and AI assistants
+
+People ask ChatGPT what things cost all day long. It looks for pages with figures. If yours says "contact us", the assistant will use a rival's number or a national average that makes you look dear or suspiciously cheap. A dated range from a local firm is just the sort of fact it needs.
+
+One caution. The figure has to match everywhere: website, Google profile, brochure, Justdial. Two different numbers make both look unreliable.
+
+## Words that lower the temperature
+
+- "Most customers pay between..." instead of "Starting at..."
+
+- "What would make this cost more" instead of "Terms and conditions apply"
+
+- "You may not need this if..." beside the expensive option
+
+- "Last checked in December 2026" at the foot
+
+## Start this week
+
+Take your three commonest jobs. Write down what the last ten customers paid for each. Leave out the oddest, and publish what remains as your range. It's already true, so you needn't defend it.
+
+We publish our own monthly plans for the same reason. If you'd like help writing a page like this, visit PropelxAI.com.
+
+## Frequently asked questions
+
+Q: Won't competitors undercut me?
+A: They can already find out with one phone call. Those who win only on price will do so anyway, and the customers they take are often the ones who argue.
+
+Q: My prices change often. Is a page practical?
+A: Show a range with the month beside it, and review it quarterly. "₹45 to ₹60 per sq ft, checked December 2026" stays honest for longer than an exact figure.
+
+Q: What if my price is high?
+A: Show it, then explain it. Someone who sees ₹18,000 with six reasons is better prepared than one who hears it cold on the phone.
+
+Sources:
+- SpressxAI: How to write rupee price pages buyers trust: https://spressxai.com/blog/how-to-write-rupee-price-pages-buyers-trust
+- Deloitte: Guidelines on dark patterns, 2023: https://www2.deloitte.com/content/dam/Deloitte/in/Documents/tax/in-tax-gbt-the-guidelines-for-prevention-and-regulation-of-dark-patterns-noexp.pdf
