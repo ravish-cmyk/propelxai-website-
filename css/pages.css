@@ -41,6 +41,10 @@
 .prose blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--lime-2); background: var(--white); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 19px; }
 .prose figure { margin: 1.6em 0; }
 .prose img { border-radius: var(--radius); }
+.prose .sources { border-top: 1px solid var(--line); padding-top: 1.4em; margin-top: 2.4em; }
+.prose .sources h2 { font-size: 21px; margin-top: 0; }
+.prose .sources ol { font-size: 15.5px; line-height: 1.55; }
+.prose .sources a { font-weight: 500; overflow-wrap: anywhere; }
 .prose .note { background: #fff; border-radius: var(--radius-sm); padding: 18px 22px; font-size: 16px; box-shadow: var(--card-shadow); }
 .prose code { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: .88em; }
 .prose pre { background: var(--ink); color: #f1f1ea; border-radius: var(--radius-sm); padding: 18px 20px; overflow-x: auto; font-size: 14px; line-height: 1.55; }
