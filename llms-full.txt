@@ -5908,7 +5908,7 @@ There is no honest single price for "AI automation", the same way there is no si
 
 Key takeaways:
 - Automation has two kinds of cost: a one-time build and monthly running costs. Always ask for both in writing.
-- WhatsApp Business Platform charges are per message, depending on the message category. Replies inside a customer's 24-hour window are generally not charged.
+- WhatsApp Business Platform charges are per message, depending on the message category. Since October 2026 that includes your replies to customers, once a number passes its 1,000 free ones a month.
 - AI model usage for a small business is often a small line item; the bigger running costs are usually software plans and provider fees.
 - Scope drives build cost more than technology: number of workflows, channels, languages and systems to connect.
 - Work out payback with your own numbers: enquiries lost per month × value of a customer.
@@ -5923,7 +5923,7 @@ Cost | Type | What it covers | What makes it go up
 
 Discovery and build | One-time | Mapping your process, designing and building workflows, writing templates and AI prompts, testing, training | More workflows, channels, languages and systems to connect
 
-WhatsApp message charges | Monthly, usage-based | Meta's per-message charges for messages you initiate, such as reminders or marketing outside the 24-hour window | More business-initiated messages; marketing messages cost more than utility ones
+WhatsApp message charges | Monthly, usage-based | Meta's per-message charges for reminders, confirmations and marketing, plus customer replies beyond the free monthly 1,000 | Longer chats and more broadcasts; a marketing message costs over seven times a utility one
 
 WhatsApp provider fee | Monthly | The approved provider that connects your number to the platform, sometimes with an inbox for staff | More staff seats, more features
 
@@ -5937,7 +5937,19 @@ Support and changes | Monthly or as needed | Fixes, template updates, new workfl
 
 ## How WhatsApp charges work now
 
-Since July 2025, Meta charges for the WhatsApp Business Platform per delivered template message rather than per conversation. Messages fall into categories, mainly marketing, utility (such as booking confirmations and reminders) and authentication, and each category has its own rate by country. Replies you send while a customer service window is open (24 hours from the customer's last message) are generally free, and utility templates sent inside that window are also generally not charged. Practically, this means an automation that mostly answers customers who message you first is cheap to run, while one that sends lots of promotional broadcasts is not. Always check Meta's current pricing page and your provider's rates before budgeting, because both change.
+Since July 2025, Meta charges for the WhatsApp Business Platform per delivered template message rather than per conversation. Messages fall into categories, mainly marketing, utility (such as booking confirmations and reminders) and authentication, and each category has its own rate by country. Until September 2026, answering inside the 24-hour window cost nothing. Meta ended that on 1 October 2026, for typed replies and AI replies alike, and for utility templates sent during the same 24 hours.
+
+Meta's India rates from 1 October 2026, before tax and provider fees:
+
+Message | Rate | Free allowance
+
+Reply to a customer (service) | ₹0.115 | First 1,000 a month on each number
+
+Utility, such as a booking confirmation | ₹0.115 | None
+
+Marketing | ₹0.8631 | None
+
+The figures come from Business Standard's report on the change. To see the scale, suppose your assistant sends 3,000 replies in a month from one number. The first 1,000 are free and the other 2,000 come to ₹230. Sending 3,000 promotional messages would cost about ₹2,589. So answering people stays cheap and broadcasting doesn't, but an assistant that splits one answer into five short bubbles now pays for five. Meta revises its rates, so look them up again before you fix a budget.
 
 ## What drives the build cost
 
@@ -5987,10 +5999,14 @@ Q: Why won't agencies give a price on their website?
 A: Some do for fixed packages. Many do not because two workflows for a single clinic and a multilingual lead pipeline for a hotel group are very different jobs. What you should always get, before you commit, is a written quote with the build fee and every monthly cost listed separately.
 
 Q: Are WhatsApp messages free?
-A: Customer-service replies sent inside the 24-hour window after a customer messages you are generally free on the WhatsApp Business Platform. Messages you start, such as marketing or reminders outside that window, are charged per message by Meta, and your provider may add its own fee. Check Meta's current rate card and your provider's pricing, as both change.
+A: Only partly, on the WhatsApp Business Platform. Every phone number gets 1,000 free customer-service replies a month, and in India Meta bills each further one at ₹0.115. Reminders, confirmations and promotions are billed from the first message. Chats that begin with a tap on your click-to-WhatsApp advert are an exception: delivery costs nothing during the free period that follows. Tax and any provider fee come on top.
 
 Q: Can I start small and add more later?
 A: Yes, and it is usually the better approach. Start with the one or two workflows that save the most time or recover the most enquiries, measure them, and expand once they have proved themselves.
+
+Sources:
+- Business Standard: WhatsApp Business pricing changes in India (October 2026): https://www.business-standard.com/world-news/whatsapp-business-pricing-changes-from-today-what-indian-firms-should-know-126100100165_1.html
+- Meta: Pricing for service and in-window utility messages: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/
 
 ---
 
@@ -6005,7 +6021,7 @@ Key takeaways:
 - The free app is built for a person replying by hand. The API is built for software replying, routing and logging at volume.
 - The app's automation stops at a greeting, an away message and quick replies. Anything smarter needs the API.
 - The API has no app of its own; you use it through a provider's inbox or your own system.
-- API costs are per message for messages you start; replies inside the customer's 24-hour window are generally free.
+- API costs are per message. In India, each number can send 1,000 customer replies a month free, and Meta charges for the rest.
 - Switch when replies are slow, messages get missed, or several staff need to answer from one number.
 
 Both versions carry the WhatsApp Business name, which causes a lot of confusion. They are really two different products: one is a phone app for a person, the other is a connection point for software. Here is how they compare in practice.
@@ -6026,7 +6042,7 @@ Messaging people first | Manual messages and broadcast lists (only reach people 
 
 Connects to other systems | No | Yes: calendars, CRMs, sheets, website forms, AI models
 
-Cost | Free | Meta's per-message charges for templates you send, plus provider fees
+Cost | Free | Meta's per-message charges for templates and for replies past 1,000 a month, plus provider fees
 
 Setup | Install and go | Business verification, a provider, template approvals
 
@@ -6066,7 +6082,7 @@ Enquiries arrive at night or on holidays | An automated, helpful reply holds the
 
 - Opt-in: you can message people first only if they agreed to hear from you. Messaging bought or scraped lists risks your number's quality rating and can get it restricted.
 
-- The 24-hour window: after a customer messages you, you can reply freely for 24 hours. Outside that window, you need an approved template.
+- The 24-hour window: after a customer messages you, you can write back in your own words for 24 hours. Later than that, you need an approved template. Being allowed to reply no longer means the reply is free: on the API, Indian businesses pay ₹0.115 for each one above the monthly allowance since 1 October 2026.
 
 - Template approval: template messages are reviewed by Meta. Plain, useful wording gets approved faster than salesy wording.
 
@@ -6086,6 +6102,10 @@ A: You need a verified Meta Business account, which typically involves business 
 
 Q: Will my customers notice the change?
 A: Mostly they will just notice faster replies. If you get the business verified and set a clear display name and profile, the chat looks like a normal business chat.
+
+Sources:
+- Business Standard: WhatsApp Business pricing changes in India (October 2026): https://www.business-standard.com/world-news/whatsapp-business-pricing-changes-from-today-what-indian-firms-should-know-126100100165_1.html
+- Meta: Pricing for service and in-window utility messages: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/
 
 ---
 
