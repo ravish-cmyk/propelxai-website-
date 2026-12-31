@@ -49,6 +49,18 @@ FOUNDER_SOCIALS = [
     ("Instagram", "https://www.instagram.com/ravish.creates"),
 ]
 CITIES = ["Akola", "Amravati", "Nanded"]
+# Other name the business uses on the /ai/ facts page.
+ALT_NAME = "PropelX AI"
+# Tagline from the official LinkedIn company page.
+SLOGAN = "We Help Businesses Get Found, Work Smarter & Grow Faster."
+# Wikidata and Wikipedia entries for each place, so search engines know exactly which
+# Akola / Amravati / Nanded is meant (IDs checked on wikidata.org, 2026-12-31).
+PLACES = {
+    "Akola": ("Q213014", "Akola"),
+    "Amravati": ("Q269899", "Amravati"),
+    "Nanded": ("Q855122", "Nanded"),
+}
+STATE = ("Maharashtra", "Q1191")
 
 NAV = [
     ("Home", "/"),
@@ -156,23 +168,96 @@ def load_pages():
 # ---------------------------------------------------------------------------
 # Pieces
 # ---------------------------------------------------------------------------
+def image_size(path):
+    """(width, height) of a local JPEG, PNG or WebP, or None. Standard library only."""
+    f = ROOT / path.lstrip("/")
+    if not f.exists():
+        return None
+    b = f.read_bytes()
+    if b[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big")
+    if b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+        if b[12:16] == b"VP8 ":
+            return int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+        if b[12:16] == b"VP8X":
+            return int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1
+        return None
+    i = 2
+    while i < len(b) - 9 and b[:2] == b"\xff\xd8":
+        marker, seg = b[i + 1], int.from_bytes(b[i + 2:i + 4], "big")
+        if marker in (0xC0, 0xC1, 0xC2):
+            return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+        i += 2 + seg
+    return None
+
+
+def image_obj(path, node_id=None, caption=None):
+    url = abs_url(path)
+    node = {"@type": "ImageObject"}
+    if node_id:
+        node["@id"] = node_id
+    node.update({"url": url, "contentUrl": url})
+    size = image_size(path)
+    if size:
+        node["width"], node["height"] = ({"@type": "QuantitativeValue", "value": v, "unitCode": "E37"} for v in size)  # E37 = pixels
+    if caption:
+        node["caption"] = caption
+    return node
+
+
+def state_node():
+    name, qid = STATE
+    return {"@type": "State", "name": name, "sameAs": [f"https://www.wikidata.org/wiki/{qid}", f"https://en.wikipedia.org/wiki/{name}"]}
+
+
+def city_node(c):
+    node = {"@type": "City", "name": c}
+    if c in PLACES:
+        qid, wiki = PLACES[c]
+        node["sameAs"] = [f"https://www.wikidata.org/wiki/{qid}", f"https://en.wikipedia.org/wiki/{wiki}"]
+    node["containedInPlace"] = state_node()
+    return node
+
+
+# The five services in the footer, as the sitewide catalogue on the Organization.
+def services_catalog():
+    return {
+        "@type": "OfferCatalog", "@id": abs_url("/#services"), "name": f"{BRAND} services", "url": abs_url("/services/"),
+        "itemListElement": [
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": abs_url(path) + "#service", "name": name, "url": abs_url(path)}}
+            for name, path in FOOTER_SERVICES],
+    }
+
+
 def org_node():
     return {
         "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
         "@id": abs_url("/#organization"),
         "name": BRAND,
         "url": abs_url("/"),
-        "logo": abs_url("/icon-512.png"),
-        "image": abs_url("/images/ravish-khan.jpg"),
+        "alternateName": ALT_NAME,
+        "slogan": SLOGAN,
+        "logo": image_obj("/icon-512.png", abs_url("/#logo"), f"{BRAND} logo"),
+        "image": [{"@id": abs_url("/#logo")}, {"@id": abs_url("/#founder-photo")}],
         "telephone": PHONE,
         "email": EMAIL,
         "description": "Propelxai is a founder-led SEO, AEO (AI search), website development and AI automation agency based in Akola, serving businesses across Akola, Amravati and Nanded, Maharashtra.",
         "address": {"@type": "PostalAddress", "addressLocality": "Akola", "addressRegion": "Maharashtra", "addressCountry": "IN"},
-        "areaServed": [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in CITIES],
+        "areaServed": [city_node(c) for c in CITIES],
         "founder": {"@id": abs_url("/#founder")},
+        "knowsLanguage": ["en", "hi", "mr"],
+        "currenciesAccepted": "INR",
+        "priceRange": "SEO plans ₹15,000–₹25,000 a month; other work quoted per project",
+        "publishingPrinciples": abs_url("/about/"),
+        "hasOfferCatalog": {"@id": abs_url("/#services")},
         "knowsAbout": ["Search engine optimization", "Local SEO", "Answer engine optimization", "Generative engine optimization", "Website development", "Schema.org structured data", "Google Business Profile", "AI automation", "WhatsApp Business automation", "Business process automation", "AI chatbots"],
         "sameAs": [u for _, u in SOCIALS],
-        "contactPoint": {"@type": "ContactPoint", "telephone": PHONE, "contactType": "customer service", "areaServed": "IN", "availableLanguage": ["English", "Hindi", "Marathi"]},
+        "contactPoint": [
+            {"@type": "ContactPoint", "telephone": PHONE, "email": EMAIL, "contactType": "customer service",
+             "areaServed": [city_node(c) for c in CITIES], "availableLanguage": ["English", "Hindi", "Marathi"], "url": abs_url("/contact/")},
+            {"@type": "ContactPoint", "telephone": PHONE, "contactType": "sales", "url": BOOKING_URL,
+             "areaServed": [city_node(c) for c in CITIES], "availableLanguage": ["English", "Hindi", "Marathi"]},
+        ],
     }
 
 
@@ -181,8 +266,12 @@ def founder_node():
         "@type": "Person",
         "@id": abs_url("/#founder"),
         "name": FOUNDER,
+        "givenName": FOUNDER.split()[0],
+        "familyName": FOUNDER.split()[-1],
         "jobTitle": "Founder & SEO Strategist",
-        "image": abs_url("/images/ravish-khan.jpg"),
+        "description": f"Founder of {BRAND}. Helps businesses across Akola, Amravati and Nanded get found online through practical SEO, AEO, AI automation and modern web development.",
+        "image": image_obj("/images/ravish-khan.jpg", abs_url("/#founder-photo"), FOUNDER),
+        "knowsAbout": ["Local SEO", "Answer engine optimization", "Website development", "AI automation", "Google Business Profile"],
         "url": abs_url("/about/"),
         "worksFor": {"@id": abs_url("/#organization")},
         "sameAs": [u for _, u in FOUNDER_SOCIALS],
@@ -231,7 +320,7 @@ def visible_plans(page, plans):
 
 def offer_catalog(page, url, catalog_id):
     """OfferCatalog of monthly plans in INR, from the page's "plans" list."""
-    city_nodes = [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in CITIES]
+    city_nodes = [city_node(c) for c in CITIES]
     offers = []
     for plan in page["plans"]:
         offer = plan_offer(plan)
@@ -246,17 +335,35 @@ def offer_catalog(page, url, catalog_id):
 
 def schema_for(page, registry):
     url = abs_url(page["path"])
-    graph = [org_node(), founder_node(), {
-        "@type": "WebSite", "@id": abs_url("/#website"), "url": abs_url("/"), "name": BRAND,
-        "publisher": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN"}]
+    graph = [org_node(), founder_node(), services_catalog(), {
+        "@type": "WebSite", "@id": abs_url("/#website"), "url": abs_url("/"), "name": BRAND, "alternateName": ALT_NAME,
+        "description": "SEO, AEO (AI search), website development and AI automation for businesses in Akola, Amravati and Nanded.",
+        "publisher": {"@id": abs_url("/#organization")}, "copyrightHolder": {"@id": abs_url("/#organization")},
+        "copyrightYear": 2026, "inLanguage": "en-IN"}]
     kind = page["kind"]
-    img = abs_url(page.get("image", "/images/cta-landscape.jpg"))
+    img_path = page.get("image", "/images/cta-landscape.jpg")
+    img = abs_url(img_path)
     webpage = {
         "@type": page.get("schemaType", "WebPage"), "@id": url + "#webpage", "url": url,
         "name": page["title"], "description": page["description"], "isPartOf": {"@id": abs_url("/#website")},
         "about": {"@id": abs_url("/#organization")}, "inLanguage": "en-IN",
-        "primaryImageOfPage": {"@type": "ImageObject", "@id": url + "#primaryimage", "url": img, "contentUrl": img},
+        "primaryImageOfPage": image_obj(img_path, url + "#primaryimage"),
+        "image": {"@id": url + "#primaryimage"},
     }
+    reviewed = re.search(r'last reviewed on <time datetime="([0-9-]+)"', page["body"])
+    if reviewed:
+        webpage["lastReviewed"] = reviewed.group(1)
+        webpage["reviewedBy"] = {"@id": abs_url("/#organization")}
+    if page.get("related"):
+        webpage["relatedLink"] = [abs_url(r) for r in page["related"]]
+    if page.get("listed_items"):
+        # Hub pages (blog, industries, areas, services): the cards a visitor sees, in order.
+        webpage["mainEntity"] = {"@type": "ItemList", "@id": url + "#list", "numberOfItems": len(page["listed_items"]),
+                                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": abs_url(it["path"]),
+                                                      "name": html.unescape(re.sub(r"<[^>]+>", "", it.get("crumb") or it["h1"]))}
+                                                     for i, it in enumerate(page["listed_items"])]}
+    if webpage["@type"] == "ContactPage":
+        webpage["mainEntity"] = {"@id": abs_url("/#organization")}
     if page.get("date"):
         webpage["datePublished"] = page["date"]
         webpage["dateModified"] = page.get("updated", page["date"])
@@ -269,13 +376,19 @@ def schema_for(page, registry):
     if kind == "blog" and page["path"] != "/blog/":
         graph.append({
             "@type": "BlogPosting", "@id": url + "#article", "headline": re.sub(r"<[^>]+>", "", page["h1"]), "url": url,
-            "description": page["description"], "image": img, "datePublished": page["date"],
+            "description": page["description"], "image": {"@id": url + "#primaryimage"}, "thumbnailUrl": img,
+            "datePublished": page["date"],
             "dateModified": page.get("updated", page["date"]), "author": {"@id": abs_url("/#founder")},
             "publisher": {"@id": abs_url("/#organization")}, "mainEntityOfPage": {"@id": url + "#webpage"},
             "isPartOf": {"@id": abs_url("/blog/#webpage")},
             "inLanguage": "en-IN", "keywords": page.get("keywords", ""),
             "wordCount": word_count(page["body"]),
+            "timeRequired": f'PT{max(3, round(word_count(page["body"]) / 200))}M',
+            "isAccessibleForFree": True,
+            "copyrightHolder": {"@id": abs_url("/#organization")}, "copyrightYear": int(page["date"][:4]),
         })
+        if page.get("tag"):
+            graph[-1]["articleSection"] = page["tag"]
         if page.get("sources"):
             graph[-1]["citation"] = [{"@type": "CreativeWork", "name": n, "url": u} for n, u in page["sources"]]
     if page.get("service"):
@@ -285,7 +398,12 @@ def schema_for(page, registry):
             "description": page["description"], "provider": {"@id": abs_url("/#organization")}, "url": url,
         }
         areas = s.get("areas") or CITIES
-        node["areaServed"] = [{"@type": "City", "name": c, "containedInPlace": {"@type": "State", "name": "Maharashtra"}} for c in areas]
+        node["areaServed"] = [city_node(c) for c in areas]
+        node["image"] = {"@id": url + "#primaryimage"}
+        node["availableChannel"] = {
+            "@type": "ServiceChannel", "name": "Phone, WhatsApp and booked calls", "serviceUrl": BOOKING_URL,
+            "servicePhone": {"@type": "ContactPoint", "telephone": PHONE, "contactType": "sales"},
+            "availableLanguage": ["English", "Hindi", "Marathi"]}
         offers = visible_plans(page, PLANS)
         if offers:
             node["offers"] = [plan_offer(pl, full=False) for pl in offers]
@@ -735,7 +853,7 @@ def render_page(page, registry):
     return "\n".join(out)
 
 
-def render_listing(pages, kind, prefix, limit=None):
+def render_listing(pages, kind, prefix, limit=None, collect=None):
     """Card grid HTML for a hub page, injected where <!--LIST:kind:/prefix/--> appears.
     Lists pages of that kind exactly one level below the prefix."""
     depth = prefix.count("/") + 1
@@ -744,6 +862,8 @@ def render_listing(pages, kind, prefix, limit=None):
     items.sort(key=lambda p: (p.get("order", 99), p["path"]))
     if limit:
         items = items[:limit]
+    if collect is not None:
+        collect.extend(items)
     cards = []
     for p in items:
         tag = p.get("tag", "")
@@ -763,7 +883,7 @@ def expand_lists(pages):
         def repl(m):
             parts = m.group(1).split(":")
             limit = int(parts[2]) if len(parts) > 2 else None
-            return render_listing(pages, parts[0], parts[1] if len(parts) > 1 else "/", limit)
+            return render_listing(pages, parts[0], parts[1] if len(parts) > 1 else "/", limit, p.setdefault("listed_items", []))
         p["body"] = re.sub(r"<!--LIST:([a-z0-9:/\-]+)-->", repl, p["body"]).replace("{{ARROW}}", ARROW).replace("{{BOOKING}}", BOOKING).replace("{{BOOKING_CARD}}", BOOKING_CARD).replace("{{CTA_NOTE}}", CTA_NOTE).replace("{{CLAIM}}", render_claim(p, " claim--hero reveal"))
         if p.get("faqsFromBody"):
             # FAQ schema must match the questions people can see, so read it from the page itself.
