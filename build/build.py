@@ -345,6 +345,7 @@ def head(page, registry):
                  f'\n  <meta property="article:author" content="{FOUNDER}">')
     robots = page.get("robots", "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1")
     canonical = "" if page.get("noCanonical") else f'\n  <link rel="canonical" href="{url}">'
+    verification = '\n  <meta name="msvalidate.01" content="FA0A8850E3A61597AAE63F1ABF2A096C" />' if page["path"] == "/" else ""
     return f"""<!DOCTYPE html>
 <html lang="en-IN">
 <head>
@@ -352,7 +353,7 @@ def head(page, registry):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{esc(page["title"])}</title>
   <meta name="description" content="{esc(page["description"])}">{canonical}
-  <meta name="robots" content="{robots}">
+  <meta name="robots" content="{robots}">{verification}
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
